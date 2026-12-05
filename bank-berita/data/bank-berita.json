@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_wit": "05 Dec 2026, 02:14 WIT",
-  "generated_at_iso": "2026-12-05T02:14+09:00",
+  "generated_at_wit": "05 Dec 2026, 11:46 WIT",
+  "generated_at_iso": "2026-12-05T11:46+09:00",
   "jadwal_otomatis": "2× sehari otomatis (06.00 WIT & 17.30 WIT) via GitHub Actions",
   "kuota_target": {
     "bintuni": "60%",
@@ -13,30 +13,30 @@
     "papua_barat": 8,
     "papua": 4,
     "total_terpilih": 30,
-    "total_mentah": 432,
-    "total_terklaster": 237,
-    "total_diblokir_sensitif": 50
+    "total_mentah": 472,
+    "total_terklaster": 265,
+    "total_diblokir_sensitif": 58
   },
   "feed_health": [
     {
       "id": "bintuni_utama",
       "label": "Google News — Teluk Bintuni (14 hari)",
       "ok": true,
-      "count": 71,
+      "count": 72,
       "error": ""
     },
     {
       "id": "bintuni_layanan",
       "label": "Google News — Layanan, Loker, BPS & Ekonomi Bintuni (30 hari)",
       "ok": true,
-      "count": 64,
+      "count": 63,
       "error": ""
     },
     {
       "id": "databoks_bps",
       "label": "Databoks / Data Statistik Teluk Bintuni & Papua Barat",
       "ok": true,
-      "count": 44,
+      "count": 42,
       "error": ""
     },
     {
@@ -50,14 +50,14 @@
       "id": "rri_papua_barat",
       "label": "RRI — Papua Barat, PBD & Teluk Bintuni (7 hari)",
       "ok": true,
-      "count": 87,
+      "count": 89,
       "error": ""
     },
     {
       "id": "papua_positif",
       "label": "Google News — Papua (Ekonomi, Infrastruktur, Prestasi, Budaya, Wisata)",
       "ok": true,
-      "count": 39,
+      "count": 89,
       "error": ""
     },
     {
@@ -70,9 +70,9 @@
     {
       "id": "rss_mediaprorakyat",
       "label": "Media Pro Rakyat — RSS Langsung Teluk Bintuni",
-      "ok": true,
-      "count": 10,
-      "error": ""
+      "ok": false,
+      "count": 0,
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     {
       "id": "rss_papuadalamberita",
@@ -165,7 +165,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T15:52+09:00",
-      "umur_jam": 34.4,
+      "umur_jam": 43.9,
       "link": "https://databoks.katadata.co.id/ekonomi-makro/statistik/ee10820c3eee270/pertumbuhan-ekonomi-kab-biak-numfor-2025-terkuat-di-sektor-pengadaan-listrik-dan-gas",
       "rekomendasi_format": {
         "kode": "bedah_fakta",
@@ -215,7 +215,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "30 Nov 2026",
       "published_iso": "2026-11-30T19:52+09:00",
-      "umur_jam": 102.4,
+      "umur_jam": 111.9,
       "link": "https://rri.co.id/manokwari/info-pemda/2942065/bupati-teluk-bintuni-perjuangkan-tambahan-dbh-migas-2027-ke-menkeu",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -226,6 +226,50 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. RRI.co.id",
       "caption_seo": "Bupati Teluk Bintuni Perjuangkan Tambahan DBH Migas 2027 ke Menkeu.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (+1 media) (30 Nov 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-7f33286bed",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 74,
+      "cat_idx": 4,
+      "cat_label": "EVENT & WARGA",
+      "title": "Bupati Teluk Bintuni Yohanis Manibuy Raih Penghargaan Tokoh Peduli Olahraga Nasional",
+      "card_headline": "Bupati *Teluk Bintuni* Yohanis Manibuy Raih Penghargaan Tokoh Peduli Olahraga Nasional",
+      "subline": "Pantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni.",
+      "poin_resume": [
+        "Bupati Teluk Bintuni Yohanis Manibuy Raih Penghargaan Tokoh Peduli Olahraga Nasional.",
+        "Pantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "Media Pro Rakyat",
+      "sumber_display": "Media Pro Rakyat",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "Media Pro Rakyat",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX2M3WVJQdnVnbUVNRWladjBtQlZPbHNnb1lxLWFPc3N3QzVGcFB1ejNwOVlGUENCRTFkcVRDVzB1QWFUMm1aMjNReThfX0dON19BLWtKV2l6UzYwUERmb3FfaVFYb0ZQY2hMUkE5V2hvR1pkUXJqYmowSVBtb1ZKUXpOOGVrYm5nY3hmVWRzVnBjVk5ULTZZTUdUNlhqVGNOaGcxeklDS05NQXZmTXhKX2JtMURtb2NDYWxHVF80akg?oc=5",
+          "tanggal_wit": "5 Des 2026"
+        }
+      ],
+      "tier": 2,
+      "verifikasi_label": "Media Terverifikasi",
+      "tanggal_wit": "5 Des 2026",
+      "published_iso": "2026-12-05T10:33+09:00",
+      "umur_jam": 1.2,
+      "link": "https://mediaprorakyat.com/2026/12/05/bupati-teluk-bintuni-yohanis-manibuy-raih-penghargaan-tokoh-peduli-olahraga-nasional/",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+      },
+      "tagar_topik": "#eventbintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Bupati Teluk Bintuni Yohanis Manibuy Raih Penghargaan Tokoh Peduli Olahraga Nasional.\n\nPantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (5 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #eventbintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -265,7 +309,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T18:43+09:00",
-      "umur_jam": 7.5,
+      "umur_jam": 17.1,
       "link": "https://sorong.tribunnews.com/papua/34334/tokoh-jawa-dan-kkss-bintuni-ajak-masyarakat-jaga-persatuan-dan-tolak-isu",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -309,7 +353,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T00:22+09:00",
-      "umur_jam": 49.9,
+      "umur_jam": 59.4,
       "link": "https://rri.co.id/manokwari/regional/2949611/pasar-sentral-teluk-bintuni-dijarah-bupati-pastikan-pelaku-diproses-hukum",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -320,6 +364,94 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. RRI.co.id",
       "caption_seo": "Pasar Sentral Teluk Bintuni Dijarah, Bupati Pastikan Pelaku Diproses Hukum.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (3 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-917a0642a8",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 69,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Jefri Pattinusa: Beda Suku dan Agama, Tetap Satu Damai di Bintuni",
+      "card_headline": "Jefri Pattinusa: Beda Suku dan Agama, Tetap Satu Damai di *Bintuni*",
+      "subline": "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.",
+      "poin_resume": [
+        "Jefri Pattinusa: Beda Suku dan Agama, Tetap Satu Damai di Bintuni.",
+        "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "RRI.co.id",
+      "sumber_display": "RRI.co.id",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "RRI.co.id",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVS16b2tPUWtFT0Y5WjZuSDdKQml4bS1TWHhtRnJJMHZuMlIzckpoWHUyaV9EY0xhMWxtYlZiWUxVbGZkcFVLaDlnT1NZdUZZYlpFamZSSnNNX0Q4NVpoUEZhVFhteEI5NVlNX3hwSkphOERqcU5Gd3RGdHp0Ujk4Rm5hdGhpQXdjOTdJLUNxdl9rNnpLOElWd3BXQ29QSnk4enhPNlp4dmNQRUpz?oc=5",
+          "tanggal_wit": "5 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "5 Des 2026",
+      "published_iso": "2026-12-05T09:13+09:00",
+      "umur_jam": 2.6,
+      "link": "https://rri.co.id/manokwari/regional/2955291/jefri-pattinusa-beda-suku-dan-agama-tetap-satu-damai-di-bintuni",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. RRI.co.id",
+      "caption_seo": "Jefri Pattinusa: Beda Suku dan Agama, Tetap Satu Damai di Bintuni.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (5 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-252c7cb539",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 69,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Warga Malut Dihimbau Jangan Terprovokasi Hoaks, Jaga Damai Bintuni",
+      "card_headline": "Warga Malut Dihimbau Jangan Terprovokasi Hoaks, Jaga Damai *Bintuni*",
+      "subline": "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.",
+      "poin_resume": [
+        "Warga Malut Dihimbau Jangan Terprovokasi Hoaks, Jaga Damai Bintuni.",
+        "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "RRI.co.id",
+      "sumber_display": "RRI.co.id",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "RRI.co.id",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObFZsVlpyOGxQVXJROVJWWURCa0RtcTNhckt0YjBoOHJ4R3lLM25Dc0NUeExibTZUekdwTy0ySV9tZlZESTFaeE5CNjROZFgxV0lxeG50a0JIcUJhLXRPUWJQN05GaEVHd1JBZGJZUVk3S2RLXzdNWnZWdW5FMDk2eHlOcnhmSUJDMmFHTmo2VjlXOUNFQ0ZQc1dhV0hRc21nNmlWd3Rhb0lqM29oWnlR?oc=5",
+          "tanggal_wit": "5 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "5 Des 2026",
+      "published_iso": "2026-12-05T09:13+09:00",
+      "umur_jam": 2.6,
+      "link": "https://rri.co.id/manokwari/regional/2955304/warga-malut-dihimbau-jangan-terprovokasi-hoaks-jaga-damai-bintuni",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. RRI.co.id",
+      "caption_seo": "Warga Malut Dihimbau Jangan Terprovokasi Hoaks, Jaga Damai Bintuni.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (5 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -353,7 +485,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T22:43+09:00",
-      "umur_jam": 3.5,
+      "umur_jam": 13.1,
       "link": "https://rri.co.id/manokwari/regional/2954862/ketua-ikatan-kerukunan-keluarga-kei-ajak-warga-jaga-persaudaraan-di-bintuni",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -397,7 +529,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T18:45+09:00",
-      "umur_jam": 7.5,
+      "umur_jam": 17.0,
       "link": "https://rri.co.id/manokwari/regional/2954246/pemkab-bintuni-dan-4-kerukunan-komitmen-jaga-kamtibmas-bersama",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -441,7 +573,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T21:43+09:00",
-      "umur_jam": 4.5,
+      "umur_jam": 14.1,
       "link": "https://www.tribunnews.com/regional/7920839/prakiraan-cuaca-papua-barat-sabtu-5-desember-2026-manokwari-teluk-wondama-teluk-bintuni-hujan",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -485,7 +617,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T16:12+09:00",
-      "umur_jam": 10.0,
+      "umur_jam": 19.6,
       "link": "https://papuabarat.tribunnews.com/teluk-bintuni/68236/pulihkan-ekonomi-bintuni-agustinus-orosomna-pimpin-aksi-bersih-bersih-pasar-sentral",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -507,12 +639,12 @@
       "cat_label": "KABAR TERKINI",
       "title": "Pasca-Ketegangan, Tokoh Otsus, MRP dan Pemuda Bersatu Bersihkan Pasar Sentral Bintuni",
       "card_headline": "Pasca-Ketegangan, Tokoh Otsus, MRP dan Pemuda Bersatu Bersihkan Pasar Sentral *Bintuni*",
-      "subline": "Semangat kebersamaan dan persatuan kembali ditunjukkan masyarakat Kabupaten Teluk Bintuni.",
+      "subline": "Pantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni.",
       "poin_resume": [
-        "Semangat kebersamaan dan persatuan kembali ditunjukkan masyarakat Kabupaten Teluk Bintuni. Wakil Ketua Fraksi Otonomi Khusus (Otsus) DPR Papua Barat, Agustinus Orosomna, S.H., bersama anggota Majelis Rakyat Papua (MRP), pemuda, mahasiswa, dan masyarakat menggelar aksi gotong royong membersihkan Pasar Sentral Teluk Bintuni, Jumat (4/12/2026).",
-        "Wakil Ketua Fraksi Otsus DPR Papua Barat, Agustinus Orosomna, mengatakan kegiatan tersebut melibatkan berbagai unsur, mulai dari perwakilan MRP, pengelola pasar, aparat keamanan, generasi muda hingga masyarakat."
+        "Pasca-Ketegangan, Tokoh Otsus, MRP dan Pemuda Bersatu Bersihkan Pasar Sentral Bintuni.",
+        "Pantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni."
       ],
-      "resume_dari_artikel": true,
+      "resume_dari_artikel": false,
       "lokasi": "Teluk Bintuni, Papua Barat",
       "sumber_utama": "Media Pro Rakyat",
       "sumber_display": "Media Pro Rakyat",
@@ -529,7 +661,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T15:40+09:00",
-      "umur_jam": 10.6,
+      "umur_jam": 20.1,
       "link": "https://mediaprorakyat.com/2026/12/04/pasca-ketegangan-tokoh-otsus-mrp-dan-pemuda-bersatu-bersihkan-pasar-sentral-bintuni/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -539,7 +671,7 @@
       },
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Semangat kebersamaan dan persatuan kembali ditunjukkan masyarakat Kabupaten Teluk Bintuni. Wakil Ketua Fraksi Otonomi Khusus (Otsus) DPR Papua Barat, Agustinus Orosomna, S.H., bersama anggota Majelis Rakyat Papua (MRP), pemuda, mahasiswa, dan masyarakat menggelar aksi gotong royong membersihkan Pasar Sentral Teluk Bintuni, Jumat (4/12/2026).\n\nWakil Ketua Fraksi Otsus DPR Papua Barat, Agustinus Orosomna, mengatakan kegiatan tersebut melibatkan berbagai unsur, mulai dari perwakilan MRP, pengelola pasar, aparat keamanan, generasi muda hingga masyarakat.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (4 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "caption_seo": "Pasca-Ketegangan, Tokoh Otsus, MRP dan Pemuda Bersatu Bersihkan Pasar Sentral Bintuni.\n\nPantauan redaksi dari Media Pro Rakyat untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (4 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -580,7 +712,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T15:27+09:00",
-      "umur_jam": 34.8,
+      "umur_jam": 44.3,
       "link": "https://taburapos.co/2026/12/03/situasi-teluk-bintuni-kembali-kondusif-bupati-yohanis-manibuy-tegaskan-pelaku-penjarahan-diproses-hukum/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -591,57 +723,6 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
       "caption_seo": "Alamat email Anda tidak akan dipublikasikan. Ruas yang wajib ditandai *.\n\nSimpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya.\n\nPlease enter your username or email address to reset your password.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tabura Pos (+1 media) (3 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-18bc4afb40",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 66,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Pantau Situasi Kamtibmas, Bupati Yohanis Manibuy dan Tokoh Adat Sougb Imbau Warga Tetap Tenang dan Tidak Terprovokasi",
-      "card_headline": "*Pantau Situasi* Kamtibmas, Bupati Yohanis Manibuy dan Tokoh Adat Sougb Imbau Warga Tetap Tenang dan Tidak Terprovokasi",
-      "subline": "Bupati Teluk Bintuni, Yohanis Manibuy, S.E., M.H., turun langsung ke lapangan untuk memantau situasi keamanan dan…",
-      "poin_resume": [
-        "Bupati Teluk Bintuni, Yohanis Manibuy, S.E., M.H., turun langsung ke lapangan untuk memantau situasi keamanan dan ketertiban masyarakat (Sitkamtibmas) di wilayah Kabupaten Teluk Bintuni, Rabu (2/12/2026).",
-        "“Perlu diketahui bahwa maksud dan tujuan kami turun langsung memantau situasi hari ini adalah untuk memastikan kondisi di Teluk Bintuni tetap aman dan kondusif. Kami mengimbau seluruh lapisan masyarakat agar tidak mudah terprovokasi oleh isu-isu yang belum jelas kebenarannya,” ujar Yohanis Manibuy.",
-        "Ia mengajak seluruh elemen masyarakat untuk bersama-sama menjaga keamanan dan ketertiban di Tanah Sisar Matiti, Kabupaten Teluk Bintuni."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Media Pro Rakyat",
-      "sumber_display": "Media Pro Rakyat (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Media Pro Rakyat",
-          "tier": 2,
-          "link": "https://mediaprorakyat.com/2026/12/02/pantau-situasi-kamtibmas-bupati-yohanis-manibuy-dan-tokoh-adat-sougb-imbau-warga-tetap-tenang-dan-tidak-terprovokasi/",
-          "tanggal_wit": "2 Des 2026"
-        },
-        {
-          "nama": "Garda Papua",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR0s4azBYQ3dwR01kR0lPVUZTWlJVdGpYVzAzaTZHWU5yNlJ0ci13YTVBSG5vS0UwMzVodjZlLUcwMXh1X1N3UzhhUVlpS2pneDVLb3d5YURkN1otaVAzY1lacENFaG1iWFlPbW5pcW1qb1RFMkp0OTRFblVKZERzNnhGc2plSXRkTEZqV1RfdldMd0xxVzlVQXpvWFJlejlWbTBWVlhtZmpWZWtpMjQ3VjRrRWFPR0J5Zjc0eTlXWko3R3VVMXE3UmNkclA3VzBjVUI2a0NUQlBLT0p1d2c?oc=5",
-          "tanggal_wit": "2 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "2 Des 2026",
-      "published_iso": "2026-12-02T13:33+09:00",
-      "umur_jam": 60.7,
-      "link": "https://mediaprorakyat.com/2026/12/02/pantau-situasi-kamtibmas-bupati-yohanis-manibuy-dan-tokoh-adat-sougb-imbau-warga-tetap-tenang-dan-tidak-terprovokasi/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Video Cepat 9:16",
-        "editor_mode": "4x5",
-        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Bupati Teluk Bintuni, Yohanis Manibuy, S.E., M.H., turun langsung ke lapangan untuk memantau situasi keamanan dan ketertiban masyarakat (Sitkamtibmas) di wilayah Kabupaten Teluk Bintuni, Rabu (2/12/2026).\n\n“Perlu diketahui bahwa maksud dan tujuan kami turun langsung memantau situasi hari ini adalah untuk memastikan kondisi di Teluk Bintuni tetap aman dan kondusif. Kami mengimbau seluruh lapisan masyarakat agar tidak mudah terprovokasi oleh isu-isu yang belum jelas kebenarannya,” ujar Yohanis Manibuy.\n\nIa mengajak seluruh elemen masyarakat untuk bersama-sama menjaga keamanan dan ketertiban di Tanah Sisar Matiti, Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (+1 media) (2 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -682,7 +763,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "5 Nov 2026",
       "published_iso": "2026-11-05T17:00+09:00",
-      "umur_jam": 705.2,
+      "umur_jam": 714.8,
       "link": "https://klikpapua.com/papua-barat/teluk-bintuni/babo-ditata-jadi-pusat-pertumbuhan-ekonomi-baru-aset-bp-tangguh-akan-dihibahkan-ke-pemda-teluk-bintuni.html",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -726,7 +807,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T01:27+09:00",
-      "umur_jam": 48.8,
+      "umur_jam": 58.3,
       "link": "https://rri.co.id/manokwari/regional/2949698/bupati-anisto-pastikan-situasi-keamanan-di-teluk-bintuni-sudah-kondusif",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -770,7 +851,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "2 Des 2026",
       "published_iso": "2026-12-02T17:48+09:00",
-      "umur_jam": 56.4,
+      "umur_jam": 66.0,
       "link": "https://rri.co.id/manokwari/regional/2948575/bupati-teluk-bintuni-amankan-situasi-demontrasi-buntut-kejadian-kendari",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -814,7 +895,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "1 Des 2026",
       "published_iso": "2026-12-01T11:03+09:00",
-      "umur_jam": 87.2,
+      "umur_jam": 96.7,
       "link": "https://rri.co.id/manokwari/berita-video/54030/hut-korpri-ke-55-rsud-teluk-bintuni-gelar-donor-darah-untuk-penuhi-stok",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -858,7 +939,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "30 Nov 2026",
       "published_iso": "2026-11-30T17:40+09:00",
-      "umur_jam": 104.6,
+      "umur_jam": 114.1,
       "link": "https://rri.co.id/manokwari/info-pemda/2941393/hut-ke-55-korpri-asn-bintuni-diajak-utamakan-pelayanan-publik",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -869,102 +950,6 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. RRI.co.id",
       "caption_seo": "HUT ke-55 Korpri, ASN Bintuni Diajak Utamakan Pelayanan Publik.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (30 Nov 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-22e6f92bac",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 63,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Tim SAR Gabungan Berhasil Temukan Korban Terjatuh dari Kapal Fajar Mulia di Pelabuhan Bintuni",
-      "card_headline": "Tim SAR Gabungan Berhasil Temukan Korban Terjatuh dari Kapal Fajar Mulia di Pelabuhan *Bintuni*",
-      "subline": "Pencarian Hampir Dua Hari Terhalang Arus Kuat dan Kekeruhan Perairan Teluk Bintuni.",
-      "poin_resume": [
-        "Pencarian Hampir Dua Hari Terhalang Arus Kuat dan Kekeruhan Perairan Teluk Bintuni.",
-        "Alamat email Anda tidak akan dipublikasikan. Ruas yang wajib ditandai *.",
-        "Simpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Tabura Pos",
-      "sumber_display": "Tabura Pos (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Tabura Pos",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ1JieHZOUEViVS1mODNEd0dmbnV2MUFldm50dy1vOWdIRkRIUnA4bVZsVm5TeEJDY1dHMVFGWV8yS2VoTlowUU85YVpUdUJqbVMtanR3TEhRNVEtUXRTNHJ1RWd3VG9fMzZwem8ySU1HYXc4R3preEJXVDd3Yk1iT3RmeVRVaGpBWnF3RFhpMU5oVjI0VnFTXzE4cW83ZC03QVdMOTZZMUY3dzV4LU9MTW5PU0k0cGRFdnVud0ttb3RJdm85?oc=5",
-          "tanggal_wit": "17 Nov 2026"
-        },
-        {
-          "nama": "Tribunnews.com",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT0lvbExEQXNxb2RWMjRNQVYwdWd5aTV1TmNELXEzSjNvZzNoZUJfbmxxbm9Rb0ZfTXA5OXVTWFFZbEEzOUo2NWtTaHpZUTIzYThGN0JlQ2V3Q3NQMlBJTU5ncXJIbU1pUlN5eDlpejRHWm9BUTBBWDRIRnRTNFFKOEp5OXBDZmN6OU1LSEY5VFpab0FGTmdHYTc0Ty1iUFpoSjdkako1bzBkNWFFYk1HejdwZ2QxYkRjNzJYRjNBbHJHcFE1aVVjRHhzZm56TWZjMllxa0Rqdw?oc=5",
-          "tanggal_wit": "17 Nov 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "17 Nov 2026",
-      "published_iso": "2026-11-17T17:00+09:00",
-      "umur_jam": 417.2,
-      "link": "https://taburapos.co/2026/11/17/tim-sar-gabungan-berhasil-temukan-korban-terjatuh-dari-kapal-fajar-mulia-di-pelabuhan-bintuni/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Video Cepat 9:16",
-        "editor_mode": "4x5",
-        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Pencarian Hampir Dua Hari Terhalang Arus Kuat dan Kekeruhan Perairan Teluk Bintuni.\n\nAlamat email Anda tidak akan dipublikasikan. Ruas yang wajib ditandai *.\n\nSimpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tabura Pos (+1 media) (17 Nov 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-15dfbdc81c",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 61,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Situasi Aman, Sekolah di Teluk Bintuni Kembali Belajar Tatap Muka Mulai Kamis",
-      "card_headline": "Situasi Aman, Sekolah di *Teluk Bintuni* Kembali Belajar Tatap Muka Mulai Kamis",
-      "subline": "Seiring membaiknya situasi keamanan, Dinas Pendidikan, Kebudayaan, Pemuda dan Olahraga Kabupaten Teluk Bintuni…",
-      "poin_resume": [
-        "Seiring membaiknya situasi keamanan, Dinas Pendidikan, Kebudayaan, Pemuda dan Olahraga Kabupaten Teluk Bintuni resmi mencabut kebijakan pembelajaran daring. Mulai Kamis, 3 Desember 2026, seluruh peserta didik dari jenjang TK/PAUD, SD, SMP hingga SMA/SMK kembali belajar secara tatap muka di sekolah.",
-        "Alamat email Anda tidak akan dipublikasikan. Ruas yang wajib ditandai *.",
-        "Simpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Tabura Pos",
-      "sumber_display": "Tabura Pos",
-      "sumber_count": 1,
-      "sumber_list": [
-        {
-          "nama": "Tabura Pos",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHlkejZvMkR3VUQ1ZlltT2NnWXB4SWk1VkdYcldZd1AyMXRZd3JpaXhia3I5Ukd3MHkwVUZRUi1DV1JQS0tmMGl4RzdTSnBYQzN4bmNTS2NHbHlIWDRCWExFeGVtMkx4amRUT3ZReWhhNHJPSVU5bVc5dlgxOWlMWjZnbUNLNEJ1anE2eXBTODE5SzFidm05VHNLeFVZYVFJTWw4bW9oSHFhdjAydFE?oc=5",
-          "tanggal_wit": "3 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Media Terverifikasi",
-      "tanggal_wit": "3 Des 2026",
-      "published_iso": "2026-12-03T19:41+09:00",
-      "umur_jam": 30.6,
-      "link": "https://taburapos.co/2026/12/03/situasi-aman-sekolah-di-teluk-bintuni-kembali-belajar-tatap-muka-mulai-kamis/",
-      "rekomendasi_format": {
-        "kode": "story",
-        "label": "IG Story (Cepat)",
-        "editor_mode": "story",
-        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Seiring membaiknya situasi keamanan, Dinas Pendidikan, Kebudayaan, Pemuda dan Olahraga Kabupaten Teluk Bintuni resmi mencabut kebijakan pembelajaran daring. Mulai Kamis, 3 Desember 2026, seluruh peserta didik dari jenjang TK/PAUD, SD, SMP hingga SMA/SMK kembali belajar secara tatap muka di sekolah.\n\nAlamat email Anda tidak akan dipublikasikan. Ruas yang wajib ditandai *.\n\nSimpan nama, email, dan situs web saya pada peramban ini untuk komentar saya berikutnya.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tabura Pos (3 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1005,7 +990,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T13:01+09:00",
-      "umur_jam": 13.2,
+      "umur_jam": 22.8,
       "link": "https://databoks.katadata.co.id/lingkungan/statistik/29bbb55352d7174/peringatan-dini-cuaca-papua-barat-hujan-lebat-disertai-petir-siang-ini-mulai-pukul-14-34-wib",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1062,7 +1047,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T21:12+09:00",
-      "umur_jam": 5.0,
+      "umur_jam": 14.6,
       "link": "https://www.antaranews.com/berita/5899343/kapolda-papua-barat-daya-apresiasi-kesadaran-masyarakat-jaga-keamanan",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1119,7 +1104,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T16:54+09:00",
-      "umur_jam": 9.3,
+      "umur_jam": 18.9,
       "link": "https://kapabar.com/2026/12/04/polda-papua-barat-daya-salurkan-bantuan-dan-trauma-healing-untuk-pengungsi-di-malanu/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1176,7 +1161,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T14:33+09:00",
-      "umur_jam": 11.7,
+      "umur_jam": 21.2,
       "link": "https://www.antaranews.com/foto/5898251/pascakerusuhan-gubernur-papua-barat-daya-imbau-masyarakat-tidak-mudah-terprovokasi",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1187,51 +1172,6 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. ANTARA News",
       "caption_seo": "Gubernur Papua Barat Daya Elisa Kambu (kanan) bersama Ketua Tim Penggerak PKK Orpa Kambu (kedua kanan) mengecek lokasi kebakaran di Kelurahan Malanu Kota Sorong, Papua Barat Daya, Kamis (3/12/2026). Gubernur Elisa Kambu mengimbau agar masyarakat untuk tidak mudah terprovokasi oleh berita hoaks dan dapat menjaga suasan kondusif agar kericuhan dapat diredam dan tidak terjadi lagi. ANTARA FOTO/Olha Mulalinda/YU.\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nKirim Komentar menjadi tanggung-jawab Anda sesuai UU ITE.\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: ANTARA News (+2 media) (4 Des 2026)\n📷 Foto: Dok. ANTARA News\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-c71f382cc0",
-      "wilayah": "papua_barat",
-      "wilayah_label": "Papua Barat & PBD",
-      "score": 85,
-      "cat_idx": 1,
-      "cat_label": "BREAKING NEWS",
-      "title": "Peringatan Dini BMKG: Papua Barat Berpotensi Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 15.14 WIB",
-      "card_headline": "Peringatan Dini BMKG: *Papua Barat* Berpotensi Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 15.14 WIB",
-      "subline": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis.",
-      "poin_resume": [
-        "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».",
-        "Dari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–25°C dengan kondisi cerah berawan. Udara panas pada siang hari yang bertemu kelembapan tinggi memang memicu pertumbuhan awan hujan menjelang sore dan malam.",
-        "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua Barat pada Jumat, 4 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir sore ini, berlaku pukul 15.14 hingga 18.14 WIB. BMKG menetapkan tingkat keparahan kategori sedang."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Papua Barat",
-      "sumber_utama": "Databoks",
-      "sumber_display": "Databoks",
-      "sumber_count": 1,
-      "sumber_list": [
-        {
-          "nama": "Databoks",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQU8yN2V0Q3FOQlFnUGNkQW1oQjdtaFgzdGhKN01zRnh1TERoMWpPZkpWN0NCNDN4TWdSVE1iQkdyckh2OFExdjgyby1wU0d4V0NUcGxnQnF1LWdoU2JrcGs1blpRZl9INklacE5xQVRLVDJlNkpGMGVQQWVmV2tMVFRwQklsOUQ0S3VXbE9mYml1MTgyMjQ2Tms0QXZUQWhyQThHQ1UySjlubE1uMzNoemplak9xQmdkdmF4RTItOXZ6MFh2YWd1ZGVjd05kRnNoa2ktdHVRTlpDSHd6eDNXcFd5OUJuMmU2SVozR3FDVVRFZDVidkdLWlVVRTNXNk0?oc=5",
-          "tanggal_wit": "4 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "4 Des 2026",
-      "published_iso": "2026-12-04T11:41+09:00",
-      "umur_jam": 14.6,
-      "link": "https://databoks.katadata.co.id/lingkungan/statistik/e5db09006ea67ee/peringatan-dini-bmkg-papua-barat-berpotensi-hujan-lebat-disertai-petir-sore-ini-mulai-pukul-15-14-wib",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Story + Video Cepat 9:16",
-        "editor_mode": "story",
-        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
-      },
-      "tagar_topik": "#cuacabintuni",
-      "kredit_foto_saran": "Dok. Databoks",
-      "caption_seo": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».\n\nDari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–25°C dengan kondisi cerah berawan. Udara panas pada siang hari yang bertemu kelembapan tinggi memang memicu pertumbuhan awan hujan menjelang sore dan malam.\n\nBadan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua Barat pada Jumat, 4 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir sore ini, berlaku pukul 15.14 hingga 18.14 WIB. BMKG menetapkan tingkat keparahan kategori sedang.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (4 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1271,7 +1211,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "2 Des 2026",
       "published_iso": "2026-12-02T21:09+09:00",
-      "umur_jam": 53.1,
+      "umur_jam": 62.6,
       "link": "https://rri.co.id/biak/berita-foto/60776/kawal-listrik-nataru-pln-uiw-papua-dan-papua-barat-siagakan-914-personel-di-65-posko",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1302,8 +1242,8 @@
       "resume_dari_artikel": true,
       "lokasi": "Papua Barat Daya",
       "sumber_utama": "Tribratanews",
-      "sumber_display": "Tribratanews (+3 media)",
-      "sumber_count": 4,
+      "sumber_display": "Tribratanews (+2 media)",
+      "sumber_count": 3,
       "sumber_list": [
         {
           "nama": "Tribratanews",
@@ -1318,15 +1258,9 @@
           "tanggal_wit": "2 Des 2026"
         },
         {
-          "nama": "Papuanewsonline.com",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQ2pKWmtNc0NSX1Ewc2VJOTBZcDNIRWZsdXRDVGp3VGVnaWQ0c1JGaDczSl9NRjROSDkzUl81VEFEeFU0SERrSkxSUlJjWmQzVm90MHFnQUFMSDRFeGl5NTNJRVI5QlpSbnB0c1p0Q0JaMTAyaFhWbjlJamhxYVZSZk43SDRtd3FobmFvQ1lOaEdxWlRWU1lZUVhmNW04Rk1GSDFYc2xGTXotSVlRdUFiNmJGZ0I2VWt4MkdQVFdiV05lUGs?oc=5",
-          "tanggal_wit": "2 Des 2026"
-        },
-        {
           "nama": "detikNews",
           "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSW9uSEc0Mk5qQnB3QV9TeG1CNmdhbGxGQmd6OGZpeWJPN1BzdUdOSWZISk5xdW1ZMXN3OVhhd1VlcEVLYTN0LUtfVjkzX3FIcGdNQTBtNDYtNlFnWGk2THpGNkZnenBGUGg3TXBwQlZId1pwQVctNDNaY3NHTGdpNGdYN2VTcmJUNHJBdjhIRFIzNVF2ODdWMEp2clppS25ONUNnWk9iQ0ZubGhGWHV2VF9B0gG-AUFVX3lxTE5Kajd6YnpfTFlleWh2bHBmMUt0X3IzZHNTS2hGYUpsSDFnb2NoSzRDT2dqNkhpQml2T0R1N2hLbFhxRU81RHNaRFJPaERDQ0xIZ1NqTzBSaUlfdVA3dnFTTVVTdFMxMmYtSGFRRUl3Qlp6T2hDakZjZEhuVjI5SmkzV3JBd2pMa3FVYk01azlQYjBNdXBQamtOTnpjYlM5b2l0NTBfbTVNV3dfSWRObHJ4RFZXcGhxMHR3RVRfT1E?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQX2I4XzN3UU5MRnlyT3JHUzNOS0g1NTlpbUEtRmJ2Q0F4X2tCRU84ZDUwVE5COUgxTkJQYUxiLXlpTThVSk9sLUU1dzItbVdXanpDQkZLYVM5WkxBNkRtd1FZWWVKdWI4UkJobWpIdVdBNjRlN1FWeThXMWZka2FuSU9YTFFiTzdwU2FCeE8xd2hQZ19uWnZoUG5iTmRwZFBxVllHV1FRU3R6Y1BOVDZfcUEweGhxS0lK0gG-AUFVX3lxTE5Kajd6YnpfTFlleWh2bHBmMUt0X3IzZHNTS2hGYUpsSDFnb2NoSzRDT2dqNkhpQml2T0R1N2hLbFhxRU81RHNaRFJPaERDQ0xIZ1NqTzBSaUlfdVA3dnFTTVVTdFMxMmYtSGFRRUl3Qlp6T2hDakZjZEhuVjI5SmkzV3JBd2pMa3FVYk01azlQYjBNdXBQamtOTnpjYlM5b2l0NTBfbTVNV3dfSWRObHJ4RFZXcGhxMHR3RVRfT1E?oc=5",
           "tanggal_wit": "1 Des 2026"
         }
       ],
@@ -1334,7 +1268,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T17:17+09:00",
-      "umur_jam": 33.0,
+      "umur_jam": 42.5,
       "link": "https://tribratanews.polri.go.id/article/polda-papua-barat-daya-catat-22-polisi-terluka-saat-amankan-kericuhan-sorong",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1344,7 +1278,7 @@
       },
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. Tribratanews",
-      "caption_seo": "Sorong. Kericuhan yang terjadi di Kota Sorong pada 2 Desember 2026 menyebabkan 22 personel Polri mengalami luka-luka saat menjalankan tugas pengamanan.\n\n\"Sebanyak 22 personel mengalami luka-luka. Saat ini ada yang menjalani perawatan intensif, rawat jalan, maupun mengalami luka ringan,\" katanya di Sorong, Kamis (03/12/2026).\n\nKericuhan tersebut tidak hanya berdampak terhadap aparat keamanan, tetapi juga menimbulkan kerugian bagi masyarakat. Sejumlah toko milik warga dilaporkan dijarah, sementara fasilitas umum dan kantor pemerintahan mengalami kerusakan.\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: Tribratanews (+3 media) (3 Des 2026)\n📷 Foto: Dok. Tribratanews\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "caption_seo": "Sorong. Kericuhan yang terjadi di Kota Sorong pada 2 Desember 2026 menyebabkan 22 personel Polri mengalami luka-luka saat menjalankan tugas pengamanan.\n\n\"Sebanyak 22 personel mengalami luka-luka. Saat ini ada yang menjalani perawatan intensif, rawat jalan, maupun mengalami luka ringan,\" katanya di Sorong, Kamis (03/12/2026).\n\nKericuhan tersebut tidak hanya berdampak terhadap aparat keamanan, tetapi juga menimbulkan kerugian bagi masyarakat. Sejumlah toko milik warga dilaporkan dijarah, sementara fasilitas umum dan kantor pemerintahan mengalami kerusakan.\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: Tribratanews (+2 media) (3 Des 2026)\n📷 Foto: Dok. Tribratanews\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1356,12 +1290,13 @@
       "cat_label": "KABAR TERKINI",
       "title": "Ratusan personel Brimob Kelapa Dua Depok perkuat pengamanan di Papua Barat Daya",
       "card_headline": "Ratusan personel Brimob Kelapa Dua Depok perkuat pengamanan di *Papua Barat Daya*",
-      "subline": "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.",
+      "subline": "Sejumlah personel Korps Brigade Mobil (Brimob) Polri dari Kelapa Dua Depok Jawa Barat tiba di Bandar Udara Domine…",
       "poin_resume": [
-        "Ratusan personel Brimob Kelapa Dua Depok perkuat pengamanan di Papua Barat Daya.",
-        "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni."
+        "Sejumlah personel Korps Brigade Mobil (Brimob) Polri dari Kelapa Dua Depok Jawa Barat tiba di Bandar Udara Domine Eduard Osok, Kota Sorong, Papua Barat Daya, Kamis (3/12/2026). Korps Brigade Mobil (Korbrimob) Polri mengerahkan sebanyak 200 personel atau dua Satuan Setingkat Kompi (SSK) dari Markas Komando (Mako) Korps Brimob Kelapa Dua Depok Jawa Barat untuk memperkuat pengamanan di Provinsi Papua Barat Daya pascakerusuhan. ANTARA FOTO/Olha Mulalinda/nym.",
+        "Dilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.",
+        "Kirim Komentar menjadi tanggung-jawab Anda sesuai UU ITE."
       ],
-      "resume_dari_artikel": false,
+      "resume_dari_artikel": true,
       "lokasi": "Papua Barat Daya",
       "sumber_utama": "ANTARA News",
       "sumber_display": "ANTARA News (+2 media)",
@@ -1390,7 +1325,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "3 Des 2026",
       "published_iso": "2026-12-03T13:43+09:00",
-      "umur_jam": 36.5,
+      "umur_jam": 46.1,
       "link": "https://m.antaranews.com/amp/berita/5895567/ratusan-personel-brimob-kelapa-dua-depok-perkuat-pengamanan-di-papua-barat-daya",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1400,7 +1335,264 @@
       },
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. ANTARA News",
-      "caption_seo": "Ratusan personel Brimob Kelapa Dua Depok perkuat pengamanan di Papua Barat Daya.\n\nPerkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: ANTARA News (+2 media) (3 Des 2026)\n📷 Foto: Dok. ANTARA News\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "caption_seo": "Sejumlah personel Korps Brigade Mobil (Brimob) Polri dari Kelapa Dua Depok Jawa Barat tiba di Bandar Udara Domine Eduard Osok, Kota Sorong, Papua Barat Daya, Kamis (3/12/2026). Korps Brigade Mobil (Korbrimob) Polri mengerahkan sebanyak 200 personel atau dua Satuan Setingkat Kompi (SSK) dari Markas Komando (Mako) Korps Brimob Kelapa Dua Depok Jawa Barat untuk memperkuat pengamanan di Provinsi Papua Barat Daya pascakerusuhan. ANTARA FOTO/Olha Mulalinda/nym.\n\nDilarang keras mengambil konten, melakukan crawling atau pengindeksan otomatis untuk AI di situs web ini tanpa izin tertulis dari Kantor Berita ANTARA.\n\nKirim Komentar menjadi tanggung-jawab Anda sesuai UU ITE.\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: ANTARA News (+2 media) (3 Des 2026)\n📷 Foto: Dok. ANTARA News\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-c71f382cc0",
+      "wilayah": "papua_barat",
+      "wilayah_label": "Papua Barat & PBD",
+      "score": 79,
+      "cat_idx": 1,
+      "cat_label": "BREAKING NEWS",
+      "title": "Peringatan Dini BMKG: Papua Barat Berpotensi Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 15.14 WIB",
+      "card_headline": "Peringatan Dini BMKG: *Papua Barat* Berpotensi Hujan Lebat Disertai Petir Sore Ini, Mulai Pukul 15.14 WIB",
+      "subline": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis.",
+      "poin_resume": [
+        "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».",
+        "Dari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–25°C dengan kondisi cerah berawan. Udara panas pada siang hari yang bertemu kelembapan tinggi memang memicu pertumbuhan awan hujan menjelang sore dan malam.",
+        "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua Barat pada Jumat, 4 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir sore ini, berlaku pukul 15.14 hingga 18.14 WIB. BMKG menetapkan tingkat keparahan kategori sedang."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Papua Barat",
+      "sumber_utama": "Databoks",
+      "sumber_display": "Databoks",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "Databoks",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQQU8yN2V0Q3FOQlFnUGNkQW1oQjdtaFgzdGhKN01zRnh1TERoMWpPZkpWN0NCNDN4TWdSVE1iQkdyckh2OFExdjgyby1wU0d4V0NUcGxnQnF1LWdoU2JrcGs1blpRZl9INklacE5xQVRLVDJlNkpGMGVQQWVmV2tMVFRwQklsOUQ0S3VXbE9mYml1MTgyMjQ2Tms0QXZUQWhyQThHQ1UySjlubE1uMzNoemplak9xQmdkdmF4RTItOXZ6MFh2YWd1ZGVjd05kRnNoa2ktdHVRTlpDSHd6eDNXcFd5OUJuMmU2SVozR3FDVVRFZDVidkdLWlVVRTNXNk0?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "4 Des 2026",
+      "published_iso": "2026-12-04T11:41+09:00",
+      "umur_jam": 24.1,
+      "link": "https://databoks.katadata.co.id/lingkungan/statistik/e5db09006ea67ee/peringatan-dini-bmkg-papua-barat-berpotensi-hujan-lebat-disertai-petir-sore-ini-mulai-pukul-15-14-wib",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Story + Video Cepat 9:16",
+        "editor_mode": "story",
+        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
+      },
+      "tagar_topik": "#cuacabintuni",
+      "kredit_foto_saran": "Dok. Databoks",
+      "caption_seo": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».\n\nDari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–25°C dengan kondisi cerah berawan. Udara panas pada siang hari yang bertemu kelembapan tinggi memang memicu pertumbuhan awan hujan menjelang sore dan malam.\n\nBadan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua Barat pada Jumat, 4 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir sore ini, berlaku pukul 15.14 hingga 18.14 WIB. BMKG menetapkan tingkat keparahan kategori sedang.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (4 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-079b29d5c2",
+      "wilayah": "papua",
+      "wilayah_label": "Papua Umum",
+      "score": 85,
+      "cat_idx": 3,
+      "cat_label": "BEDAH FAKTA",
+      "title": "BI optimistis ekonomi Papua tumbuh lebih kuat pada 2027",
+      "card_headline": "BI optimistis ekonomi *Papua* tumbuh lebih kuat pada 2027",
+      "subline": "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut…",
+      "poin_resume": [
+        "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut didasarkan pada prakiraan perbaikan ekonomi Papua pada 2026 yang diperkirakan berlanjut hingga 2027.",
+        "Sementara itu BPS mencatat pertumbuhan ekonomi Papua secara tahunan (yoy) pada kuartal I 2026 sebesar 4,96 persen, kuartal II 4,49 persen dan di Kuartal III turun menjadi 2,99 persen.",
+        "\"Salah satu faktor yang mendukung prospek tersebut adalah terjaga stabilitas harga,\" katanya pada kegiatan Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jayapura, Kamis."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Tanah Papua",
+      "sumber_utama": "ANTARA News Papua",
+      "sumber_display": "ANTARA News Papua (+3 media)",
+      "sumber_count": 4,
+      "sumber_list": [
+        {
+          "nama": "ANTARA News Papua",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUFURmR5QUE5RjAybFRQLWZfQjR4R3lPT21ja1NqZEFyTUFFaGQzYmR5bTRocWlZMWd1aXJNaXpxRGJVVXhBa0FHLUMwLXM5VzljZ2VqS3V3QjV0NFVJeUlNa1BqUkg4SEJiaUhYeUpoUzRmendlRllnYjQ4bUQ3VHhnbTZsbXd1NWx3SFcyU1k2dlJDQklrRHpSTVQ4VGc?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "rayatimes.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXJYdEZ6OV94N3pac09uZEtiSVF4RVh5VWZYejZ0cWpFVW91YVFtbndnVTNzcVZDSk1oek1zQjZ2VjFGN3ZQYW9EYk1oMVV2cDc1U1JpQ0lneGFjQVVxRVE4Y3FYcURIaW81SFpXRXktV09Tal9lT19RSm80UWh3bk9kUXFWcEpack9pNFZJcndhQU05b1E?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "ANTARA News",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcm5GVUpWUHhDdDI3cTZoNl9sS1AtWktfaW5YQmxBMDZvZENmMmlnWi1PX1ZSeGdPenRMcjFIbkFLTWUzbUVhMG5jbERxVlo3cHVkWlZqdUtwc0laa1cyS3l0aGJVZ3NWdDdVMll2NG5pMm4wNHJIUTZxbFE1cF9QdEF1c1NsU1ZNVXJSdm1NNDhrTEZpNFE2NlFYQWNrNnZLM1RrSg?oc=5",
+          "tanggal_wit": "3 Des 2026"
+        },
+        {
+          "nama": "berita prioritas",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVVNHYXpTRUVEMDNTcEJ4cDA2aGdXMktVemE0VWctczE5cFBwWUVoNEpWR3MzOXpFM3l5R2JNVWoyQ1FodjhMYnJSWGRIZmEyWldtWTdvQldQYlg5dDNzN3ZMRFByUlREVkYyUExpa2E4eTVpb2E0N0h0N3haaUo1ZFBUb2h1T0Y3LUE2aA?oc=5",
+          "tanggal_wit": "3 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "4 Des 2026",
+      "published_iso": "2026-12-04T19:57+09:00",
+      "umur_jam": 15.8,
+      "link": "https://papua.antaranews.com/berita/772171/bi-optimistis-ekonomi-papua-tumbuh-lebih-kuat-pada-2027",
+      "rekomendasi_format": {
+        "kode": "bedah_fakta",
+        "label": "Feed 4:5 / Bahan Bedah Fakta",
+        "editor_mode": "4x5",
+        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
+      },
+      "tagar_topik": "#bedahfaktabintuni",
+      "kredit_foto_saran": "Dok. ANTARA News Papua",
+      "caption_seo": "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut didasarkan pada prakiraan perbaikan ekonomi Papua pada 2026 yang diperkirakan berlanjut hingga 2027.\n\nSementara itu BPS mencatat pertumbuhan ekonomi Papua secara tahunan (yoy) pada kuartal I 2026 sebesar 4,96 persen, kuartal II 4,49 persen dan di Kuartal III turun menjadi 2,99 persen.\n\n\"Salah satu faktor yang mendukung prospek tersebut adalah terjaga stabilitas harga,\" katanya pada kegiatan Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jayapura, Kamis.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: ANTARA News Papua (+3 media) (4 Des 2026)\n📷 Foto: Dok. ANTARA News Papua\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-88ddd11b49",
+      "wilayah": "papua",
+      "wilayah_label": "Papua Umum",
+      "score": 85,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "TelkomGroup Perkuat Jaringan Telekomunikasi di Papua",
+      "card_headline": "TelkomGroup Perkuat Jaringan Telekomunikasi di *Papua*",
+      "subline": "Penanganan dilakukan melalui pemeriksaan kondisi jaringan secara berkala, pengoptimalan infrastruktur pendukung…",
+      "poin_resume": [
+        "Penanganan dilakukan melalui pemeriksaan kondisi jaringan secara berkala, pengoptimalan infrastruktur pendukung, dan peningkatan kesiapan personel teknis. Koordinasi operasional juga diperkuat untuk memastikan gangguan yang ditemukan dapat segera ditindaklanjuti sesuai kebutuhan masing-masing wilayah.",
+        "Berdasarkan pemantauan hingga Kamis (3/12) pukul 10.00 WIT, beberapa bagian jaringan backbone dan akses telekomunikasi masih membutuhkan penanganan. Wilayah yang terdampak meliputi Sorong, Manokwari, Timika, dan Wamena.",
+        "Menurut Amin, perusahaan turut menyiapkan sejumlah alternatif untuk mempertahankan ketersediaan layanan ketika infrastruktur utama mengalami gangguan."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Tanah Papua",
+      "sumber_utama": "SuaraGarut.ID",
+      "sumber_display": "tvOneNews (+7 media)",
+      "sumber_count": 8,
+      "sumber_list": [
+        {
+          "nama": "tvOneNews",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdW5hZlR2WHZIMUU5WUZfOHR3NThvNGItUDJqZjZlQWRYV3JIWWtjV0RzN3NudEQyOFpfQUl2OHMxWkQyazlJcnJneWFsenIzanc5MzMyZDhOWmNuaWQ4R25VTVg5S2prTmdsbkI1MWIyWFo3SWZyY2Znd2NjeVpyM0tlOVZJTEhIbi1mRDBFRGo4YU1mdkhWSGpHME5zcGtvbkRr0gGoAUFVX3lxTE85Rl9LS2hqVDNrWnB4ZTFLVkllSEJHVDN6OVZ6dXM1cGxkNVcxQmxDSFVOeERzTTIzVm1wTlJUS1pBaTBZNlRZUTI0UnYwa29hbHlCZmg1U1dwd1NDVnU3Y0lxMkg5akFIU2o0NEMzMjhVUEl5ZFY1T3NuZGNVekZZS0w3NkN3STNWa1J4SVpremhhOFpnd3VRSVRFSlAtNDdRZDNfTjR1Yw?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "www.suaralandak.co.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5oUjFjVWtBMG9zNmh1anZ5LTdxNGFqRXBMNFA4YWZZMU9sVGZjN09HalBXWS1zLWs0aGJNdTFzdWszWDljYVptZWgyOUVZYXRqMVBsR2xfM2JrYnZVTzBSdWNWTy1rX2RvNjhGeWllaFMzVk44VHU2YlFYQQ?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "cwibc.co.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zdDRUNzFpbHZDLTNWQjk1cFo2TTR3cWpYRURxQ1VKRF9zNHFkN0VLMUt3TWhRN0RLNnpUMV9sbW9vM2pnSG5Fbjg1VHdDcHA5UFBqcVlFakk4OHo4andMNFNLeERfVUctalktYlNGWXZpNFk?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "شبكة تواصل الإخبارية",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5NVTNWcjRrWWpLbjB3eUVMU0daUVN4WjVkMzgtcTJZbTZFV3UwdTlMS28xVW5RNVk3clp1d1JMSklDVmJWYlpYaG5fVG9McDVLVUJ3?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "SuaraGarut.ID",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NRzlKc3NMUmdRcERBZk9yQkFkd1lQSDlfZEFVcGMtckplNV9VVFM2RWY2NTBpNENlTWxPYW1aT0xJWEQzSEQ4bnlJeXQwRmZlQ1c1VzdEWXlJMUpxM01WWFYwWkwtN0E?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "Demokratis.co.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WbW0wSExhT055WVczOXFKQVNhTk92RndmQzdCZU4xVkE4MDBtUU1reF9udXJqTG4wbjF3UEFGcXZRUXdRdnhNT1E1MmN4SmJEYzNCbnBJVEY5WWtHSC1fTUc2XzRrb0t4SENsNQ?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "Lensa Hukum",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoZUJZS0xSQnRpdTZndUZZazM3MmRxMHJBUUQ5ZTBYM003SG54T1NlQWkzcEg2MXpsaHFoaFlJcTJiSU1RRHBKOGdiNVU4ZDQ1Y3E0RlBnZ0ZOTDhrVno2dlB5eTk3Zk16WWpB?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "Peradaban.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81a21FUDk5WTBkSnkzZEF2R2hsRDduXzNtdWU5ODdTWmZGaVYwbl9QZ2hxbEFhT2JiRWtHc2NFX29PbUwyYnN4QmRCWmc4RS0zVXFyOGp2ZW1LV0dvU25fbDB2a3NMSVk?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "4 Des 2026",
+      "published_iso": "2026-12-04T14:26+09:00",
+      "umur_jam": 21.3,
+      "link": "https://suaragarut.id/telkomgroup-perkuat-jaringan-papua",
+      "rekomendasi_format": {
+        "kode": "story",
+        "label": "IG Story (Cepat)",
+        "editor_mode": "story",
+        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. SuaraGarut.ID",
+      "caption_seo": "Penanganan dilakukan melalui pemeriksaan kondisi jaringan secara berkala, pengoptimalan infrastruktur pendukung, dan peningkatan kesiapan personel teknis. Koordinasi operasional juga diperkuat untuk memastikan gangguan yang ditemukan dapat segera ditindaklanjuti sesuai kebutuhan masing-masing wilayah.\n\nBerdasarkan pemantauan hingga Kamis (3/12) pukul 10.00 WIT, beberapa bagian jaringan backbone dan akses telekomunikasi masih membutuhkan penanganan. Wilayah yang terdampak meliputi Sorong, Manokwari, Timika, dan Wamena.\n\nMenurut Amin, perusahaan turut menyiapkan sejumlah alternatif untuk mempertahankan ketersediaan layanan ketika infrastruktur utama mengalami gangguan.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: tvOneNews (+7 media) (4 Des 2026)\n📷 Foto: Dok. SuaraGarut.ID\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-8bed78423b",
+      "wilayah": "papua",
+      "wilayah_label": "Papua Umum",
+      "score": 83,
+      "cat_idx": 4,
+      "cat_label": "EVENT & WARGA",
+      "title": "680 Mahasiswa dari 23 Provinsi Aceh hingga Papua Terima Beasiswa Pertamina 2026",
+      "card_headline": "680 Mahasiswa dari 23 Provinsi Aceh hingga *Papua* Terima Beasiswa Pertamina 2026",
+      "subline": "Menjelang HUT ke-69, PT Pertamina (Persero) memperkuat kontribusinya dalam mencetak generasi muda Indonesia…",
+      "poin_resume": [
+        "Menjelang HUT ke-69, PT Pertamina (Persero) memperkuat kontribusinya dalam mencetak generasi muda Indonesia melalui pengembangan Beasiswa Pertamina. Program yang sebelumnya dikenal sebagai Beasiswa Sobat Bumi ini diperkuat melalui rebranding menjadi Beasiswa Pertamina, sebagai bagian dari semangat Energizing Indonesia yang tidak hanya menghadirkan energi untuk negeri, tetapi juga mendorong peningkatan kualitas sumber daya manusia.",
+        "Penguatan identitas tersebut ditandai melalui inaugurasi Beasiswa Pertamina bertema “Satu Nama, Satu Energi untuk Negeri” di Ballroom Grha Pertamina, Jakarta, Jumat (4/12)."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Tanah Papua",
+      "sumber_utama": "kumparan",
+      "sumber_display": "RM.ID (+3 media)",
+      "sumber_count": 4,
+      "sumber_list": [
+        {
+          "nama": "RM.ID",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmFoRUlsREllRHdYaUpFa1NOWWxzOHJsWUI3SFZTVjhUZmpCalhTcFE0U2JENTNrRnlpSjE2V1dWRkVxcTFySWN6VTVESXRPSWE1b1Q2U1ViOXZiM1prRENia0RYSFNGZm1DZ0F0TExPX1Y2aTc5bThldE1JMDRkQTNPaEJjM1MwMk11TmxmaVpvTTJmOHgwbEgxSE1IYmQ5d3p2Zk93c194bEpLZ0phcWZpVQ?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "kumparan",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOQ0JWV2Y2b2hQN3FDaHdOa0dwYmtVZEhDRnBXRHpRWmxaVFlYTkp3clJiVDRUNHA3Q05GTjFwdzN4RmtJZFlsblY4STF6U3NoZXJUZndtclE0OHV6MEFhcGNCSFJjRHFLVV9WT0pnOXV2OHhkbHpESTlBYUh1RXRnbEU3cnRvcHd1dHpwSHJBODNrYVRQck9LZ2hSTXFsdjR3MnhqU2E0U0hjWl9QYnVfREozSkRMQVBnQ3B4SkFxS004S0ZGR043dDdEUkFZd9IBzgFBVV95cUxOQ0JWV2Y2b2hQN3FDaHdOa0dwYmtVZEhDRnBXRHpRWmxaVFlYTkp3clJiVDRUNHA3Q05GTjFwdzN4RmtJZFlsblY4STF6U3NoZXJUZndtclE0OHV6MEFhcGNCSFJjRHFLVV9WT0pnOXV2OHhkbHpESTlBYUh1RXRnbEU3cnRvcHd1dHpwSHJBODNrYVRQck9LZ2hSTXFsdjR3MnhqU2E0U0hjWl9QYnVfREozSkRMQVBnQ3B4SkFxS004S0ZGR043dDdEUkFZdw?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "Tribunnews.com",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaDRaLXMxSEY5QThhSmZFandNMC1FcS1rTUhtcTJhWVpZel9ma3pkMkV4N3dBNzE3M0ZCaEhkd0lXeTZlUHB6bHNhOXFZWGpaWGd5Y2pnSUlYWGVQN29xaEEyYXZ3Si1rS2tKSWMwb0owdkhsMTRqZVZQNEJOWnpWZV9rTmJhYWkxWUxncndmVEdtdDgzSld2VC1Ud2NDUk1nOUptRUZUQThKdnc?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        },
+        {
+          "nama": "Suara.com",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0N1RVhjSTd6aUFkMnpuZHp0UkhlcDBjRGd4anhoTzh1d2FKY3dvTjlPbmlfZjMwSlFBakduTDNXR2Z3MnJURlgyTkVEa3czQ0hOdlE2T0xEVFhLck1qZDlOOVhQRXhIRlgxV0s1QlQ4NXhjMnU2NVFRT28xWEVfcnd5N1UxeXV3d2dNM2I3bUwxOF9hZG9IZVlfRkR0eDEtaE1hUlYyUzV0Q1Bad28xYTI5UEVHWE16Ujlpa0gwc01Oc0JrS040UnlzdXdCWkXSAc8BQVVfeXFMUFlYVEhIWE1UUk8tSkloY20xZW1qVWo5YkpFbmJhSFBaSWxRWUlKdTZhZEJLSkZFeEZRYUtlT3Z0RDZRNFBlMUxYT1JzZXFJYlBjdHd0VDFlVTFha3NONjc1QWpTVjZrMkR0Q0o1aVZ4bXZsSWtnZko0Vlc1a2J3M1p2THp3alB3WWE0Sy1sUmFqUktCeDZTN2d3SVU0cVdyUXIySHliVGc0ZWJSTHVYZXE0VXJmd3pieUJXYThaLVlia1N0VGRyS0hYSHZvNUlj?oc=5",
+          "tanggal_wit": "4 Des 2026"
+        }
+      ],
+      "tier": 2,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "4 Des 2026",
+      "published_iso": "2026-12-04T22:15+09:00",
+      "umur_jam": 13.5,
+      "link": "https://m.kumparan.com/amp/kumparanbisnis/680-mahasiswa-dari-23-provinsi-aceh-hingga-papua-terima-beasiswa-pertamina-2026-28hTM9Eq9Xl",
+      "rekomendasi_format": {
+        "kode": "story",
+        "label": "IG Story (Cepat)",
+        "editor_mode": "story",
+        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
+      },
+      "tagar_topik": "#eventbintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Menjelang HUT ke-69, PT Pertamina (Persero) memperkuat kontribusinya dalam mencetak generasi muda Indonesia melalui pengembangan Beasiswa Pertamina. Program yang sebelumnya dikenal sebagai Beasiswa Sobat Bumi ini diperkuat melalui rebranding menjadi Beasiswa Pertamina, sebagai bagian dari semangat Energizing Indonesia yang tidak hanya menghadirkan energi untuk negeri, tetapi juga mendorong peningkatan kualitas sumber daya manusia.\n\nPenguatan identitas tersebut ditandai melalui inaugurasi Beasiswa Pertamina bertema “Satu Nama, Satu Energi untuk Negeri” di Ballroom Grha Pertamina, Jakarta, Jumat (4/12).\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: RM.ID (+3 media) (4 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #eventbintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1433,7 +1625,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "4 Des 2026",
       "published_iso": "2026-12-04T16:53+09:00",
-      "umur_jam": 9.4,
+      "umur_jam": 18.9,
       "link": "https://databoks.katadata.co.id/energi/multiple/271f17f4c1dcf66/jumlah-pekerja-di-sektor-pengadaan-listrik-dan-gas-di-perkotaan-menurut-provinsi",
       "rekomendasi_format": {
         "kode": "bedah_fakta",
@@ -1445,161 +1637,49 @@
       "kredit_foto_saran": "Dok. Databoks",
       "caption_seo": "Sementara Papua Barat menempati posisi terbawah dengan jumlah pekerja di sektor pengadaan listrik dan gas di perkotaan sebanyak 190 pekerja.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: Databoks (4 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-a23006860f",
-      "wilayah": "papua",
-      "wilayah_label": "Papua Umum",
-      "score": 74,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Pertamina Jaga Distribusi BBM dan LPG di Papua",
-      "card_headline": "Pertamina Jaga Distribusi BBM dan LPG di *Papua*",
-      "subline": "Pertamina Jaga Distribusi BBM dan LPG di Papua papuadalamberita.com.",
-      "poin_resume": [
-        "Pertamina Jaga Distribusi BBM dan LPG di Papua papuadalamberita.com.",
-        "Pertamina Patra Niaga Regional Papua Maluku terus memantau perkembangan keadaan pasca situasi yang kurang kondusif yang terjadi di sejumlah wilayah Papua seperti di Jayapura, Sorong, Manokwari, Wamena, Nabire, Timika, dan Merauke, Rabu (2/12).",
-        "Penyaluran BBM ke sejumlah SPBU di wilayah terdampak juga telah mulai dilakukan. Untuk di Kota dan Kabupaten Jayapura seluruh 12 SPBU sudah beroperasi normal, begitu juga di Kabupaten Merauke, seluruh 4 SPBU sudah beroperasi."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Tanah Papua",
-      "sumber_utama": "Papua Dalam Berita",
-      "sumber_display": "Papua Dalam Berita (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Papua Dalam Berita",
-          "tier": 1,
-          "link": "https://papuadalamberita.com/pertamina-jaga-distribusi-bbm-dan-lpg-di-papua/",
-          "tanggal_wit": "3 Des 2026"
-        },
-        {
-          "nama": "ANTARA News Papua Tengah",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWotekUyN0tRNEVJcG9iVVgxNklVcnd3ZTBpMzhzVUNPb2s2Z0JxSy1pcVV6cjduT0o0YVNTaDJNUXhXR3pOY2hlOERZeWJCbUFQZlBEYUtqMzB5Rk02VnRqeHUtNVNYX3Y2a0NtOGFBVU9OM0xPd0tCMjVISmxFSC1fNEFnUGxVelRVYjJ6WmM2dHdYMmItSXNqMkhfd1FhU2tFb1RuS2_SAagBQVVfeXFMTWFqLXpFMjdLUTRFSXBvYlVYMTZJVXJ3d2UwaTM4c1VDT29rNmdCcUstaXFVenI3bk9KNGFTU2gyTVF4V0d6TmNoZThEWXliQm1BUGZQRGFLajMweUZNNlZ0anh1LTVTWF92NmtDbThhQVVPTjNMT3dLQjI1SEpsRUgtXzRBZ1BsVXpUVWIyelpjNnR3WDJiLUlzajJIX3dRYVNrRW9Ubktv?oc=5",
-          "tanggal_wit": "3 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "3 Des 2026",
-      "published_iso": "2026-12-03T16:20+09:00",
-      "umur_jam": 33.9,
-      "link": "https://papuadalamberita.com/pertamina-jaga-distribusi-bbm-dan-lpg-di-papua/",
-      "rekomendasi_format": {
-        "kode": "story",
-        "label": "IG Story (Cepat)",
-        "editor_mode": "story",
-        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Dok. Papua Dalam Berita",
-      "caption_seo": "Pertamina Jaga Distribusi BBM dan LPG di Papua papuadalamberita.com.\n\nPertamina Patra Niaga Regional Papua Maluku terus memantau perkembangan keadaan pasca situasi yang kurang kondusif yang terjadi di sejumlah wilayah Papua seperti di Jayapura, Sorong, Manokwari, Wamena, Nabire, Timika, dan Merauke, Rabu (2/12).\n\nPenyaluran BBM ke sejumlah SPBU di wilayah terdampak juga telah mulai dilakukan. Untuk di Kota dan Kabupaten Jayapura seluruh 12 SPBU sudah beroperasi normal, begitu juga di Kabupaten Merauke, seluruh 4 SPBU sudah beroperasi.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: Papua Dalam Berita (+1 media) (3 Des 2026)\n📷 Foto: Dok. Papua Dalam Berita\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-079b29d5c2",
-      "wilayah": "papua",
-      "wilayah_label": "Papua Umum",
-      "score": 73,
-      "cat_idx": 3,
-      "cat_label": "BEDAH FAKTA",
-      "title": "BI optimistis ekonomi Papua tumbuh lebih kuat pada 2027",
-      "card_headline": "BI optimistis ekonomi *Papua* tumbuh lebih kuat pada 2027",
-      "subline": "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut…",
-      "poin_resume": [
-        "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut didasarkan pada prakiraan perbaikan ekonomi Papua pada 2026 yang diperkirakan berlanjut hingga 2027.",
-        "Sementara itu BPS mencatat pertumbuhan ekonomi Papua secara tahunan (yoy) pada kuartal I 2026 sebesar 4,96 persen, kuartal II 4,49 persen dan di Kuartal III turun menjadi 2,99 persen.",
-        "\"Salah satu faktor yang mendukung prospek tersebut adalah terjaga stabilitas harga,\" katanya pada kegiatan Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jayapura, Kamis."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Tanah Papua",
-      "sumber_utama": "ANTARA News Papua",
-      "sumber_display": "ANTARA News Papua (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "ANTARA News Papua",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUFURmR5QUE5RjAybFRQLWZfQjR4R3lPT21ja1NqZEFyTUFFaGQzYmR5bTRocWlZMWd1aXJNaXpxRGJVVXhBa0FHLUMwLXM5VzljZ2VqS3V3QjV0NFVJeUlNa1BqUkg4SEJiaUhYeUpoUzRmendlRllnYjQ4bUQ3VHhnbTZsbXd1NWx3SFcyU1k2dlJDQklrRHpSTVQ4VGc?oc=5",
-          "tanggal_wit": "4 Des 2026"
-        },
-        {
-          "nama": "rayatimes.id",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXJYdEZ6OV94N3pac09uZEtiSVF4RVh5VWZYejZ0cWpFVW91YVFtbndnVTNzcVZDSk1oek1zQjZ2VjFGN3ZQYW9EYk1oMVV2cDc1U1JpQ0lneGFjQVVxRVE4Y3FYcURIaW81SFpXRXktV09Tal9lT19RSm80UWh3bk9kUXFWcEpack9pNFZJcndhQU05b1E?oc=5",
-          "tanggal_wit": "4 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "4 Des 2026",
-      "published_iso": "2026-12-04T19:57+09:00",
-      "umur_jam": 6.3,
-      "link": "https://papua.antaranews.com/berita/772171/bi-optimistis-ekonomi-papua-tumbuh-lebih-kuat-pada-2027",
-      "rekomendasi_format": {
-        "kode": "bedah_fakta",
-        "label": "Feed 4:5 / Bahan Bedah Fakta",
-        "editor_mode": "4x5",
-        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
-      },
-      "tagar_topik": "#bedahfaktabintuni",
-      "kredit_foto_saran": "Dok. ANTARA News Papua",
-      "caption_seo": "Kepala Perwakilan Bank Indonesia Provinsi Papua, Warsono, di Jayapura, Kamis, mengatakan optimisme tersebut didasarkan pada prakiraan perbaikan ekonomi Papua pada 2026 yang diperkirakan berlanjut hingga 2027.\n\nSementara itu BPS mencatat pertumbuhan ekonomi Papua secara tahunan (yoy) pada kuartal I 2026 sebesar 4,96 persen, kuartal II 4,49 persen dan di Kuartal III turun menjadi 2,99 persen.\n\n\"Salah satu faktor yang mendukung prospek tersebut adalah terjaga stabilitas harga,\" katanya pada kegiatan Pertemuan Tahunan Bank Indonesia (PTBI) 2026 di Jayapura, Kamis.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: ANTARA News Papua (+1 media) (4 Des 2026)\n📷 Foto: Dok. ANTARA News Papua\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-d9840424bd",
-      "wilayah": "papua",
-      "wilayah_label": "Papua Umum",
-      "score": 71,
-      "cat_idx": 4,
-      "cat_label": "EVENT & WARGA",
-      "title": "Jangkau 23 Provinsi dari Aceh hingga Papua, 680 Mahasiswa Terima Beasiswa Pertamina 2026",
-      "card_headline": "Jangkau 23 Provinsi dari Aceh hingga *Papua*, 680 Mahasiswa Terima Beasiswa Pertamina 2026",
-      "subline": "Penguatan identitas tersebut ditandai melalui inaugurasi Beasiswa Pertamina bertema “Satu Nama, Satu Energi untuk…",
-      "poin_resume": [
-        "Penguatan identitas tersebut ditandai melalui inaugurasi Beasiswa Pertamina bertema “Satu Nama, Satu Energi untuk Negeri” di Ballroom Grha Pertamina, Jakarta, Jumat (4/12).",
-        "Tahun ini Beasiswa Pertamina menjangkau 680 penerima dari 47 perguruan tinggi di 23 provinsi. Program ini terdiri atas tiga skema, yakni Beasiswa Sobat Bumi sebanyak 390 orang, Beasiswa Afirmasi sebanyak 220 orang, dan Beasiswa Vokasi sebanyak 70 orang. Ketiga skema tersebut dirancang untuk memberikan kesempatan pendidikan kepada mahasiswa dengan latar belakang dan kebutuhan yang beragam."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Tanah Papua",
-      "sumber_utama": "Suara.com",
-      "sumber_display": "RM.ID (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "RM.ID",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNmFoRUlsREllRHdYaUpFa1NOWWxzOHJsWUI3SFZTVjhUZmpCalhTcFE0U2JENTNrRnlpSjE2V1dWRkVxcTFySWN6VTVESXRPSWE1b1Q2U1ViOXZiM1prRENia0RYSFNGZm1DZ0F0TExPX1Y2aTc5bThldE1JMDRkQTNPaEJjM1MwMk11TmxmaVpvTTJmOHgwbEgxSE1IYmQ5d3p2Zk93c194bEpLZ0phcWZpVQ?oc=5",
-          "tanggal_wit": "4 Des 2026"
-        },
-        {
-          "nama": "Suara.com",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNS0N1RVhjSTd6aUFkMnpuZHp0UkhlcDBjRGd4anhoTzh1d2FKY3dvTjlPbmlfZjMwSlFBakduTDNXR2Z3MnJURlgyTkVEa3czQ0hOdlE2T0xEVFhLck1qZDlOOVhQRXhIRlgxV0s1QlQ4NXhjMnU2NVFRT28xWEVfcnd5N1UxeXV3d2dNM2I3bUwxOF9hZG9IZVlfRkR0eDEtaE1hUlYyUzV0Q1Bad28xYTI5UEVHWE16Ujlpa0gwc01Oc0JrS040UnlzdXdCWkXSAc8BQVVfeXFMUFlYVEhIWE1UUk8tSkloY20xZW1qVWo5YkpFbmJhSFBaSWxRWUlKdTZhZEJLSkZFeEZRYUtlT3Z0RDZRNFBlMUxYT1JzZXFJYlBjdHd0VDFlVTFha3NONjc1QWpTVjZrMkR0Q0o1aVZ4bXZsSWtnZko0Vlc1a2J3M1p2THp3alB3WWE0Sy1sUmFqUktCeDZTN2d3SVU0cVdyUXIySHliVGc0ZWJSTHVYZXE0VXJmd3pieUJXYThaLVlia1N0VGRyS0hYSHZvNUlj?oc=5",
-          "tanggal_wit": "4 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "4 Des 2026",
-      "published_iso": "2026-12-04T22:15+09:00",
-      "umur_jam": 4.0,
-      "link": "https://www.suara.com/bisnis/2026/12/04/154155/jangkau-23-provinsi-dari-aceh-hingga-papua-680-mahasiswa-terima-beasiswa-pertamina-2026",
-      "rekomendasi_format": {
-        "kode": "story",
-        "label": "IG Story (Cepat)",
-        "editor_mode": "story",
-        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
-      },
-      "tagar_topik": "#eventbintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Penguatan identitas tersebut ditandai melalui inaugurasi Beasiswa Pertamina bertema “Satu Nama, Satu Energi untuk Negeri” di Ballroom Grha Pertamina, Jakarta, Jumat (4/12).\n\nTahun ini Beasiswa Pertamina menjangkau 680 penerima dari 47 perguruan tinggi di 23 provinsi. Program ini terdiri atas tiga skema, yakni Beasiswa Sobat Bumi sebanyak 390 orang, Beasiswa Afirmasi sebanyak 220 orang, dan Beasiswa Vokasi sebanyak 70 orang. Ketiga skema tersebut dirancang untuk memberikan kesempatan pendidikan kepada mahasiswa dengan latar belakang dan kebutuhan yang beragam.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: RM.ID (+1 media) (4 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #eventbintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     }
   ],
   "blocked_audit": [
+    {
+      "title": "DPRP Papua Barat desak evaluasi pengamanan kerusuhan di Manokwari",
+      "source": "ANTARA News Papua Tengah",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "5 Des 2026",
+      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTUVrQWdRVFRROUhyOXBvMUUzNnN3RFpuVnFncUFoRXVSUXdmcHduTGNlZmV1RWtQOTB5V1N1NEtkcGUzTDExRXp3ajF6d3RpVHVpaTd0emd6SEszS0taTjNNX0RZcG03NkM2cnNsUXlQWTZwaU1hTmFENnJicUJCbzlaYXlTX2ViWnZZQnBmbm95bEVaa0xIUkJFNHIzNTFJaUtFT0owenBoMGFYZ1NIMV9aSdIBuAFBVV95cUxOSUI2Y1RKN1o2enRzZE5CLVdHY0txVjNuVjg2X3V5aXMtMlRoczI5T3JsTTEwVDlEbXo3UDBPVnBFXzBkWlpVODUtNTE5Vm1mMndqeVRfbVJiRTZTTWdVQjVDdkhNSmhmQUNJSDlncDNQWURtclFpc0ZnUEtmNXBfQTM2NDEya01Sd3NmSm9OU0dXWEkyeEZyb0VxQVpBcVFSeWtsSUoyNHZ1YncwcEkxNEpSc3gtOTNi?oc=5"
+    },
+    {
+      "title": "Polri terus usut peristiwa kerusuhan di Papua",
+      "source": "ANTARA News Papua Tengah",
+      "wilayah": "papua",
+      "tanggal_wit": "5 Des 2026",
+      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRTVXTG9BVmh0OUtndnd5Y0U2ekJZbnJKRVdCWVZzeUphR2lBc240Y3FyRTFWekhMWjVRWGtMSnhzOWs5V0NKR0cxZTZhaXpibnRfQmJzd0FJSVQ5TkxXU3dGU2Y3SmhDeW95RTNjMlV1X3YwSlJUcTJ4QzgzUDZiaTJTZlQ4NWlGbmJoNm1YWXpMNlExclNCUHFUSlJMUdIBngFBVV95cUxPRTVXTG9BVmh0OUtndnd5Y0U2ekJZbnJKRVdCWVZzeUphR2lBc240Y3FyRTFWekhMWjVRWGtMSnhzOWs5V0NKR0cxZTZhaXpibnRfQmJzd0FJSVQ5TkxXU3dGU2Y3SmhDeW95RTNjMlV1X3YwSlJUcTJ4QzgzUDZiaTJTZlQ4NWlGbmJoNm1YWXpMNlExclNCUHFUSlJMUQ?oc=5"
+    },
+    {
+      "title": "Pemprov Papua Tengah fasilitasi pemulangan jenazah korban peristiwa Kendari",
+      "source": "ANTARA News Papua Tengah",
+      "wilayah": "papua",
+      "tanggal_wit": "5 Des 2026",
+      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbEZIbDliNE5pQWtfcjN4UmN2T1c0dkxLWkhOYU9LUmVDOE9UVjlNT0p5RV9fdTI0OGhWclhVOWxZM0h5ZFpqMlgyYzJ2WFhvOWJsc1JtNTlXbEdEZlZHSWpESWh2ZnhqR1RPYnRWaTN1elhCNzJLSElKdW1JTVVGbXNmbVA5ZVlsalRYaUNIY1MyMWtvYUoxbVBBeHZRbVpuaTc5RkczQm55M1BQWTlKZVR1QUpiSnlBNkVpaHNSNkNwcGJCMlHSAcYBQVVfeXFMTWxGSGw5YjROaUFrX3IzeFJjdk9XNHZMS1pITmFPS1JlQzhPVFY5TU9KeUVfX3UyNDhoVnJYVTlsWTNIeWRaajJYMmMydlhYbzlibHNSbTU5V2xHRGZWR0lqRElodmZ4akdUT2J0VmkzdXpYQjcyS0hJSnVtSU1VRm1zZm1QOWVZbGpUWGlDSGNTMjFrb2FKMW1QQXh2UW1abmk3OUZHM0JueTNQUFk5SmVUdUFKYkp5QTZFaWhzUjZDcHBiQjJR?oc=5"
+    },
+    {
+      "title": "“Kasus Berlanjut atau Dibekukan?” DAP Tagih Nasib Penyidikan Korupsi Dana KPU Teluk Bintuni",
+      "source": "Papuanewsonline.com",
+      "wilayah": "bintuni",
+      "tanggal_wit": "5 Des 2026",
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNnp6UkNTRklPdlZCUEpWOERMZF9KdmhBNzlhaEhpRkpiZ0NibXpRM1EyOFViaDMtZ21UdHBNeVotemhBSkp4TjIxXzBadWt5dm56RmRKRjJBMnkyeUhSbm9MZjJkN0l6dUhOT2h2TWJLXzZKdVFrRllLck9zcWQxel94eVhsTVlpRGtWc0tPV2s3N3lTalRTZGtHSElwYzRqdEFqU2Vsb2hNMGxFblVHbDJnVTU5WXM?oc=5"
+    },
+    {
+      "title": "Polda Papua Barat Daya Tahan Enam Tersangka Terkait Kerusuhan di Sorong",
+      "source": "Disway",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "5 Des 2026",
+      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGVhNmtWQmZGWEZnUzN0U3VSSlh0U3Bnb3g3dk9XdkxXMlVzLWk2dlVYbWJpSmdfbDJuZHhZM0FzNm80Skl1bnhSWnVQOHNzSTUta19vLVhDX3UzZ1NXbnFqZEpUXzZkaC1jZGtYWDZQVm10LWNKcGNxREFhUWFnMHJ3c1k2NmFUck5hbUp5aW1SLUpBcEdMRDJ6UUlSV1pxWWxXVGhSbkxkb0dvYkHSAa4BQVVfeXFMUGRlYTZrVkJmRlhGZ1MzdFN1UkpYdFNwZ294N3ZPV3ZMVzJVcy1pNnZVWG1iaUpnX2wybmR4WTNBczZvNEpJdW54Ulp1UDhzc0k1LWtfby1YQ191M2dTV25xamRKVF82ZGgtY2RrWFg2UFZtdC1jSnBjcURBYVFhZzByd3NZNjZhVHJOYW1KeWltUi1KQXBHTEQyelFJUldacVlsV1RoUm5MZG9Hb2JB?oc=5"
+    },
     {
       "title": "Polisi Tetapkan 6 Tersangka Kasus Kerusuhan di Sorong Papua Barat Daya",
       "source": "CNN Indonesia",
@@ -1609,12 +1689,12 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVG9vb0FqaUhxVy1DeTdGSGgzYklJMDY5RUpvQWZPU1VibkVSN3BUZ3VMQmJ5VEhFNzh2NHRRcW5Fc2ZTa1dtU3huTF9fMHJPTUxhejI4RE9Na2lXdFM3WEhUM1VCcS0xSGk5MWpYSVA3YVFxLW9waWp0S1NWNDkwd1VKMEtNNzByRWVWXzltU1l4dTJCRDlFYjRTQUNkYUlKTWEySnVRdFdOZUVwMUZxcEpnV0dBMl93YkJWU21kTWUyOFhmQlBaOGVUWERvbU3SAdQBQVVfeXFMUEhxbFktNXE1UWpjVHAtM2JnSTI2cmVkYlB3aG56WkFxeHI3ZWtIRzNqcW9IRXc0bjdJMFBQNWgxQ1l2amRpQnJVaFM0R0JsUFdhRVRVZ1hHN0FQVExpTnVFNjBIb3NnTnVUQmxkdjFhcUlJdEs3Y3NsSWdZNFFOaVlmUzc1R1ExblNXclNLNlBiWEt1dFhiYUtQeUFwVEN5R2dEYmo4eXJtLVlMQVhoZlZJOTZaNWpqSGdLZlM1X0MtTUFHZ2tGMTVnaG1vS3RybkRMUHM?oc=5"
     },
     {
-      "title": "Polda: Kerusuhan Nabire dan Timika tewaskan empat orang",
+      "title": "Polda catat 1.669 warga Nabire mengungsi akibat kerusuhan",
       "source": "ANTARA News Papua Tengah",
       "wilayah": "papua",
       "tanggal_wit": "5 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQXA0M0g5NVg2ajlmaTZaaWdlc0Nxb1lIVFlUZHpxb3IxdU5rb1VCNkM3S1dwNFVrRGNmc0RkdHpubmpuSmdJSS1HYVlOMy04T2VrSEtScjZtQlNKR3J6OWdzNFd2V0JISFFtdFRMN0pUcURjUDhORlpzWUh6TF9XVklrNXZFZ1M4R3hzQjg5Y3RuSi1DVlV2enRReDg0SFdzZG82ei13OXNLUdIBqgFBVV95cUxNQXA0M0g5NVg2ajlmaTZaaWdlc0Nxb1lIVFlUZHpxb3IxdU5rb1VCNkM3S1dwNFVrRGNmc0RkdHpubmpuSmdJSS1HYVlOMy04T2VrSEtScjZtQlNKR3J6OWdzNFd2V0JISFFtdFRMN0pUcURjUDhORlpzWUh6TF9XVklrNXZFZ1M4R3hzQjg5Y3RuSi1DVlV2enRReDg0SFdzZG82ei13OXNLUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOczJTZVBldDlhMjRNUGxOZFJ1ZGpVaEFDUlhTMWlZa0FVV244OGk0dHllN2NWSWh2NFpVcWxWb3RVZkp2Rm9XaGRJbmtJdUd2eEx1VDRmbm1ZdW1VU2JMVVROLU1JOXd6RWtTUW1XUDJ4TTJXaHdTVGVmcE1YNFJWSlhtcGxXVlp2M3hINFRiNERiekJrSGt2V1JlVE9DVnNESXdHc3FYTU1mQlJj0gGsAUFVX3lxTE5zMlNlUGV0OWEyNE1QbE5kUnVkalVoQUNSWFMxaVlrQVVXbjg4aTR0eWU3Y1ZJaHY0WlVxbFZvdFVmSnZGb1doZElua0l1R3Z4THVUNGZubVl1bVVTYkxVVE4tTUk5d3pFa1NRbVdQMnhNMldod1NUZWZwTVg0UlZKWG1wbFdWWnYzeEg0VGI0RGJ6QmtIa3ZXUmVUT0NWc0RJd0dzcVhNTWZCUmM?oc=5"
     },
     {
       "title": "Pemprov Papua Barat tanggung pemulangan dua jenazah ke Wamena",
@@ -1641,6 +1721,14 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81Mmt3cjBTc0x4MmlKM2VEVXFHeExnSDg3QnJIeWdaNkZSNVgwUlExUFl3eERWbTJBV040RjB1eDhmd3FQSEQxc3NxVXBfM0t4ODVrRWZ2Si1JTjNRLVBkdjNEYzlCVkpTbFE?oc=5"
     },
     {
+      "title": "Polda Papua Barat Daya Tahan Enam Tersangka Kerusuhan Sorong",
+      "source": "infotoday.id",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "4 Des 2026",
+      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tOWRKaEVCSGNVYXU5ZllPNV94bWtLTkl6VkNVWkFscW1MVHZteE5wcjVhMmhIM001LWZFb0xGb2dxSDZyb3pkdHNESXp2NnVWaTJuYUpQb0x4T0FHNE12cm9iT0J6V3IwUzVIa1RzblY?oc=5"
+    },
+    {
       "title": "Kerusuhan Papua Tewaskan 62 Orang, Ini Akar Masalah Mendasar Menurut Peneliti BRIN",
       "source": "republika.co.id",
       "wilayah": "papua",
@@ -1657,12 +1745,12 @@
       "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95NHZ1NnNsTV82Mi13QmZzTU5RREtISUNiN3NDNjVNQVp4Y1ViR3RvaklOM0NSc3FXV3Z4bzU5bkh1MDQ5SExpdl94QXZaWU9SY044?oc=5"
     },
     {
-      "title": "Kapolda PBD Apresiasi Kesadaran Kolektif dalam Penanganan Kerusuhan Sorong",
-      "source": "detikNews",
+      "title": "Kerusuhan Papua Barat Paksa Tujuh Turis Malaysia Batalkan Wisata",
+      "source": "SuaraGarut.ID",
       "wilayah": "papua_barat",
       "tanggal_wit": "4 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONDZudWs2RG4zeWRVRXdjanpFTzl5azdDY1ZSYVhYangydDBRaFZGaFRJSnFjbkp5d2tybnB4bmJ6a0VLS3NGQmprN2F0cTEySm5BTlJVVHdudFFKRFBna2NaSzBIMDhkWW9KN3JCWGVNR2lRUWExLWI3blNmSUt6eUxhOHEzSW51cTJZZE9iUHN6a1dIejlKVHBTeEkwVTBuTmFoRzdCM1c2RVBHSU9qeFh5eVnSAboBQVVfeXFMTm1MUUkyR19MSk9JRlNMY25jTGJXMkVXOWZTZi1mS0s3cTVjSmpERklhZ1V1NTRoTmloRFRucE5FOVNxYkJoV1lpTVlYbllVTEhYNVNQTXoxMmZmNERwSlNxLVZWdDhFbDdBM2xTc1ZtSkJwcnJOVUp5VDRuOThFcmF5S2hBYTViX2Z4M0tPYmhRZnV6ZjZ6N0t2M2x5X2doOFdwNmI1UVdFckx3d0VCQTcwQzhEOTJjaW53?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUSTlaZnlCQ0ltZ1JmVFlHenBvVGRnMkhXVnkzTXEyNFhtaUt2bXRuWUVoYWxVakV2eEFKV0JUNHVlYnBnUEdfRlhac3JfOFFhcFlxUTRKWTYxS195SjAtYld3?oc=5"
     },
     {
       "title": "Polda Papua Barat Daya Jerat 6 Tersangka Kasus Kerusuhan di Sorong",
@@ -1673,12 +1761,12 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVllpQnhocUNPYUVhMXlLREllNjFhajMydEVLaGZzSVM5eDNfWkdxYXVvck5DZW5vWndGLTlrWU5ZajNuR1ZVUHhxZ1J2eGpCM2hOcFYxQm1OQTZoVlR2S1gzVmxxcWJmT3M1OU9RQ2lXQjlTQldFak9PT0o4dnFVUGtQd20yRTl5TnhQV1pCcFVqVEw4dlh1M2NKb2xNa0o1OFdSOE1Ib2NTVk9iT09rSG9n0gG6AUFVX3lxTE9SNW50TlM4SlkyYThSRk1iQWtxYkltRDd1dUtYMF94VmJQcXNQd0kta0tkWHVWZ3ZJa1VRdm9CR0ZuSm5uRVVfOW1QOU5qSnNKNENWTFQ3eDlOSVh2WWJmcG4wUXY1NXBmMnBaNjFieXZPN1ZwaWxZTE1yWWFCZGJqNGFPYlZjaU04cTgtZks0ZUw0T0lnQ3YwZWxRcXNwQUl6YXJLcmI5MjF3emlBbUh5Rm1xeFNqWXJWQQ?oc=5"
     },
     {
-      "title": "Polisi gandeng HIMPSI pulihkan trauma warga terdampak kerusuhan di Sorong",
-      "source": "ANTARA News Papua Tengah",
-      "wilayah": "papua_barat",
+      "title": "Amran Salurkan Santunan untuk 19 Keluarga Korban Kerusuhan Papua, Anak-anak Disiapkan Beasiswa",
+      "source": "Sulselsatu",
+      "wilayah": "papua",
       "tanggal_wit": "4 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlQ2TVhqWVZVWHppbWZfLVhXRVAxNHdzNUNKY0t2cndGMnhVNUNMZ1J5cnBzT1hpNGhiREg4LU96aml6bVJaZlZQMHFDaGlYZVVsRkNsTVkzRDNRTmFTOWRvVGdicVBfX1JCc2s5eHFMUlNiQ2Nuc1NTZ2VjUmt2alJhXy05WWIxMXRCOGZ3dzRZd250NlM2VDlKSGRWRWpmSlhLMGQzcGFMTkN0SmpFenk0SjFwSzNSUXI0dFlR0gHDAUFVX3lxTE4wcDh6a0hOUjlvVkpyVWh2SzloeTQ5SkNrYWY0SW9KQlRoX2k3V25QWkZtLTYwWnJKNzE4VVAzNmRnaUtheXJJOVhlUXlPYUtFRDRXVjUtTVBjcHhlTkpPUlItOWVJUU1Lak5LSG11eUt4ZFU2Unc0Wi1Dek9KTEk1eDJic3NpY2FrRENtX0hDbW9KdEoxY2VENDJCTDdscUNoOUNqajQ0WGk2bmhMaDJtTU1mZUNTdnp0NFgzbWVwQm1ZNA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUWdyOGNTTnlGWFZtWFdXcl83STNsY18xZXl2YmJ2eDhUYkd0dnlvQ2dkUm9EcXBITkNMVVAydzZDcDcydjlNbUFZRGQtSWVaeVRhZXZQa3BXM01VN2tHVVlSRDBYNUk5VGtRMlR5SHh0N0pUemxUUHBTaHRvTDNIX1dEQ28tRVV4RVczRnhsMHM3emRCa0I5R21CdHhiamUyVU5seUw5WHBBS2tNbFEzMXIxNGd0STYyTEZrS053d2pveWVubmtuSGgzbkpyc2dQaEZBUmlNVWXSAd4BQVVfeXFMTTFmazhSSl9sOERCMVRoZVdyTWc3TUdtLWZwVU44dkZGdG5faG5ramtJNHdwMXBmX2tCNzlGNDFyNXJHS3hiQ2hIbTJMbHR5eXdEQ0p1WHd4LUJUcExtdHJnR2tTakg2ZEhyeUV6R1ZXWGhjcDRjekx5VDVFeWdpUjVQZmtWSGQ2X21IS0NIZVhIbHFUSFBsRXlLNXp5N2JmTnB2a1M1QkFXeFRYdUZjRWM4d19ISmh0ODRnWU1ReHJNbGZZZktKNkhfOEFEYzk3b0Z6M1Roem5zbkdKNmRR?oc=5"
     },
     {
       "title": "Polda Papua Barat Daya Tahan 6 Tersangka Buntut Kerusuhan Sorong",
@@ -1697,6 +1785,14 @@
       "link": "https://taburapos.co/2026/12/04/merasa-sakit-rumah-diibongkar-orang-lain-intelektual-arfak-nyatakan-delapan-sikap/"
     },
     {
+      "title": "10 Jenazah Korban Papua Tiba di Makassar, Ahli Waris Disiapkan Beasiswa dan Pekerjaan",
+      "source": "SulawesiPos",
+      "wilayah": "papua",
+      "tanggal_wit": "4 Des 2026",
+      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQV2t3YTVFYURVbGdCU3M4eHRoUkl2aDV6UUwtaWRmU2xwemhDdXpFeXRWekdfUVRFZzFwY2gzR1FmSUVOWmR1RmdMWjlyUnZZWGtEb1ZoNEdYbUkxeURMR0xZU3hmSVJxUnJYSzg3TWM0bTU0cE4zNXc2MF9NZ0ZkVWhxMnE5YTlqd2NNNk9KZ3NwN2tEdHNLc2Zjcmc4NFNjZjRpZGFMcXJUdlNoM3ROc0ZPa2ZnOVBEVlBTQ2pfWW5KSFhsblFpZl9fTQ?oc=5"
+    },
+    {
       "title": "Subdit V Siber Polda PBD Ingatkan Ancaman Pidana Saat Kerusuhan",
       "source": "RRI.co.id",
       "wilayah": "papua_barat",
@@ -1713,12 +1809,20 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS0x5Q3ptVXpwNlM2dUNDVXRWMGZwVWRpTFd4ZUJRVG54VGM2MWpjbnlJLXhRal9vcGZjTmtOU0ctTW40Mlk5NjNHbG8ycXUwMlpuaGNsNGtVVU8tVTFYZ09DYndNc3VKM1hPVjJLMlJvOWw5VjZzM25aZjY1X0I4akFjZW1BSnNza0lwMnBWWGF1QTN2ZjhrSDlGOXY3UmhTekh3NmlrNA?oc=5"
     },
     {
+      "title": "Satgas Pasgat Gagalkan Pengiriman Sabu-sabu di Bandara Sentani Jayapura",
+      "source": "Koran Papua",
+      "wilayah": "papua",
+      "tanggal_wit": "4 Des 2026",
+      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMHpmZks3bkxBVFh2Vm1LZWNSc1dfTnBzNnR3UzkxVTYxczhUUjJzb2cyaDlUbGZNQXFqdDFpa1RCX1BIQXhPWXpyNGRrdnJjS2ptOGZzVUwycmxFNVlpa3E2a0FnbGxLZzN6Vl9BaEw5QjFma2Z3b0RqMGhYeHQtNFE1Y3ZDN2RWak54TmduZWR6OEk3dmN3a1VxNjJuZHZXNVJMOHFIcS0?oc=5"
+    },
+    {
       "title": "Amran Sulaiman Peduli Korban Kerusuhan Papua, Salurkan Santunan dan Siapkan Beasiswa Anak Korban",
       "source": "Rakyat Sulsel",
       "wilayah": "papua",
       "tanggal_wit": "4 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcVBQMHF1X3BpYVF6anVfOUJiejl2c1I5NzE1YmFPWDQwSGVGUGx0V25UOFZzZXJWRzBkWVhMaEgwbEJyX2pnaDg2ZXNBN09CQWRnSC1SR2ZDSURCSFM5aEhRbEFhT1JLNm84VHdqQURJYXVLOU11RWNpX1FoeHcyMUhNZFZZMUd0U2w2M0MyVGozVnZqbTdUd0dSRjZaWmJsMk9ZSnV6dENyRno1RFJVNGdkaE9ITHl3SDd0M2xONGRIYngtbTJRbEhfaU13R2ZkZjhZNEt0bw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS0tjMjlJRjI0bW5QX1dZakJ6cUp1YVFKVWJzM1pUM0dUenZjYm1Kdm9yaVc3Vm1fS2V1ZXBuQTdhLUhNY21BZlVObTFsVVI1ZVBRUmtDRkx3M3FJVEwwWmFSTGNUWG5mSFVUc3JTN1FENWQtUnRVUnVLOUJ2VEtwZGNkQ3FjcFlRSE1rNlhaQ0xOZi1pVGlERG9raEMzbW0zOWNRVXRIMkFxOXBGUUdod0pYNUtDZlpkSXBnd3dweFBYMU50cEpjcGZCUE5pSnNCaGpzSDdCRnhjaFgx?oc=5"
     },
     {
       "title": "Kepolisian Amankan 88 Orang Dalam Kerusuhan di Kota Sorong, Papua Barat Daya – Kalimantan Kita",
@@ -1735,70 +1839,6 @@
       "tanggal_wit": "4 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZFZ0LWdqWWIzcDRqS043bUk3eHNxb3Z1MklIdkJhWTJDeFNaYk5HaVl3LUFKcUFDLWl0cGFLRTAwdTRGMnR4bTVoTUxjMkdabUptZnBpd3NJOTJjQWhBY2pCNnkxb25zQnpGTHIxaVJGQUN4Tko1SmZXTEI3TzFzemhGWlJETWM0aFI4OHQyRGExUEFqZ1g4cDJGLWxhN0lDeV9rS3hGaVlCVEZnakRZeWU0RGhyUWJYOExYd1UzUGJIdw?oc=5"
-    },
-    {
-      "title": "Kapolda Papua Barat Sampaikan Permohonan Maaf Atas Penanganan Kerusuhan yang Belum Maksimal",
-      "source": "Tabura Pos",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://taburapos.co/2026/12/04/kapolda-papua-barat-sampaikan-permohonan-maaf-atas-penanganan-kerusuhan-yang-belum-maksimal/"
-    },
-    {
-      "title": "Gubernur Papua Barat Minta Masyarakat Beri Info ke Pihak Berwenang Terkait Pembunuhan Pasutri Guru",
-      "source": "Papua Kini",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNd0FCajRScjdPQnFXT2p0bmFlVkZqbXR2WmREeFlYN3pjVEs5YXIwQTVuREp6cFhKMzU1T09hbHprdGxyNk1xU095R2YxU0gxQ19QbFFnNG44NE1nd2xxbnJEZW44TFdiVkxaYnpWTm04QjZyQlZlV3Q2NS1RWUtCNVhFUEl2V3d6bHhoc0g2SzI3alBfRVh5NDV0YllZcVp1VFVKUDI5aWw2UC1mb0NTNUY1Q1huZ1pIdW9KaTZsV0pJWHhNWE9falVBVnQ?oc=5"
-    },
-    {
-      "title": "Gubernur Mandacan: Dukung Proses Hukum, Jangan Biarkan Ada Pihak Lain Memprovokasi Kita",
-      "source": "Tabura Pos",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
-      "link": "https://taburapos.co/2026/12/04/gubernur-mandacan-dukung-proses-hukum-jangan-biarkan-ada-pihak-lain-memprovokasi-kita/"
-    },
-    {
-      "title": "19 Korban Kerusuhan Papua Asal Sulsel, Mentan Amran Siapkan Santunan dan Beasiswa",
-      "source": "SulawesiPos",
-      "wilayah": "papua",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQOS1ZeXFYdTB3SkpWYUF0Q1A5MlNHYmwxVWNxdFl5YUNZekcxd2g2MjhUWmNRMy1YaTMtQm00NUZqQXRINGJicHhjVzJTRi1oRGpVUml3RVktTjFsdDMwblFTaXBBWXNxeVVaTmFFVmV2ZklaSUtTdlZoeThPaFBtNTMwMjAzMmhzbzRCYl9YS1dKQ0QzT2xUM0hTdENUNm1QaUpsQUhpS1Z6REhQZU1OQlRUQUJFS3ROZi1SLTkwSWNXbHRzTVQ2cw?oc=5"
-    },
-    {
-      "title": "GMNI Teluk Bintuni Imbau Pemuda Tak Terprovokasi, Bantah Kader Terlibat Kerusuhan",
-      "source": "Tribunnews.com",
-      "wilayah": "bintuni",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTGpIT1llZWE5WjJEajVsdGw2c19mUklKSmI2RmREY05PVHhVTzVfMURTdDFsckFjXzRzb3dWVWFITWRweTl1U2ZoeUx4ZElwOFU5MEVKRnRRZHM4OHRkUThYUE9uNG1EeS1weVpvdWZ0VWVqNjBlQm15cGtzdk04VW12eGszZlgwVGFucG83b0g4RkJvNDhTV3FMay04SXI2REJNSGw1RFlIeVB2RjZJRVh3eEdTdlpyZ0YxXzJZVnJEM0V3QVlLdV9Bd0JGeG8?oc=5"
-    },
-    {
-      "title": "Gubernur Papua Barat Desak Pengusutan Pembunuhan Guru di Manokwari",
-      "source": "infotoday.id",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WaVV0dW15YVhGSzhWVTIzb3FUV2FQVkNhWS1XUWZCNUg1cVBhZ2hwNm1MVUtDbFN1djJ4am03SmQ4ajdDbjhDdzB6VXdHU0pyZHhyd2thQ1FyN05zWkpzUlBTSVpHelY0UWRwTUhyMA?oc=5"
-    },
-    {
-      "title": "Gubernur Papua Barat Desak Pengusutan Pembunuhan Guru di Manokwari",
-      "source": "https://www.suaralandak.co.id/",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1zbUhNWVBubTNLcWJVY1JmS0owaWE1VU5ZMGxkUEJ0c0czV0hwVzQ2YWp0SnhtMzF0Y0Z5bndaWWhWYlBneHNzQ3cxbGlwbnNPWDdwbUpQM3A5YjZUa1lma0RwNUs3VTRHamltWTlCLWE0VXlvbVE?oc=5"
-    },
-    {
-      "title": "Gubernur Papua Barat Desak Pengusutan Pembunuhan Guru di Manokwari",
-      "source": "cwibc.co.id",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "4 Des 2026",
-      "alasan_blokir": "Kekerasan Grafis / Kriminalitas Berat / Korban",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DdjZIZ1pZdVRjTGhGdUVVaExkMkJESE9wbnJMbGdNV2hTVWR3c0FVZGY0NXAyWDR5U0o4MzRLMGZ5ZlByd0F3V1lHUWpKNUo3ajl2R2Fhc2dOQ2E1c1ExWmR2bHk5S2JpU2JJ?oc=5"
     }
   ]
 }
