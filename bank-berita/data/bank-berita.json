@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at_wit": "16 Dec 2026, 18:26 WIT",
-  "generated_at_iso": "2026-12-16T18:26+09:00",
+  "generated_at_wit": "17 Dec 2026, 04:03 WIT",
+  "generated_at_iso": "2026-12-17T04:03+09:00",
   "jadwal_otomatis": "2× sehari otomatis (06.00 WIT & 17.30 WIT) via GitHub Actions",
   "kuota_target": {
     "bintuni": "60%",
@@ -13,16 +13,16 @@
     "papua_barat": 8,
     "papua": 4,
     "total_terpilih": 30,
-    "total_mentah": 507,
-    "total_terklaster": 283,
-    "total_diblokir_sensitif": 16
+    "total_mentah": 509,
+    "total_terklaster": 275,
+    "total_diblokir_sensitif": 19
   },
   "feed_health": [
     {
       "id": "bintuni_utama",
       "label": "Google News — Teluk Bintuni (14 hari)",
       "ok": true,
-      "count": 70,
+      "count": 71,
       "error": ""
     },
     {
@@ -36,7 +36,7 @@
       "id": "databoks_bps",
       "label": "Databoks / Data Statistik Teluk Bintuni & Papua Barat",
       "ok": true,
-      "count": 80,
+      "count": 83,
       "error": ""
     },
     {
@@ -50,21 +50,21 @@
       "id": "rri_papua_barat",
       "label": "RRI — Papua Barat, PBD & Teluk Bintuni (7 hari)",
       "ok": true,
-      "count": 72,
+      "count": 70,
       "error": ""
     },
     {
       "id": "papua_positif",
       "label": "Google News — Papua (Ekonomi, Infrastruktur, Prestasi, Budaya, Wisata)",
       "ok": true,
-      "count": 94,
+      "count": 95,
       "error": ""
     },
     {
       "id": "bmkg_nowcast",
       "label": "BMKG — Peringatan Dini Cuaca Resmi",
       "ok": true,
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -134,52 +134,109 @@
   ],
   "items": [
     {
-      "id": "kb-08193dccc4",
+      "id": "kb-39ce4846bf",
       "wilayah": "bintuni",
       "wilayah_label": "Teluk Bintuni",
-      "score": 95,
-      "cat_idx": 1,
-      "cat_label": "BREAKING NEWS",
-      "title": "Hujan Lebat disertai Petir di Papua Barat",
-      "card_headline": "Hujan Lebat disertai Petir di *Papua Barat*",
-      "subline": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 15:04 WIT di sebagian wilayah Papua Barat…",
+      "score": 84,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Hampir Lima Tahun Menanti, 546 Formasi CASN Teluk Bintuni Akhirnya Dibuka",
+      "card_headline": "Hampir Lima Tahun Menanti, 546 Formasi CASN *Teluk Bintuni* Akhirnya Dibuka",
+      "subline": "Hampir lima tahun penantian akhirnya terjawab.",
       "poin_resume": [
-        "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 15:04 WIT di sebagian wilayah Papua Barat, khususnya di FURWAGI, KAMUNDAN, KARAS, MOSKONA BARAT, TELUK PATIPI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar…"
+        "Hampir lima tahun penantian akhirnya terjawab. Bukan waktu yang singkat. Di dalamnya terdapat kesabaran, harapan, dari pengabdian para tenaga honorer daerah (honda), serta kesinambungan ikhtiar Pemerintah Daerah dalam Pemerintahan SERASI, yakni Bupati Yohanis Manibuy dan Wakil Bupati Joko Lingara, yang komitmen memperjuangkan kepastian status kepegawaian ke Kementerian PAN-RB.",
+        "Ikhtiar panjang itu kini membuahkan hasil. Pemerintah Kabupaten Teluk Bintuni resmi membuka seleksi penyelesaian pengadaan Calon Aparatur Sipil Negara (CASN) Formasi Tahun 2021 sebanyak 546 formasi di lingkungan Pemerintah Kabupaten Teluk Bintuni, pada Rabu (16/12/2026)."
       ],
       "resume_dari_artikel": true,
-      "lokasi": "Moskona, Teluk Bintuni",
-      "sumber_utama": "BMKG Resmi",
-      "sumber_display": "BMKG Resmi (+1 media)",
-      "sumber_count": 2,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "Media Pro Rakyat",
+      "sumber_display": "Mcwnews.com (+2 media)",
+      "sumber_count": 3,
       "sumber_list": [
         {
-          "nama": "BMKG Resmi",
-          "tier": 1,
-          "link": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261216002_alert.xml",
+          "nama": "Mcwnews.com",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbG85UW5haUpfWWFaZ29kN3FTX1N5R2p5NHRUaExleGZqNkdYWFZMN3EwTVFqZnFURUdyWTZCdFhRZnltb2tvWjhVR3FLOGdxNmt1VFpNNmFrVFJXYjVXWWN2TEk1X25rVlYxNXdaM3dhR2JjQlA0MHpWd0c2d1RZNkxIVWRXNTNqNE94d3ZISEJwT1Ju?oc=5",
           "tanggal_wit": "16 Des 2026"
         },
         {
-          "nama": "Databoks",
+          "nama": "Suaradamai.com",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDJlLXJydkdROUFkUXNlNWw5UlB0S0l2TDhTQWRlbE5MR0wtdzE0aWRtX0ptMk9nMDUzWmlvNjVpQU0tOE81ckZlV0s3MXRRY2o3cUR3RW8tNnBnZjVmb2gyQmViNVJ4ZTdaSFJqUG1WWXA5R2ZmTHhqcmNGOUN4OGNZU1NQZW81STBJcjNhN1luV3RMMGc?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        },
+        {
+          "nama": "Media Pro Rakyat",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekFuSHR5M0xFcnJzRkREcmdEakhwNjMzSk5iRE04M2lTb3VCcjlNelJLX1FUTl9CWDFKNWxHME5qcWZMM2xNVFAwZVhkVWRmSk53cUVDM0dCQ1VHQ2FEczJ1R2ZFVVlHY0tDR1NOLWQ2MXEyeFcySFJNbWVIclBEckNGZ2JNLTB5NmFlU3pBa0syWDdsSnpJUC1GUGFRV2ZWeF9NWHJ4aVRNXzJxM1BXRw?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        }
+      ],
+      "tier": 2,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "16 Des 2026",
+      "published_iso": "2026-12-16T20:15+09:00",
+      "umur_jam": 7.8,
+      "link": "https://mediaprorakyat.com/2026/12/16/hampir-lima-tahun-menanti-546-formasi-casn-teluk-bintuni-akhirnya-dibuka/",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Hampir lima tahun penantian akhirnya terjawab. Bukan waktu yang singkat. Di dalamnya terdapat kesabaran, harapan, dari pengabdian para tenaga honorer daerah (honda), serta kesinambungan ikhtiar Pemerintah Daerah dalam Pemerintahan SERASI, yakni Bupati Yohanis Manibuy dan Wakil Bupati Joko Lingara, yang komitmen memperjuangkan kepastian status kepegawaian ke Kementerian PAN-RB.\n\nIkhtiar panjang itu kini membuahkan hasil. Pemerintah Kabupaten Teluk Bintuni resmi membuka seleksi penyelesaian pengadaan Calon Aparatur Sipil Negara (CASN) Formasi Tahun 2021 sebanyak 546 formasi di lingkungan Pemerintah Kabupaten Teluk Bintuni, pada Rabu (16/12/2026).\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Mcwnews.com (+2 media) (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-ede7aae941",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 81,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK",
+      "card_headline": "Lima Tahun Menanti, 546 Honorer *Bintuni* Ikuti Seleksi CPNS-PPPK",
+      "subline": "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.",
+      "poin_resume": [
+        "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK.",
+        "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "RRI.co.id",
+      "sumber_display": "TopbNews (+1 media)",
+      "sumber_count": 2,
+      "sumber_list": [
+        {
+          "nama": "TopbNews",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPamV5SVdtVlhRUzJPbnhfYUhfT2ZUT216bHpKOV9ESmpwWXpVdnkxQkgwOEM4ZlU1UGJQMGdBbVdaWVh1cV8xTEEwaWljOVdHcEgwTmRMN1VPWmF4Y1Bid2xyczl0THU4RTdaZXdXd19jQW42Q19GVkMtaktxRjY0akZNeGZfUW9RVjNoMDk4WTB0Mm1WQ0pib1dGVlduNTgxRWNhZ1ZvcFl6a1NtZGRrMXFFMmNOc1U?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        },
+        {
+          "nama": "RRI.co.id",
           "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNN2otM2pHRmwxVnNRdGo5QUpUTml1MDdMN0JuVXRiZ2l2em4xVEhrR1VEU2lLRXZCYVBuMXVDaUNUbGFhdmRCQjBNclZVMDFES2xkRW9yMzZaMld1RU85aXFDcW9SZmJObnRBUEhJdThPYXNFV2ZpdTJQRVVkV1VtVlFOZElLZl9hR2Jib3FmSUE5YnJxQ0s1aDk1RGdZNHhIWU5xRVQ0ZzZqLVZZbUZHaXVacG9BOXdmdXhCeEpSdVh4X2xMcmlxTkNYMjU0SGItdjk3MzVOTVVjWnVrTWFpMzlnQzZVZ3VUUjQxdQ?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVV1ZUl0TW45aXBYbHVsTklmNGJWNnY3ZDFhSF9NcjUtMlZHSzIzYTJFY0lUQ01BbVllVGlVN1dOaTFUbTI0ZnJoeERWa3RYMXk5UGRQX3dhUXN4Rl9DQ2h6Vkx6NktPR1Z3VHhnWENISk5kTzdhR0FuR3VHckk1OXRwNU1OQnFzUDBnRHJUWWgzemFOeldKeGR4MTRlMVdQa21FX0FUb01RdFU?oc=5",
           "tanggal_wit": "16 Des 2026"
         }
       ],
       "tier": 1,
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "16 Des 2026",
-      "published_iso": "2026-12-16T14:51+09:00",
-      "umur_jam": 3.6,
-      "link": "https://www.bmkg.go.id/alerts/nowcast/id/CPB20261216002_alert.xml",
+      "published_iso": "2026-12-16T22:18+09:00",
+      "umur_jam": 5.7,
+      "link": "https://rri.co.id/manokwari/regional/2984681/lima-tahun-menanti-546-honorer-bintuni-ikuti-seleksi-cpns-pppk",
       "rekomendasi_format": {
         "kode": "feed_reels",
-        "label": "Story + Video Cepat 9:16",
-        "editor_mode": "story",
-        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
       },
-      "tagar_topik": "#cuacabintuni",
-      "kredit_foto_saran": "Dok. BMKG Resmi",
-      "caption_seo": "Hujan lebat disertai petir akan terjadi pada 16 December 2026, 15:04 WIT di sebagian wilayah Papua Barat, khususnya di FURWAGI, KAMUNDAN, KARAS, MOSKONA BARAT, TELUK PATIPI. Kondisi ini berpotensi menimbulkan dampak berupa jarak pandang berkurang, angin kencang, dan banjir lokal. Masyarakat dihimbau untuk tetap waspada, mengurangi aktivitas di luar…\n\n📍 Lokasi: Moskona, Teluk Bintuni\n📰 Sumber: BMKG Resmi (+1 media) (16 Des 2026)\n📷 Foto: Dok. BMKG Resmi\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. RRI.co.id",
+      "caption_seo": "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: TopbNews (+1 media) (16 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -219,7 +276,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "15 Des 2026",
       "published_iso": "2026-12-15T13:16+09:00",
-      "umur_jam": 29.2,
+      "umur_jam": 38.8,
       "link": "https://papuabarat.tribunnews.com/teluk-bintuni/68428/bupati-teluk-bintuni-buka-pelatihan-50-pelaku-usaha-oap-dorong-kemandirian-ekonomi",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -233,88 +290,38 @@
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-39ce4846bf",
+      "id": "kb-a13d8d8218",
       "wilayah": "bintuni",
       "wilayah_label": "Teluk Bintuni",
-      "score": 72,
+      "score": 70,
       "cat_idx": 0,
       "cat_label": "KABAR TERKINI",
-      "title": "Hampir Lima Tahun Menanti, 546 Formasi CASN Teluk Bintuni Akhirnya Dibuka",
-      "card_headline": "Hampir Lima Tahun Menanti, 546 Formasi CASN *Teluk Bintuni* Akhirnya Dibuka",
-      "subline": "Hampir lima tahun penantian akhirnya terjawab.",
+      "title": "Polda Papua Barat Resmikan Kampung Tangguh Berdikari",
+      "card_headline": "Polda *Papua Barat* Resmikan Kampung Tangguh Berdikari",
+      "subline": "Tribratanews.polri.go.id -Jayapura.",
       "poin_resume": [
-        "Hampir lima tahun penantian akhirnya terjawab. Bukan waktu yang singkat. Di dalamnya terdapat kesabaran, harapan, dari pengabdian para tenaga honorer daerah (honda), serta kesinambungan ikhtiar Pemerintah Daerah dalam Pemerintahan SERASI, yakni Bupati Yohanis Manibuy dan Wakil Bupati Joko Lingara, yang komitmen memperjuangkan kepastian status kepegawaian ke Kementerian PAN-RB.",
-        "Ikhtiar panjang itu kini membuahkan hasil. Pemerintah Kabupaten Teluk Bintuni resmi membuka seleksi penyelesaian pengadaan Calon Aparatur Sipil Negara (CASN) Formasi Tahun 2021 sebanyak 546 formasi di lingkungan Pemerintah Kabupaten Teluk Bintuni, pada Rabu (16/12/2026)."
+        "Tribratanews.polri.go.id -Jayapura. Kapolda Papua Barat resmi melaunching Kampung Tangguh Berdikari di tengah pandemi Covid-19 yang berlokasi di Kampung Manu Yaba Nonti Aimasi, Distrik Prafi, Kabupaten Manokwari. Peluncuran turut dihadiri Gubernur…",
+        "Masukkan alamat email akun Anda. Kami akan mengirimkan tautan untuk mengatur ulang password Anda."
       ],
       "resume_dari_artikel": true,
       "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Media Pro Rakyat",
-      "sumber_display": "Suaradamai.com (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Suaradamai.com",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTDJlLXJydkdROUFkUXNlNWw5UlB0S0l2TDhTQWRlbE5MR0wtdzE0aWRtX0ptMk9nMDUzWmlvNjVpQU0tOE81ckZlV0s3MXRRY2o3cUR3RW8tNnBnZjVmb2gyQmViNVJ4ZTdaSFJqUG1WWXA5R2ZmTHhqcmNGOUN4OGNZU1NQZW81STBJcjNhN1luV3RMMGc?oc=5",
-          "tanggal_wit": "16 Des 2026"
-        },
-        {
-          "nama": "Media Pro Rakyat",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOekFuSHR5M0xFcnJzRkREcmdEakhwNjMzSk5iRE04M2lTb3VCcjlNelJLX1FUTl9CWDFKNWxHME5qcWZMM2xNVFAwZVhkVWRmSk53cUVDM0dCQ1VHQ2FEczJ1R2ZFVVlHY0tDR1NOLWQ2MXEyeFcySFJNbWVIclBEckNGZ2JNLTB5NmFlU3pBa0syWDdsSnpJUC1GUGFRV2ZWeF9NWHJ4aVRNXzJxM1BXRw?oc=5",
-          "tanggal_wit": "16 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "16 Des 2026",
-      "published_iso": "2026-12-16T14:37+09:00",
-      "umur_jam": 3.8,
-      "link": "https://mediaprorakyat.com/2026/12/16/hampir-lima-tahun-menanti-546-formasi-casn-teluk-bintuni-akhirnya-dibuka/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Video Cepat 9:16",
-        "editor_mode": "4x5",
-        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Hampir lima tahun penantian akhirnya terjawab. Bukan waktu yang singkat. Di dalamnya terdapat kesabaran, harapan, dari pengabdian para tenaga honorer daerah (honda), serta kesinambungan ikhtiar Pemerintah Daerah dalam Pemerintahan SERASI, yakni Bupati Yohanis Manibuy dan Wakil Bupati Joko Lingara, yang komitmen memperjuangkan kepastian status kepegawaian ke Kementerian PAN-RB.\n\nIkhtiar panjang itu kini membuahkan hasil. Pemerintah Kabupaten Teluk Bintuni resmi membuka seleksi penyelesaian pengadaan Calon Aparatur Sipil Negara (CASN) Formasi Tahun 2021 sebanyak 546 formasi di lingkungan Pemerintah Kabupaten Teluk Bintuni, pada Rabu (16/12/2026).\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Suaradamai.com (+1 media) (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-ede7aae941",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 69,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK",
-      "card_headline": "Lima Tahun Menanti, 546 Honorer *Bintuni* Ikuti Seleksi CPNS-PPPK",
-      "subline": "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.",
-      "poin_resume": [
-        "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK.",
-        "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni."
-      ],
-      "resume_dari_artikel": false,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "RRI.co.id",
-      "sumber_display": "RRI.co.id",
+      "sumber_utama": "Tribratanews",
+      "sumber_display": "Tribratanews",
       "sumber_count": 1,
       "sumber_list": [
         {
-          "nama": "RRI.co.id",
+          "nama": "Tribratanews",
           "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVV1ZUl0TW45aXBYbHVsTklmNGJWNnY3ZDFhSF9NcjUtMlZHSzIzYTJFY0lUQ01BbVllVGlVN1dOaTFUbTI0ZnJoeERWa3RYMXk5UGRQX3dhUXN4Rl9DQ2h6Vkx6NktPR1Z3VHhnWENISk5kTzdhR0FuR3VHckk1OXRwNU1OQnFzUDBnRHJUWWgzemFOeldKeGR4MTRlMVdQa21FX0FUb01RdFU?oc=5",
-          "tanggal_wit": "16 Des 2026"
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FQTlp1OHlVUnVUMGIwd0txc1huYjJ2S24xMGJWU2V1cVdQM0l6RlBJbUE1ZVJkSjNobWR3TTd3Y3hQZXVETkhjMXVYcXdEZnd5Z0V3SUpXeWtQeWl1ZEg3RlBENlNzbDliMTV0RkJ2ZmtHUlJtRmEtMW9tWjR1eXE2NGV5eEJ6d2NxZU5Ldzl3NVVqS2Ffag?oc=5",
+          "tanggal_wit": "14 Des 2026"
         }
       ],
       "tier": 1,
       "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "16 Des 2026",
-      "published_iso": "2026-12-16T14:03+09:00",
-      "umur_jam": 4.4,
-      "link": "https://rri.co.id/manokwari/regional/2984681/lima-tahun-menanti-546-honorer-bintuni-ikuti-seleksi-cpns-pppk",
+      "tanggal_wit": "14 Des 2026",
+      "published_iso": "2026-12-14T22:03+09:00",
+      "umur_jam": 54.0,
+      "link": "https://tribratanews.polri.go.id/article/polda-papua-barat-resmikan-kampung-tangguh-berdikari",
       "rekomendasi_format": {
         "kode": "feed_reels",
         "label": "Feed 4:5 + Video Cepat 9:16",
@@ -322,8 +329,8 @@
         "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
       },
       "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Dok. RRI.co.id",
-      "caption_seo": "Lima Tahun Menanti, 546 Honorer Bintuni Ikuti Seleksi CPNS-PPPK.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (16 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "kredit_foto_saran": "Dok. Tribratanews",
+      "caption_seo": "Tribratanews.polri.go.id -Jayapura. Kapolda Papua Barat resmi melaunching Kampung Tangguh Berdikari di tengah pandemi Covid-19 yang berlokasi di Kampung Manu Yaba Nonti Aimasi, Distrik Prafi, Kabupaten Manokwari. Peluncuran turut dihadiri Gubernur…\n\nMasukkan alamat email akun Anda. Kami akan mengirimkan tautan untuk mengatur ulang password Anda.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tribratanews (14 Des 2026)\n📷 Foto: Dok. Tribratanews\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -357,7 +364,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "14 Des 2026",
       "published_iso": "2026-12-14T13:26+09:00",
-      "umur_jam": 53.0,
+      "umur_jam": 62.6,
       "link": "https://papuabarat.tribunnews.com/teluk-bintuni/68427/pelatihan-umkm-oap-di-teluk-bintuni-pemkab-siapkan-bantuan-28-kios-dan-peralatan-usaha",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -402,7 +409,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "16 Des 2026",
       "published_iso": "2026-12-16T13:55+09:00",
-      "umur_jam": 4.5,
+      "umur_jam": 14.1,
       "link": "https://mediaprorakyat.com/2026/12/16/bertahun-tahun-terabaikan-formasi-546-terwujud-musa-orocomna-apresiasi-bupati-yohanis-manibuy/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -413,6 +420,56 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
       "caption_seo": "Ketua Pencari Kerja (Pencaker) Formasi 546 Kabupaten Teluk Bintuni, Musa Orocomna, S.A.P., menyampaikan apresiasi dan ucapan terima kasih kepada Pemerintah Kabupaten Teluk Bintuni serta jajaran Badan Kepegawaian, Pendidikan, dan Pelatihan (BKPP) atas perhatian dan tindak lanjut terhadap Formasi 546 Tahun 2021.\n\nBeberapa di antaranya meliputi Formasi CPNS 302 Tahun 2021, Formasi CPNS 744 Tahun 2024, PPPK Penuh Waktu Tahap I, PPPK Penuh Waktu Tahap II, PPPK Paruh Waktu, serta Formasi 546 Tahun 2021.\n\n“Formasi 546 sempat dianggap seperti sampah yang sudah dibuang, tetapi Bapak Bupati dan Wakil Bupati bisa mengurus formasi ini sampai bisa jadi,” kata Musa Orocomna.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-7dfe88a0fd",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 66,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Pemkab Teluk Bintuni Latih 50 Pengusaha OAP dan Fasilitasi 28 Kios",
+      "card_headline": "Pemkab *Teluk Bintuni* Latih 50 Pengusaha OAP dan Fasilitasi 28 Kios",
+      "subline": "Pantauan redaksi dari Tribun-papua.com untuk warga Kabupaten Teluk Bintuni.",
+      "poin_resume": [
+        "Pemkab Teluk Bintuni Latih 50 Pengusaha OAP dan Fasilitasi 28 Kios.",
+        "Pantauan redaksi dari Tribun-papua.com untuk warga Kabupaten Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "Tribun-papua.com",
+      "sumber_display": "Tribun-papua.com (+1 media)",
+      "sumber_count": 2,
+      "sumber_list": [
+        {
+          "nama": "Tribun-papua.com",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPR0h0Wl9lU1VYblhxUEtsd042RzQ2dXQ1NURHdzRPWTJZOEtEVWRXeW9kMmh2TlVzT2l0ZUxfbWtGZTBZRTNFdEV2SUJVeUVRTlowQmxsalIxVzhudjVOYUtCN1pPZThiLTVGNVl4aXl5dDNfUko0VHBleWhsZXhMRW1qWlJrbHU2RWt2ekNYMWNPRFk1dUdPcjBDZG1qZjhDaFhNTDNScmJzdWdtd2NSQ1J4TVo?oc=5",
+          "tanggal_wit": "14 Des 2026"
+        },
+        {
+          "nama": "Suaradamai.com",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRWJSZlh4eUpNaFVvcjh0UmZJNkNBeW5DTFVpbFhldjRTdE4xUFUzc3FQR2hITDhWTUFvNFMxSmppMkVQOXc1LWRpamhwYTliZ1JTRUd0Vl80V3ByUUt5TEVVMzJZZmQ3WGxGM0dRblk5ME5sRVcxWGYtNF9WdUpMXzB5NUo0NnFvTTYyU0dGWGRjY083U3JZajc0UUE5Mkx2ZFduZFRDamRZRXZFb19Ydg?oc=5",
+          "tanggal_wit": "14 Des 2026"
+        }
+      ],
+      "tier": 2,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "14 Des 2026",
+      "published_iso": "2026-12-14T19:18+09:00",
+      "umur_jam": 56.7,
+      "link": "https://papua.tribunnews.com/papua-barat/132394/pemkab-teluk-bintuni-latih-50-pengusaha-oap-dan-fasilitasi-28-kios",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Video Cepat 9:16",
+        "editor_mode": "4x5",
+        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Pemkab Teluk Bintuni Latih 50 Pengusaha OAP dan Fasilitasi 28 Kios.\n\nPantauan redaksi dari Tribun-papua.com untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tribun-papua.com (+1 media) (14 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -446,7 +503,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "14 Des 2026",
       "published_iso": "2026-12-14T17:10+09:00",
-      "umur_jam": 49.3,
+      "umur_jam": 58.9,
       "link": "https://rri.co.id/manokwari/info-pemda/2978996/pemkab-teluk-bintuni-perkuat-kemandirian-ekonomi-pelaku-usaha-oap",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -490,7 +547,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "13 Des 2026",
       "published_iso": "2026-12-13T10:03+09:00",
-      "umur_jam": 80.4,
+      "umur_jam": 90.0,
       "link": "https://rri.co.id/manokwari/berita-video/54692/menikmati-kuliner-angkringan-khas-jawa-di-bintuni-obat-rindu-kampung-halaman",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -541,7 +598,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "17 Nov 2026",
       "published_iso": "2026-11-17T17:00+09:00",
-      "umur_jam": 697.4,
+      "umur_jam": 707.1,
       "link": "https://taburapos.co/2026/11/17/tim-sar-gabungan-berhasil-temukan-korban-terjatuh-dari-kapal-fajar-mulia-di-pelabuhan-bintuni/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -585,7 +642,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "15 Des 2026",
       "published_iso": "2026-12-15T11:52+09:00",
-      "umur_jam": 30.6,
+      "umur_jam": 40.2,
       "link": "https://sorong.tribunnews.com/papua/34511/pemerintah-teluk-bintuni-modernisasi-kerja-petani-demi-lonjakan-hasil",
       "rekomendasi_format": {
         "kode": "story",
@@ -599,47 +656,48 @@
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-e6a859b459",
+      "id": "kb-aea4b92c2e",
       "wilayah": "bintuni",
       "wilayah_label": "Teluk Bintuni",
-      "score": 61,
-      "cat_idx": 2,
-      "cat_label": "KULINER & UMKM",
-      "title": "Pemerintah Teluk Bintuni Dorong Pengusaha Papua Maju Seperti UMKM Nusantara",
-      "card_headline": "Pemerintah *Teluk Bintuni* Dorong Pengusaha Papua Maju Seperti UMKM Nusantara",
-      "subline": "Pantauan redaksi dari Tribunsorong.com untuk warga Kabupaten Teluk Bintuni.",
+      "score": 60,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Konsultasi Publik DPRP PB, Minta 3 Calon DOB di Teluk Bintuni Lengkapi Dokumen",
+      "card_headline": "Konsultasi Publik DPRP PB, Minta 3 Calon DOB di *Teluk Bintuni* Lengkapi Dokumen",
+      "subline": "Aspirasi pembentukan tiga Daerah Otonomi Baru (DOB) di Kabupaten Teluk Bintuni, Papua Barat, kembali mendapat…",
       "poin_resume": [
-        "Pemerintah Teluk Bintuni Dorong Pengusaha Papua Maju Seperti UMKM Nusantara.",
-        "Pantauan redaksi dari Tribunsorong.com untuk warga Kabupaten Teluk Bintuni."
+        "Aspirasi pembentukan tiga Daerah Otonomi Baru (DOB) di Kabupaten Teluk Bintuni, Papua Barat, kembali mendapat perhatian.",
+        "Komitmen tersebut mengemuka dalam kegiatan Konsultasi Publik dan Fasilitasi Percepatan Pembentukan DOB yang digelar Tim Panitia Kerja (Panja) DOB DPR Papua Barat di Sasana Karya Pemkab Teluk Bintuni, Rabu (16/12/2026).",
+        "DPR Provinsi Papua Barat (DPRP PB) bersama Pemerintah Kabupaten Teluk Bintuni mulai mendorong percepatan pemenuhan persyaratan administrasi dan teknis bagi 3 calon DOB dimakaud, yakni Moskona, Sebyar, dan Babo Raya."
       ],
-      "resume_dari_artikel": false,
+      "resume_dari_artikel": true,
       "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Tribunsorong.com",
-      "sumber_display": "Tribunsorong.com",
+      "sumber_utama": "Koreri",
+      "sumber_display": "Koreri",
       "sumber_count": 1,
       "sumber_list": [
         {
-          "nama": "Tribunsorong.com",
+          "nama": "Koreri",
           "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUEU2UmF3TTZpRmFzME1iZk45YlBFRkFYeF9tZVJVRUdXYjBDblcwMnBuZm1wcTF1NDU3S3pxZ05JeUcwV3NiRFJDeXhSd1FTeE5TNTVPT2YwUGFKN3Y5cktFbGF4TmFIWWk5VVl4R1dWSkt6T05rWVdoZFVpVXFIUzZMWVczZVJXbEM0cGJyN2MtaXkxdHotTzd2MWpQS21neGg5XzZmYWJLLVhOblN1V2RkM0loWVJD?oc=5",
-          "tanggal_wit": "14 Des 2026"
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdG5mY1I5RW5FYjlGaU55cFE3bGxHSkR3bUFJcS1vaU5BYVZNeE5wbE9CSGU3SWZDZFNya0JzNDFGTUd2YkxNVUVZa2k1aDFickdVZExUYUk2Nlk4Z0ZSUV9RVTZRVUdPSlRGYURaWHpoRU9ETENNWjl2V3R4WktKNVdCRkhOdFpqUUFYcHgxVllWUUdnNUpfUV9DM29Oa3RHZDNXU0Y1Q0trRHVT?oc=5",
+          "tanggal_wit": "16 Des 2026"
         }
       ],
       "tier": 2,
       "verifikasi_label": "Media Terverifikasi",
-      "tanggal_wit": "14 Des 2026",
-      "published_iso": "2026-12-14T19:23+09:00",
-      "umur_jam": 47.1,
-      "link": "https://sorong.tribunnews.com/papua/34500/pemerintah-teluk-bintuni-dorong-pengusaha-papua-maju-seperti-umkm-nusantara",
+      "tanggal_wit": "16 Des 2026",
+      "published_iso": "2026-12-16T21:00+09:00",
+      "umur_jam": 7.0,
+      "link": "https://koreri.com/2026/12/16/konsultasi-publik-dprp-pb-minta-3-calon-dob-di-teluk-bintuni-lengkapi-dokumen/",
       "rekomendasi_format": {
         "kode": "story",
         "label": "IG Story (Cepat)",
         "editor_mode": "story",
         "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
       },
-      "tagar_topik": "#umkmbintuni",
+      "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Pemerintah Teluk Bintuni Dorong Pengusaha Papua Maju Seperti UMKM Nusantara.\n\nPantauan redaksi dari Tribunsorong.com untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tribunsorong.com (14 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #umkmbintuni",
+      "caption_seo": "Aspirasi pembentukan tiga Daerah Otonomi Baru (DOB) di Kabupaten Teluk Bintuni, Papua Barat, kembali mendapat perhatian.\n\nKomitmen tersebut mengemuka dalam kegiatan Konsultasi Publik dan Fasilitasi Percepatan Pembentukan DOB yang digelar Tim Panitia Kerja (Panja) DOB DPR Papua Barat di Sasana Karya Pemkab Teluk Bintuni, Rabu (16/12/2026).\n\nDPR Provinsi Papua Barat (DPRP PB) bersama Pemerintah Kabupaten Teluk Bintuni mulai mendorong percepatan pemenuhan persyaratan administrasi dan teknis bagi 3 calon DOB dimakaud, yakni Moskona, Sebyar, dan Babo Raya.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Koreri (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -673,7 +731,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "16 Des 2026",
       "published_iso": "2026-12-16T14:40+09:00",
-      "umur_jam": 3.8,
+      "umur_jam": 13.4,
       "link": "https://www.kompasiana.com/zenkahmad8295/6b212272ed641540c3232b03/di-tengah-keterbatasan-anak-anak-papua-tetap-bermimpi-catatan-seorang-gur",
       "rekomendasi_format": {
         "kode": "story",
@@ -717,7 +775,7 @@
       "verifikasi_label": "Media Terverifikasi",
       "tanggal_wit": "16 Des 2026",
       "published_iso": "2026-12-16T13:42+09:00",
-      "umur_jam": 4.7,
+      "umur_jam": 14.3,
       "link": "https://papuabarat.tribunnews.com/news/68484/pemkab-teluk-bintuni-buka-seleksi-546-formasi-cpns-dan-pppk-2021",
       "rekomendasi_format": {
         "kode": "story",
@@ -728,102 +786,6 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
       "caption_seo": "Pemkab Teluk Bintuni Buka Seleksi 546 Formasi CPNS dan PPPK 2021.\n\nPantauan redaksi dari Tribunnews.com untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tribunnews.com (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-85570be912",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 59,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Pelantikan Pejabat di Teluk Bintuni Dinilai Wujudkan Keadilan bagi Tujuh Suku",
-      "card_headline": "Pelantikan Pejabat di *Teluk Bintuni* Dinilai Wujudkan Keadilan bagi Tujuh Suku",
-      "subline": "Pelantikan sejumlah pejabat di lingkungan Pemerintah Kabupaten Teluk Bintuni dinilai mencerminkan pemerataan dan…",
-      "poin_resume": [
-        "Pelantikan sejumlah pejabat di lingkungan Pemerintah Kabupaten Teluk Bintuni dinilai mencerminkan pemerataan dan keadilan bagi masyarakat adat Tujuh Suku, khususnya dalam keterwakilan putra-putri daerah pada jabatan strategis pemerintahan.",
-        "Penilaian tersebut disampaikan Tokoh Pemuda Suku Sougb, Simson Iba, menyusul pelantikan enam pejabat eselon II oleh Bupati Teluk Bintuni, Yohanis Manibuy, di Gedung Sasana Karya, Kantor Bupati Teluk Bintuni, Selasa (8/12/2026).",
-        "“Ini salah satu keputusan yang baik menurut kami. Ini sudah menyeluruh, artinya pelantikan ini sudah ada keadilan bagi Tujuh Suku yang ada di Kabupaten Teluk Bintuni,” ujar Simson."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Media Pro Rakyat",
-      "sumber_display": "Media Pro Rakyat (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Media Pro Rakyat",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTU9HNTNyMFRtSW1HN3VhYXg1dTNHU3BxZlgzbm5HLUxuNVc4SWJfOGZxaE9tS0IzVlcwS2RDWlNGVzh0Q3ltRExlWjBvS3BrNjJ4NEFKd2dQT3dyWWtkOUJMUGdsb0NXQk9NOGNabkd1Y2hhX013MjR5NDk5eld4eUJIcFN0Mk83b3k0TVgzY1ZyNE9peDk0SlF1cXJRdHl2QlVUek9XWnQyd3MtS0EtOUpBNkRBMUU?oc=5",
-          "tanggal_wit": "11 Des 2026"
-        },
-        {
-          "nama": "Suaradamai.com",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSTNxLUlZTzkybFhsSVBKeXAyZXVoTEZHXzE0WUp6ZTJtYnNCdzByUjROTmdFbGVuU3ljSV93djZjbjFrVnN4cE5wUW1lbG9iMFNQcVcxUS1OSWlXVzF4U1FxclUxRExHOGpkOTk1ZTVkRWl6V2VRQ3U5TEtYLWVDejlySkgtMTR5RzNLcFJRTlB2Yk03RkozVjEyZlAwNmYwTHlv?oc=5",
-          "tanggal_wit": "9 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "11 Des 2026",
-      "published_iso": "2026-12-11T06:03+09:00",
-      "umur_jam": 132.4,
-      "link": "https://mediaprorakyat.com/2026/12/11/pelantikan-pejabat-di-teluk-bintuni-dinilai-wujudkan-keadilan-bagi-tujuh-suku/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Video Cepat 9:16",
-        "editor_mode": "4x5",
-        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Pelantikan sejumlah pejabat di lingkungan Pemerintah Kabupaten Teluk Bintuni dinilai mencerminkan pemerataan dan keadilan bagi masyarakat adat Tujuh Suku, khususnya dalam keterwakilan putra-putri daerah pada jabatan strategis pemerintahan.\n\nPenilaian tersebut disampaikan Tokoh Pemuda Suku Sougb, Simson Iba, menyusul pelantikan enam pejabat eselon II oleh Bupati Teluk Bintuni, Yohanis Manibuy, di Gedung Sasana Karya, Kantor Bupati Teluk Bintuni, Selasa (8/12/2026).\n\n“Ini salah satu keputusan yang baik menurut kami. Ini sudah menyeluruh, artinya pelantikan ini sudah ada keadilan bagi Tujuh Suku yang ada di Kabupaten Teluk Bintuni,” ujar Simson.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Media Pro Rakyat (+1 media) (11 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-c1547e95a6",
-      "wilayah": "bintuni",
-      "wilayah_label": "Teluk Bintuni",
-      "score": 57,
-      "cat_idx": 3,
-      "cat_label": "BEDAH FAKTA",
-      "title": "Kabupaten Teluk Bintuni, Daerah dengan ICOR Tahunan Terendah 2025 | Pusat Data Ekonomi dan Bisnis Indonesia",
-      "card_headline": "Kabupaten *Teluk Bintuni*, Daerah dengan ICOR Tahunan Terendah 2025 | Pusat Data Ekonomi dan Bisnis Indonesia",
-      "subline": "Nikmati akses premium dengan harga yang lebih terjangkau.",
-      "poin_resume": [
-        "Nikmati akses premium dengan harga yang lebih terjangkau.",
-        "Berdasarkan data Badan Pusat Statistik (BPS), Kabupaten Teluk Bintuni menjadi kabupaten/kota dengan rasio modal output inkremental ( incremental capital output ratio /ICOR) tahunan terendah pada 2025, yakni 0,5.",
-        "Langsung baca artikel “Kabupaten Teluk Bintuni, Daerah dengan ICOR Tahunan Terendah 2025”."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "Databoks",
-      "sumber_display": "Databoks",
-      "sumber_count": 1,
-      "sumber_list": [
-        {
-          "nama": "Databoks",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWnVfd3h3Y0VLQ0xSWF94X3lpWmt1ZG1yQXAxVGNnUzZmRm5OYjNYRWNwLUc1OENzWW1MR1M5UVZ4a0RzWXZGX3ozQV9UWElRMHpKQWFuaTdqT2k2b0hhRHh1dGhhMHdOcHBEN3lLYldzUzdLTWkyRzNUdWYxTmY5RkY1dm12RWV5Z2R4anFQY3h1R05XbEhiQmZ5c2RUdHJtRjVVQnpqV0xKTF9mOTQxaUdFWlc2YS1HdzJuRnhXS19HTThrRDM3R2s3OEF2UUxISEE?oc=5",
-          "tanggal_wit": "8 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "8 Des 2026",
-      "published_iso": "2026-12-08T12:03+09:00",
-      "umur_jam": 198.4,
-      "link": "https://databoks.katadata.co.id/ekonomi-makro/statistik/60d65d41794714f/kabupaten-teluk-bintuni-daerah-dengan-icor-tahunan-terendah-2025",
-      "rekomendasi_format": {
-        "kode": "bedah_fakta",
-        "label": "Feed 4:5 / Bahan Bedah Fakta",
-        "editor_mode": "4x5",
-        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
-      },
-      "tagar_topik": "#bedahfaktabintuni",
-      "kredit_foto_saran": "Dok. Databoks",
-      "caption_seo": "Nikmati akses premium dengan harga yang lebih terjangkau.\n\nBerdasarkan data Badan Pusat Statistik (BPS), Kabupaten Teluk Bintuni menjadi kabupaten/kota dengan rasio modal output inkremental ( incremental capital output ratio /ICOR) tahunan terendah pada 2025, yakni 0,5.\n\nLangsung baca artikel “Kabupaten Teluk Bintuni, Daerah dengan ICOR Tahunan Terendah 2025”.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Databoks (8 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -857,7 +819,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "12 Des 2026",
       "published_iso": "2026-12-12T23:03+09:00",
-      "umur_jam": 91.4,
+      "umur_jam": 101.0,
       "link": "https://rri.co.id/manokwari/berita-lain/2975217/fatayat-nu-bintuni-perkuat-konsolidasi-dorong-perempuan-berani-tampil",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -901,7 +863,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "10 Des 2026",
       "published_iso": "2026-12-10T21:38+09:00",
-      "umur_jam": 140.8,
+      "umur_jam": 150.4,
       "link": "https://rri.co.id/manokwari/regional/2970409/hari-ham-sedunia-bintuni-kondusif-dijaga-ratusan-personel-gabungan",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -915,47 +877,98 @@
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-4d11c11db4",
+      "id": "kb-5c8fdaa4fd",
       "wilayah": "bintuni",
       "wilayah_label": "Teluk Bintuni",
       "score": 56,
+      "cat_idx": 1,
+      "cat_label": "BREAKING NEWS",
+      "title": "BMKG Rilis Gempa M 7,1 Guncang Maluku Tenggara, Getaran Terasa hingga di Kota Sorong dan Bintuni",
+      "card_headline": "BMKG Rilis Gempa M 7,1 Guncang Maluku Tenggara, Getaran Terasa hingga di Kota Sorong dan *Bintuni*",
+      "subline": "Guncangan gempa bumi berkekuatan magnitudo 7,1 di Barat Daya Maluku Tenggara memicu kepanikan massal hingga…",
+      "poin_resume": [
+        "Guncangan gempa bumi berkekuatan magnitudo 7,1 di Barat Daya Maluku Tenggara memicu kepanikan massal hingga membuat warga Kota Sorong berhamburan keluar rumah, Selasa (17/11/2026) pagi. Getaran hebat yang terjadi pukul 06.11 WIT atau 04.11 WIB tersebut bahkan turut mengguncang kawasan objek vital nasional Tangguh LNG di Kabupaten Teluk Bintuni.",
+        "\"Astaghfirullah, pagi-pagi bumi sudah bergoyang,\" ujar Andre di Sorong, Selasa (17/11/2026).",
+        "Salah seorang warga Kota Sorong, Andre, mengaku sangat terkejut ketika merasakan guncangan keras tersebut."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Teluk Bintuni, Papua Barat",
+      "sumber_utama": "iNews.ID",
+      "sumber_display": "iNews.ID (+1 media)",
+      "sumber_count": 2,
+      "sumber_list": [
+        {
+          "nama": "iNews.ID",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPdjRvZTdUekpNelJ6b01HMWRWQVlzTHRzbk5zS3FnUDFWQjZNRGFJejRLS2ZzakFzODl3eFAwU2tsMUtNV3FoZ0stYlN3VHpqcUVudnpSUE13MXVXOXNpUmlGS3B5Q3haMDFuYVpiTzE1c01XV1RKRDV1NVZzdFBZNVljX2dMT051NzB3aEFMUjlRRTBqNHJIR3oyVmVQZUZIaDE3NGoyUkczLTZvZ3hJdnBYRE9MUTNCRkJ1eVdYLThOQ1gyQ0s1U1V0Y3Z5TnPSAc4BQVVfeXFMT29kbUt0NFBhSzZQaWk1bm1GRi1ENXFoU2RwbUFyZG5DOUtHOXFVV3FIMjV3Q2VlUjNFOWZPSTBUSHlKNE93S2plYXFsTXNfTUJqWWp5dFVkOVA0X1JWMjFkZzRpQlBVbWxtUGY1RE1nMVVUdHY5VDRTMnI2ZTlnbGFwSnQ5b1FjX1JWc2RWYXJvVngzTjFIXzNIeE1abmc5aERJSHlsSTVhaGFhNkk1NTQ3SFVwdWJpVzNGYTBGYmw1VjZmRW1OOXRaejF4d1E?oc=5",
+          "tanggal_wit": "17 Nov 2026"
+        },
+        {
+          "nama": "seputarpapua.com",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORU4xMUpMRXg0REZkUzloRnZvb0F6MzAzam5wamQ0YXdmNmU2Ul9pTzBjbm93NlIyV1RWODJFa1VFX2E1U21kdUh6cFZhbWVUeFNYc25SRFdCTnFTbWM1OHZqNEpoWl95SC1DSjZnSElNaWl2TS1vMFN4NFpQN3pieXlkWGZoanU3QUtVc25nbmpyOF9DOFN3MmJDQXVBZmdNbDlfamdIRjZQWVlBbXNxNEQ0UUdDNHRPUTRfMkJkU1QxTDlvZkQw?oc=5",
+          "tanggal_wit": "17 Nov 2026"
+        }
+      ],
+      "tier": 2,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "17 Nov 2026",
+      "published_iso": "2026-11-17T17:00+09:00",
+      "umur_jam": 707.1,
+      "link": "https://sorongraya.inews.id/read/730736/bmkg-rilis-gempa-m-71-guncang-maluku-tenggara-getaran-terasa-hingga-di-kota-sorong-dan-bintuni",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Story + Video Cepat 9:16",
+        "editor_mode": "story",
+        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
+      },
+      "tagar_topik": "#cuacabintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Guncangan gempa bumi berkekuatan magnitudo 7,1 di Barat Daya Maluku Tenggara memicu kepanikan massal hingga membuat warga Kota Sorong berhamburan keluar rumah, Selasa (17/11/2026) pagi. Getaran hebat yang terjadi pukul 06.11 WIT atau 04.11 WIB tersebut bahkan turut mengguncang kawasan objek vital nasional Tangguh LNG di Kabupaten Teluk Bintuni.\n\n\"Astaghfirullah, pagi-pagi bumi sudah bergoyang,\" ujar Andre di Sorong, Selasa (17/11/2026).\n\nSalah seorang warga Kota Sorong, Andre, mengaku sangat terkejut ketika merasakan guncangan keras tersebut.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: iNews.ID (+1 media) (17 Nov 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-5bcee64433",
+      "wilayah": "bintuni",
+      "wilayah_label": "Teluk Bintuni",
+      "score": 54,
       "cat_idx": 0,
       "cat_label": "KABAR TERKINI",
-      "title": "Teluk Bintuni Setop Peredaran Miras Selama Natal dan Tahun Baru",
-      "card_headline": "*Teluk Bintuni* Setop Peredaran Miras Selama Natal dan Tahun Baru",
-      "subline": "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.",
+      "title": "Warga Kali Tubi Minta Pemda Teluk Bintuni Segera Normalisasi Drainase",
+      "card_headline": "Warga Kali Tubi Minta Pemda *Teluk Bintuni* Segera Normalisasi Drainase",
+      "subline": "Pantauan redaksi dari Tribunnews.com untuk warga Kabupaten Teluk Bintuni.",
       "poin_resume": [
-        "Teluk Bintuni Setop Peredaran Miras Selama Natal dan Tahun Baru.",
-        "Pantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni."
+        "Warga Kali Tubi Minta Pemda Teluk Bintuni Segera Normalisasi Drainase.",
+        "Pantauan redaksi dari Tribunnews.com untuk warga Kabupaten Teluk Bintuni."
       ],
       "resume_dari_artikel": false,
       "lokasi": "Teluk Bintuni, Papua Barat",
-      "sumber_utama": "RRI.co.id",
-      "sumber_display": "RRI.co.id",
+      "sumber_utama": "Tribunnews.com",
+      "sumber_display": "Tribunnews.com",
       "sumber_count": 1,
       "sumber_list": [
         {
-          "nama": "RRI.co.id",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQTBDSnpoeGh0UlNrMFlVamowTmtqN1dEMzRoZDVXWnNtaTcwV2JBSlAtRkhvWnptdDJ0TW1aNmlQZUFkWUR4TFBkY1pWQnVXVWUycmY2ZkZzM0JVYW9zNGhfSnVFbUVZYjBScjBXS1dfLTZsOTlRaWdZTXo5Nlc0ZjQ2bGFUcmlGYTg4VDZyTFZpQjFjXzRIa3c1eHZNR0dUblRTNGhUZkJrU2pP?oc=5",
-          "tanggal_wit": "9 Des 2026"
+          "nama": "Tribunnews.com",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZS1fQmlfUF83X3Q1ZV90M3RCWlVpY1lyWWNFU1lOSGZDVlg3S3R4cVlYY3hTMi14cGU2NnZDNkpuTU9GTWdodHdLZnNTYUE1R1dMNFBTenkybV83Yk44RHdtOXF6eURrWlBTbDNZTUtFT3lHR0U3RUFZczJ1RV9qR203cDdQdER6ZWdGN2RnajRWN3lLSVYxTmhKeXBSdjU5MmEwbk1wZjY5VlVWODdUa1EtdE1ERkRleWx5VXRHbng?oc=5",
+          "tanggal_wit": "15 Des 2026"
         }
       ],
-      "tier": 1,
-      "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "9 Des 2026",
-      "published_iso": "2026-12-09T21:11+09:00",
-      "umur_jam": 165.3,
-      "link": "https://rri.co.id/manokwari/regional/2967276/teluk-bintuni-setop-peredaran-miras-selama-natal-dan-tahun-baru",
+      "tier": 2,
+      "verifikasi_label": "Media Terverifikasi",
+      "tanggal_wit": "15 Des 2026",
+      "published_iso": "2026-12-15T17:31+09:00",
+      "umur_jam": 34.5,
+      "link": "https://papuabarat.tribunnews.com/teluk-bintuni/68473/warga-kali-tubi-minta-pemda-teluk-bintuni-segera-normalisasi-drainase",
       "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Video Cepat 9:16",
-        "editor_mode": "4x5",
-        "catatan": "Relevansi Bintuni tinggi — layak naik Feed IG 4:5 dan Reels/TikTok 9:16."
+        "kode": "story",
+        "label": "IG Story (Cepat)",
+        "editor_mode": "story",
+        "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
       },
       "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Dok. RRI.co.id",
-      "caption_seo": "Teluk Bintuni Setop Peredaran Miras Selama Natal dan Tahun Baru.\n\nPantauan redaksi dari RRI.co.id untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: RRI.co.id (9 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
+      "caption_seo": "Warga Kali Tubi Minta Pemda Teluk Bintuni Segera Normalisasi Drainase.\n\nPantauan redaksi dari Tribunnews.com untuk warga Kabupaten Teluk Bintuni.\n\n📍 Lokasi: Teluk Bintuni, Papua Barat\n📰 Sumber: Tribunnews.com (15 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana menurut kaka dan ade di Bintuni? Tulis pendapat kam di komentar.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -976,15 +989,9 @@
       "resume_dari_artikel": true,
       "lokasi": "Manokwari, Papua Barat",
       "sumber_utama": "Papua Dalam Berita",
-      "sumber_display": "papuadalamberita.com (+3 media)",
-      "sumber_count": 4,
+      "sumber_display": "Papua Dalam Berita (+2 media)",
+      "sumber_count": 3,
       "sumber_list": [
-        {
-          "nama": "papuadalamberita.com",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbE5lY2QtdGFtRWpTLXUyNXJMRlFZVzJPN1lBTGNiX1llTDNCbVZ4bWJROUc0MERHcUdUOWx1VUpBazZpNlRaLXU5OVB0WTE2RFdJQ2ZkZkk3VWNfN0phQnF5M1ktRW96UkRaaGpKUTZEWlRYWmdxSHdGWnh3VE50bUpVbHdtekxzTG1acmJ2Y1NCSlZQWjNFYU5CekN4SHpNV0pYbEQ5SktUOGFyWWRTZzRaeTU5NGJMbTYzNEllMzA?oc=5",
-          "tanggal_wit": "16 Des 2026"
-        },
         {
           "nama": "Papua Dalam Berita",
           "tier": 1,
@@ -1008,7 +1015,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "16 Des 2026",
       "published_iso": "2026-12-16T06:20+09:00",
-      "umur_jam": 12.1,
+      "umur_jam": 21.7,
       "link": "https://papuadalamberita.com/pemprov-papua-barat-tetapkan-libur-natal-mulai-23-desember-asn-kembali-bekerja-6-januari-2027/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1018,109 +1025,7 @@
       },
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Dok. Papua Dalam Berita",
-      "caption_seo": "Pemerintah Provinsi Papua Barat menetapkan jadwal libur Natal 2026, Tahun Baru 2027, dan Isra Miraj 1448 Hijriah.\n\nBerdasarkan surat edaran gubernur, rangkaian libur dimulai pada 23 Desember 2026 dan aktivitas perkantoran kembali normal pada 6 Januari 2027.\n\nKetentuan tersebut tertuang dalam Surat Edaran Gubernur Papua Barat, Drs Dominggus Mandacan, M.Si Nomor 800.1.11.6/2446/2026 tentang Hari Libur Nasional, Cuti Bersama, dan Libur Fakultatif Natal Tahun 2026 dan Tahun Baru 2027.\n\n📍 Lokasi: Manokwari, Papua Barat\n📰 Sumber: papuadalamberita.com (+3 media) (16 Des 2026)\n📷 Foto: Dok. Papua Dalam Berita\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-88da311b92",
-      "wilayah": "papua_barat",
-      "wilayah_label": "Papua Barat & PBD",
-      "score": 89,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Gubernur Papua Barat Perkuat Sinergi dengan KPU, Kodam Kasuari dan BPJS Kesehatan",
-      "card_headline": "Gubernur *Papua Barat* Perkuat Sinergi dengan KPU, Kodam Kasuari dan BPJS Kesehatan",
-      "subline": "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota…",
-      "poin_resume": [
-        "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota kesepahaman dan rencana kerja bersama Komisi Pemilihan Umum (KPU) Provinsi Papua Barat, Komando Daerah Militer (Kodam) XVIII/Kasuari, dan BPJS Kesehatan Kedeputian Wilayah XII.",
-        "Dominggus mengatakan, kerja sama tersebut merupakan komitmen bersama untuk memperkuat demokrasi, mendukung percepatan pembangunan, serta meningkatkan kesejahteraan masyarakat.",
-        "Penandatanganan kerja sama tersebut berlangsung di Hotel Mansinam, Manokwari, Selasa (15/12/2026)."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Manokwari, Papua Barat",
-      "sumber_utama": "Papua Dalam Berita",
-      "sumber_display": "papuadalamberita.com (+2 media)",
-      "sumber_count": 3,
-      "sumber_list": [
-        {
-          "nama": "papuadalamberita.com",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVVNYMGEzMlExUjg5WmRWU1RmR2hEZ056SGlQRjBmN3BMeEpZYktDWGtoRmRTZEtJQ3hIaDRud0Y5MnBsSkgtYlJrN1JzQWU3VXo5LTBfWUVBcHJORVdRcUdhYlJwVXZ4RExncGdpeVBPcGM2M2l4cVVMbWx4V0FvVVh1UkpyZmg3dEs5dVU2eERCQVFvRmJvM2VBOFY3UTBoYkdhOHBDS1IxdWhuOXFZ?oc=5",
-          "tanggal_wit": "15 Des 2026"
-        },
-        {
-          "nama": "Papua Dalam Berita",
-          "tier": 1,
-          "link": "https://papuadalamberita.com/gubernur-papua-barat-perkuat-sinergi-dengan-kpu-kodam-kasuari-dan-bpjs-kesehatan/",
-          "tanggal_wit": "15 Des 2026"
-        },
-        {
-          "nama": "Tabura Pos",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeVo0Z2staDlGbXNJZlJSVlBvUEptelItNlc0eWdsZVNURlVUbEZJemJvS1RpbnZ1ak9VcHd5YUliNU9vSnkzMFVyRGEtSjVTbE9RdnFNY0Y3cWJrVjNQZ0NkYXgzX2tOc2hvR1h6VUtiV1NyRFBPU3NNVElHRGdGT1JQY0JwNkE3VzNXcG5KRjM2VTVmTTFoOEEyaC1teENIN29KZnMydlpwUlctbElGQnpWNWFxWjZmWEhhdW1JS240VE1WRWpRZjY0OGJMNXhoXzVTQnVpZXQ?oc=5",
-          "tanggal_wit": "15 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "15 Des 2026",
-      "published_iso": "2026-12-15T14:46+09:00",
-      "umur_jam": 27.7,
-      "link": "https://papuadalamberita.com/gubernur-papua-barat-perkuat-sinergi-dengan-kpu-kodam-kasuari-dan-bpjs-kesehatan/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Story",
-        "editor_mode": "4x5",
-        "catatan": "Berdampak ke Papua Barat — naikkan dengan sudut pandang warga Bintuni."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Dok. Papua Dalam Berita",
-      "caption_seo": "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota kesepahaman dan rencana kerja bersama Komisi Pemilihan Umum (KPU) Provinsi Papua Barat, Komando Daerah Militer (Kodam) XVIII/Kasuari, dan BPJS Kesehatan Kedeputian Wilayah XII.\n\nDominggus mengatakan, kerja sama tersebut merupakan komitmen bersama untuk memperkuat demokrasi, mendukung percepatan pembangunan, serta meningkatkan kesejahteraan masyarakat.\n\nPenandatanganan kerja sama tersebut berlangsung di Hotel Mansinam, Manokwari, Selasa (15/12/2026).\n\n📍 Lokasi: Manokwari, Papua Barat\n📰 Sumber: papuadalamberita.com (+2 media) (15 Des 2026)\n📷 Foto: Dok. Papua Dalam Berita\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-85822d8c65",
-      "wilayah": "papua_barat",
-      "wilayah_label": "Papua Barat & PBD",
-      "score": 85,
-      "cat_idx": 1,
-      "cat_label": "BREAKING NEWS",
-      "title": "BMKG Peringatkan Hujan Lebat Disertai Petir di 13 Kecamatan Papua Barat Pagi Ini, Mulai Pukul 10.55 WIB",
-      "card_headline": "BMKG Peringatkan Hujan Lebat Disertai Petir di 13 Kecamatan *Papua Barat* Pagi Ini, Mulai Pukul 10.55 WIB",
-      "subline": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis.",
-      "poin_resume": [
-        "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».",
-        "Peringatan ini mencakup 13 kecamatan, yakni ARANDAY, AROBA, FAK-FAK BARAT, FURWAGI, KAMUNDAN, NAIKERE, SUMURI, TELUK ARGUNI ATAS, TELUK DUAIRI, TELUK PATIPI, TOMU, WARTUTIN, dan WERIAGAR. Warga di wilayah tersebut diimbau meningkatkan kewaspadaan.",
-        "Dari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–26°C dengan kondisi cerah berawan."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Papua Barat",
-      "sumber_utama": "Databoks",
-      "sumber_display": "Databoks",
-      "sumber_count": 1,
-      "sumber_list": [
-        {
-          "nama": "Databoks",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNTVNya01wM2VyQ2tuSThOSWJJREtoS29melFOZ2Y1NmNsbmh2VmJUTzl0VzFTUW8zejF5ZlZuai1qTjNCclc0d244bFZkQjU2ME1LeXZYYUU4aHk4TXE4ekEwV0FYT0tUb2JoMFdBVHRhOFZ6WHcxbVZaT0ZKWi1neXNqTHZ5UjZ3cTlfTEdvSXNERFo4QmtRVE85cFlnTVFaMTFmRThkcUY1N2ZJTjQtUDRWSVBDTTQ5RmJNSXB0aGRvdkJ0N0tuSGduUWZ1VFZwSDY3ck9OV2M2MmtqeGU4bjZ0UjRFV240Rkh0Nk5LeXFYZjN6M0NIdjJMQl9kT1hN?oc=5",
-          "tanggal_wit": "16 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "16 Des 2026",
-      "published_iso": "2026-12-16T05:53+09:00",
-      "umur_jam": 12.6,
-      "link": "https://databoks.katadata.co.id/lingkungan/statistik/b2924186f7f7847/bmkg-peringatkan-hujan-lebat-disertai-petir-di-13-kecamatan-papua-barat-pagi-ini-mulai-pukul-10-55-wib",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Story + Video Cepat 9:16",
-        "editor_mode": "story",
-        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
-      },
-      "tagar_topik": "#cuacabintuni",
-      "kredit_foto_saran": "Dok. Databoks",
-      "caption_seo": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».\n\nPeringatan ini mencakup 13 kecamatan, yakni ARANDAY, AROBA, FAK-FAK BARAT, FURWAGI, KAMUNDAN, NAIKERE, SUMURI, TELUK ARGUNI ATAS, TELUK DUAIRI, TELUK PATIPI, TOMU, WARTUTIN, dan WERIAGAR. Warga di wilayah tersebut diimbau meningkatkan kewaspadaan.\n\nDari sisi suhu, Kota Jayapura pada hari yang sama diprakirakan berkisar 24–26°C dengan kondisi cerah berawan.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (16 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
+      "caption_seo": "Pemerintah Provinsi Papua Barat menetapkan jadwal libur Natal 2026, Tahun Baru 2027, dan Isra Miraj 1448 Hijriah.\n\nBerdasarkan surat edaran gubernur, rangkaian libur dimulai pada 23 Desember 2026 dan aktivitas perkantoran kembali normal pada 6 Januari 2027.\n\nKetentuan tersebut tertuang dalam Surat Edaran Gubernur Papua Barat, Drs Dominggus Mandacan, M.Si Nomor 800.1.11.6/2446/2026 tentang Hari Libur Nasional, Cuti Bersama, dan Libur Fakultatif Natal Tahun 2026 dan Tahun Baru 2027.\n\n📍 Lokasi: Manokwari, Papua Barat\n📰 Sumber: Papua Dalam Berita (+2 media) (16 Des 2026)\n📷 Foto: Dok. Papua Dalam Berita\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1160,7 +1065,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "16 Des 2026",
       "published_iso": "2026-12-16T14:01+09:00",
-      "umur_jam": 4.4,
+      "umur_jam": 14.0,
       "link": "https://rri.co.id/fak-fak/kesehatan/2984644/bkhit-papua-barat-perketat-pengawasan-ternak-dan-unggas-di-pelabuhan-fakfak",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1174,10 +1079,105 @@
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-7f4acbd9fb",
+      "id": "kb-c677c68208",
       "wilayah": "papua_barat",
       "wilayah_label": "Papua Barat & PBD",
       "score": 79,
+      "cat_idx": 3,
+      "cat_label": "BEDAH FAKTA",
+      "title": "harga cabai rawit merah harian di pasar tradisional provinsi papua barat",
+      "card_headline": "harga cabai rawit merah harian di pasar tradisional provinsi *papua barat*",
+      "subline": "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.",
+      "poin_resume": [
+        "harga cabai rawit merah harian di pasar tradisional provinsi papua barat.",
+        "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Papua Barat",
+      "sumber_utama": "Databoks",
+      "sumber_display": "Databoks",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "Databoks",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHRpSzEyNGVlN3Z3WmxJY0JzY0xhV2hYLWhzekozZFFkNm54aFMwbVpKc0FJNFZCTlVUcHUzRW0yQk43TGVXTVdWU09NOE5zalRVRFlweklXdlBENllBZmMzRWpfMzdhYnNWN3JnY2FhTDVaNGk3QnBWQnplaXg5LTJOQmUzdnRqclpaSk5xVEJtWVNLNEM2SVlDMGVDdmJla0k0SmJhcG5ISWV0VWtjVmI0VEZzYnIwdXJhTjRLb0hjd2JIQ2E1ZmRUTQ?oc=5",
+          "tanggal_wit": "15 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "15 Des 2026",
+      "published_iso": "2026-12-15T10:51+09:00",
+      "umur_jam": 41.2,
+      "link": "https://databoks.katadata.co.id/datapublishembed_en/199041/harga-cabai-rawit-merah-harian-di-pasar-tradisional-provinsi-papua-barat",
+      "rekomendasi_format": {
+        "kode": "bedah_fakta",
+        "label": "Feed 4:5 / Bahan Bedah Fakta",
+        "editor_mode": "4x5",
+        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
+      },
+      "tagar_topik": "#bedahfaktabintuni",
+      "kredit_foto_saran": "Dok. Databoks",
+      "caption_seo": "harga cabai rawit merah harian di pasar tradisional provinsi papua barat.\n\nPerkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (15 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-88da311b92",
+      "wilayah": "papua_barat",
+      "wilayah_label": "Papua Barat & PBD",
+      "score": 77,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Gubernur Papua Barat Perkuat Sinergi dengan KPU, Kodam Kasuari dan BPJS Kesehatan",
+      "card_headline": "Gubernur *Papua Barat* Perkuat Sinergi dengan KPU, Kodam Kasuari dan BPJS Kesehatan",
+      "subline": "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota…",
+      "poin_resume": [
+        "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota kesepahaman dan rencana kerja bersama Komisi Pemilihan Umum (KPU) Provinsi Papua Barat, Komando Daerah Militer (Kodam) XVIII/Kasuari, dan BPJS Kesehatan Kedeputian Wilayah XII.",
+        "Dominggus mengatakan, kerja sama tersebut merupakan komitmen bersama untuk memperkuat demokrasi, mendukung percepatan pembangunan, serta meningkatkan kesejahteraan masyarakat.",
+        "Penandatanganan kerja sama tersebut berlangsung di Hotel Mansinam, Manokwari, Selasa (15/12/2026)."
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Manokwari, Papua Barat",
+      "sumber_utama": "Papua Dalam Berita",
+      "sumber_display": "Papua Dalam Berita (+1 media)",
+      "sumber_count": 2,
+      "sumber_list": [
+        {
+          "nama": "Papua Dalam Berita",
+          "tier": 1,
+          "link": "https://papuadalamberita.com/gubernur-papua-barat-perkuat-sinergi-dengan-kpu-kodam-kasuari-dan-bpjs-kesehatan/",
+          "tanggal_wit": "15 Des 2026"
+        },
+        {
+          "nama": "Tabura Pos",
+          "tier": 2,
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeVo0Z2staDlGbXNJZlJSVlBvUEptelItNlc0eWdsZVNURlVUbEZJemJvS1RpbnZ1ak9VcHd5YUliNU9vSnkzMFVyRGEtSjVTbE9RdnFNY0Y3cWJrVjNQZ0NkYXgzX2tOc2hvR1h6VUtiV1NyRFBPU3NNVElHRGdGT1JQY0JwNkE3VzNXcG5KRjM2VTVmTTFoOEEyaC1teENIN29KZnMydlpwUlctbElGQnpWNWFxWjZmWEhhdW1JS240VE1WRWpRZjY0OGJMNXhoXzVTQnVpZXQ?oc=5",
+          "tanggal_wit": "15 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "15 Des 2026",
+      "published_iso": "2026-12-15T14:46+09:00",
+      "umur_jam": 37.3,
+      "link": "https://papuadalamberita.com/gubernur-papua-barat-perkuat-sinergi-dengan-kpu-kodam-kasuari-dan-bpjs-kesehatan/",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Story",
+        "editor_mode": "4x5",
+        "catatan": "Berdampak ke Papua Barat — naikkan dengan sudut pandang warga Bintuni."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. Papua Dalam Berita",
+      "caption_seo": "Gubernur Papua Barat Dominggus Mandacan memperkuat sinergi lintas lembaga melalui penandatanganan nota kesepahaman dan rencana kerja bersama Komisi Pemilihan Umum (KPU) Provinsi Papua Barat, Komando Daerah Militer (Kodam) XVIII/Kasuari, dan BPJS Kesehatan Kedeputian Wilayah XII.\n\nDominggus mengatakan, kerja sama tersebut merupakan komitmen bersama untuk memperkuat demokrasi, mendukung percepatan pembangunan, serta meningkatkan kesejahteraan masyarakat.\n\nPenandatanganan kerja sama tersebut berlangsung di Hotel Mansinam, Manokwari, Selasa (15/12/2026).\n\n📍 Lokasi: Manokwari, Papua Barat\n📰 Sumber: Papua Dalam Berita (+1 media) (15 Des 2026)\n📷 Foto: Dok. Papua Dalam Berita\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-7f4acbd9fb",
+      "wilayah": "papua_barat",
+      "wilayah_label": "Papua Barat & PBD",
+      "score": 73,
       "cat_idx": 0,
       "cat_label": "KABAR TERKINI",
       "title": "Sambut Natal 2026, Kapolda Papua Barat Berbagi Kasih dengan Anak Panti Asuhan di Pantura",
@@ -1217,7 +1217,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "15 Des 2026",
       "published_iso": "2026-12-15T23:15+09:00",
-      "umur_jam": 19.2,
+      "umur_jam": 28.8,
       "link": "https://topbnews.com/sambut-natal-2026-kapolda-papua-barat-berbagi-kasih-dengan-anak-panti-asuhan-di-pantura21/",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1228,113 +1228,6 @@
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
       "caption_seo": "Menyambut perayaan Natal 2026 dan Tahun Baru 2027, KKapolda Papua Barat menggelar kunjungan kasih ke Panti Asuhan Kristen Fajar Timur, Yayasan Meriba Papua Sejahtera, di Manokwari, Selasa (15/12).\n\nKunjungan berlangsung dengan khidmat dan lancar. Momentum ini sekaligus menjadi ajakan untuk terus memelihara kerukunan, memperkuat toleransi, dan menjaga suasana damai menjelang perayaan Natal 2026 dan Tahun Baru 2027. (*/TOP-01).\n\nKunjungan tersebut merupakan bentuk kepedulian dan perhatian Polda Papua Barat kepada anak-anak panti asuhan sekaligus upaya mempererat tali kasih, persaudaraan, dan kebersamaan dalam menyambut Natal dan Tahun Baru.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Garda Papua (+2 media) (15 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-c677c68208",
-      "wilayah": "papua_barat",
-      "wilayah_label": "Papua Barat & PBD",
-      "score": 79,
-      "cat_idx": 3,
-      "cat_label": "BEDAH FAKTA",
-      "title": "harga cabai rawit merah harian di pasar tradisional provinsi papua barat",
-      "card_headline": "harga cabai rawit merah harian di pasar tradisional provinsi *papua barat*",
-      "subline": "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.",
-      "poin_resume": [
-        "harga cabai rawit merah harian di pasar tradisional provinsi papua barat.",
-        "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni."
-      ],
-      "resume_dari_artikel": false,
-      "lokasi": "Papua Barat",
-      "sumber_utama": "Databoks",
-      "sumber_display": "Databoks",
-      "sumber_count": 1,
-      "sumber_list": [
-        {
-          "nama": "Databoks",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTHRpSzEyNGVlN3Z3WmxJY0JzY0xhV2hYLWhzekozZFFkNm54aFMwbVpKc0FJNFZCTlVUcHUzRW0yQk43TGVXTVdWU09NOE5zalRVRFlweklXdlBENllBZmMzRWpfMzdhYnNWN3JnY2FhTDVaNGk3QnBWQnplaXg5LTJOQmUzdnRqclpaSk5xVEJtWVNLNEM2SVlDMGVDdmJla0k0SmJhcG5ISWV0VWtjVmI0VEZzYnIwdXJhTjRLb0hjd2JIQ2E1ZmRUTQ?oc=5",
-          "tanggal_wit": "15 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "15 Des 2026",
-      "published_iso": "2026-12-15T10:51+09:00",
-      "umur_jam": 31.6,
-      "link": "https://databoks.katadata.co.id/datapublishembed_en/199041/harga-cabai-rawit-merah-harian-di-pasar-tradisional-provinsi-papua-barat",
-      "rekomendasi_format": {
-        "kode": "bedah_fakta",
-        "label": "Feed 4:5 / Bahan Bedah Fakta",
-        "editor_mode": "4x5",
-        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
-      },
-      "tagar_topik": "#bedahfaktabintuni",
-      "kredit_foto_saran": "Dok. Databoks",
-      "caption_seo": "harga cabai rawit merah harian di pasar tradisional provinsi papua barat.\n\nPerkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (15 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
-      "id": "kb-5a2c02d6e6",
-      "wilayah": "papua_barat",
-      "wilayah_label": "Papua Barat & PBD",
-      "score": 73,
-      "cat_idx": 0,
-      "cat_label": "KABAR TERKINI",
-      "title": "Pemprov Papua Barat Bayar Sisa Bonus Atlet PON XX Rp10,9 Miliar, Tahap II",
-      "card_headline": "Pemprov *Papua Barat* Bayar Sisa Bonus Atlet PON XX Rp10,9 Miliar, Tahap II",
-      "subline": "Pemerintah Provinsi Papua Barat akhirnya merealisasikan pembayaran tahap II bonus atlet, pelatih, dan ofisial…",
-      "poin_resume": [
-        "Pemerintah Provinsi Papua Barat akhirnya merealisasikan pembayaran tahap II bonus atlet, pelatih, dan ofisial peraih medali pada Pekan Olahraga Nasional (PON) XX Papua 2021. Pembayaran senilai Rp10,9 miliar itu merupakan tahap kedua setelah tahap I diselesaikan pada 2022 silam.",
-        "Pada tahap pertama, pemerintah telah membayarkan 42 persen bonus pada Desember 2022 dengan pagu anggaran Rp15.282.120.000 miliar.",
-        "Sementara itu, pembayaran tahap kedua dilaksanakan pada Desember 2026 dengan total anggaran Rp10.915.440.000 miliar. Dana tersebut diperuntukkan bagi 130 penerima, terdiri atas 69 atlet peraih medali serta 61 pelatih dan ofisial."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Papua Barat",
-      "sumber_utama": "Jagat Papua",
-      "sumber_display": "Jagat Papua (+3 media)",
-      "sumber_count": 4,
-      "sumber_list": [
-        {
-          "nama": "Jagat Papua",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZ2VCQVBJcndfTnBJV2ZkTmRrNy1rRDQwQ21yWFpOb1ZWdGotNUExMS1lc3d6aTBjYTlteWJpQzBaUndRcWpISllyRllrdHVPMGEzVU9OVGpoczhsTzdTS2JjanNuRTZiWWxWWG1EcGtrNWdCMGRITVAtM1NtU2s1dU00aV91MjRsSWtvcmFqdkY1R2Z2cXRRNzE3NA?oc=5",
-          "tanggal_wit": "14 Des 2026"
-        },
-        {
-          "nama": "papuadalamberita.com",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHpGUC1zOWZqYW9nbzRQcVJFWG5MNUdYVVotTnB3OS13MjRtVGhSUFhCOW1XYUdtWGh6ZlRYUGdweW1MTkNIZDdWYno0ZjJCLTlCUE5EYU5LS0pBTlo0bUE4TWVuR2syWGQtWXZ6NURWbERrSXpaX2lCRWxpZU9DbDNLb05UMkk5cEJGM1hUTG1iTkhqVy1PMXJCaDUxeWVBMW93Z1ZGbURRUzZBdHd1dmdR?oc=5",
-          "tanggal_wit": "14 Des 2026"
-        },
-        {
-          "nama": "Papua Dalam Berita",
-          "tier": 2,
-          "link": "https://papuadalamberita.com/gubernur-papua-barat-serahkan-bonus-atlet-pon-xx-rp-109-miliar-kepada-130-penerima/",
-          "tanggal_wit": "14 Des 2026"
-        },
-        {
-          "nama": "Papua Kini",
-          "tier": 2,
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVnlNWTBGaGlSaTVZZzdZTWQtWFlxWDRNWXdfQWlMR1NZVHR2QlNtd0d2VVhFb2pIT1NXUGhaQnNSOVJyWnFjN1BFd0MxaWJid2JFczJXdTF1cVdQVHlUZjJaSWxLN19HMWprTldNQ3V5QnQwZ0VuYWdHaGhkS05wYUM5VEI4LTRDVi1VVXhxbGFLR0k0MkE?oc=5",
-          "tanggal_wit": "14 Des 2026"
-        }
-      ],
-      "tier": 2,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "14 Des 2026",
-      "published_iso": "2026-12-14T16:50+09:00",
-      "umur_jam": 49.6,
-      "link": "https://jagatpapua.com/pemprov-papua-barat-bayar-sisa-bonus-atlet-pon-xx-rp109-miliar-tahap-ii/",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Feed 4:5 + Story",
-        "editor_mode": "4x5",
-        "catatan": "Berdampak ke Papua Barat — naikkan dengan sudut pandang warga Bintuni."
-      },
-      "tagar_topik": "#infobintuni",
-      "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Pemerintah Provinsi Papua Barat akhirnya merealisasikan pembayaran tahap II bonus atlet, pelatih, dan ofisial peraih medali pada Pekan Olahraga Nasional (PON) XX Papua 2021. Pembayaran senilai Rp10,9 miliar itu merupakan tahap kedua setelah tahap I diselesaikan pada 2022 silam.\n\nPada tahap pertama, pemerintah telah membayarkan 42 persen bonus pada Desember 2022 dengan pagu anggaran Rp15.282.120.000 miliar.\n\nSementara itu, pembayaran tahap kedua dilaksanakan pada Desember 2026 dengan total anggaran Rp10.915.440.000 miliar. Dana tersebut diperuntukkan bagi 130 penerima, terdiri atas 69 atlet peraih medali serta 61 pelatih dan ofisial.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Jagat Papua (+3 media) (14 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1368,7 +1261,7 @@
       "verifikasi_label": "Sumber Resmi / Primer",
       "tanggal_wit": "15 Des 2026",
       "published_iso": "2026-12-15T11:34+09:00",
-      "umur_jam": 30.9,
+      "umur_jam": 40.5,
       "link": "https://databoks.katadata.co.id/datapublishembed_en/252685/harga-pangan-hari-ini-17-november-di-papua-barat-cabai-rawit-naik-cabai-merah-turun",
       "rekomendasi_format": {
         "kode": "bedah_fakta",
@@ -1379,6 +1272,93 @@
       "tagar_topik": "#bedahfaktabintuni",
       "kredit_foto_saran": "Dok. Databoks",
       "caption_seo": "Datapublished Embed: Harga Pangan Hari Ini 17 November di Papua Barat: Cabai Rawit Naik, Cabai Merah Turun.\n\nPerkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: Databoks (15 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-de5810cea2",
+      "wilayah": "papua_barat",
+      "wilayah_label": "Papua Barat & PBD",
+      "score": 71,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "ketua dewan pimpinan daerah badan kerja sama antar gereja dpd bkag provinsi papua barat",
+      "card_headline": "ketua dewan pimpinan daerah badan kerja sama antar gereja dpd bkag provinsi *papua barat*",
+      "subline": "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.",
+      "poin_resume": [
+        "ketua dewan pimpinan daerah badan kerja sama antar gereja dpd bkag provinsi papua barat.",
+        "Perkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Papua Barat",
+      "sumber_utama": "RRI.co.id",
+      "sumber_display": "RRI.co.id",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "RRI.co.id",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeDAySnowNnhRRnpvN1FwdGhadFhOYkdoMHhNa1A0TDY3RHhLQ1BhR254M01vMzZ0VUk3NUE3aDNwMkpELUpqVTNqN0hwVzdGdEhCWGNHaG5idExTSUM2TEpIV01Fa0d4OHBmOXNqSDc4bUtjNjFtd2NpSFA5SU4yWkY0OEotbWdKNjZYMHAtc0JVX1VwZUxrN0pmb3dBZzRQZnY3ZEY3OGktVVdUVTNHMFdLQ0p3RG5RWWVraQ?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "16 Des 2026",
+      "published_iso": "2026-12-16T16:52+09:00",
+      "umur_jam": 11.2,
+      "link": "https://rri.co.id/manokwari/tags/ketua-dewan-pimpinan-daerah-badan-kerja-sama-antar-gereja-dpd-bkag-provinsi-papua-barat",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Feed 4:5 + Story",
+        "editor_mode": "4x5",
+        "catatan": "Berdampak ke Papua Barat — naikkan dengan sudut pandang warga Bintuni."
+      },
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. RRI.co.id",
+      "caption_seo": "ketua dewan pimpinan daerah badan kerja sama antar gereja dpd bkag provinsi papua barat.\n\nPerkembangan regional Papua Barat & PBD yang berdampak ke wilayah Teluk Bintuni.\n\n📍 Lokasi: Papua Barat\n📰 Sumber: RRI.co.id (16 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-cd9fb56a71",
+      "wilayah": "papua_barat",
+      "wilayah_label": "Papua Barat & PBD",
+      "score": 71,
+      "cat_idx": 3,
+      "cat_label": "BEDAH FAKTA",
+      "title": "Dinas Perindagkop UKM Dorong Warga Warga Raja Ampat Olah Buah Mangrove Jadi Sabun",
+      "card_headline": "*Dinas Perindagkop* UKM Dorong Warga Warga Raja Ampat Olah Buah Mangrove Jadi Sabun",
+      "subline": "Pemerintah Provinsi Papua Barat Daya terus mendorong pemberdayaan ekonomi masyarakat melalui pemanfaatan potensi…",
+      "poin_resume": [
+        "Pemerintah Provinsi Papua Barat Daya terus mendorong pemberdayaan ekonomi masyarakat melalui pemanfaatan potensi sumber daya alam secara berkelanjutan…"
+      ],
+      "resume_dari_artikel": true,
+      "lokasi": "Papua Barat Daya",
+      "sumber_utama": "Pemerintah Provinsi Papua Barat Daya",
+      "sumber_display": "Pemerintah Provinsi Papua Barat Daya",
+      "sumber_count": 1,
+      "sumber_list": [
+        {
+          "nama": "Pemerintah Provinsi Papua Barat Daya",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHRtaXFVMUxFSXVBaDZSRTB5NFp5T0dSdVJTR3pmZnJhUkVoUGc1dWlzMXlMZlhOMmUtMThuZ0ZyMzhjTUJtd1ZtemxEMC1RY05mbjZwNEhhUnRmTkswdWpEMVk4MlVQMDFlTXA3VldmSUY2Z0FKUVlIS3c0ZkpaSkxaLWp1NVNtRDJjY3hKajhodElSU3RQSHJ1WG9qcWQwZ0pMZzV2Sy1kUGYtRnFBMlVIcDVPdVRBZVdnZlhiYjdJTUVGT2hYX3VCRQ?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Sumber Resmi / Primer",
+      "tanggal_wit": "16 Des 2026",
+      "published_iso": "2026-12-16T14:33+09:00",
+      "umur_jam": 13.5,
+      "link": "https://papuabaratdayaprov.go.id/berita/1128/dinas-perindagkop-ukm-dorong-warga-warga-raja-ampat-olah-buah-mangrove-jadi-sabun.html",
+      "rekomendasi_format": {
+        "kode": "bedah_fakta",
+        "label": "Feed 4:5 / Bahan Bedah Fakta",
+        "editor_mode": "4x5",
+        "catatan": "Kaya data resmi — bisa langsung jadi Kartu 4:5 atau stok video Bedah Fakta akhir pekan."
+      },
+      "tagar_topik": "#bedahfaktabintuni",
+      "kredit_foto_saran": "Dok. Pemerintah Provinsi Papua Barat Daya",
+      "caption_seo": "Pemerintah Provinsi Papua Barat Daya terus mendorong pemberdayaan ekonomi masyarakat melalui pemanfaatan potensi sumber daya alam secara berkelanjutan…\n\n📍 Lokasi: Papua Barat Daya\n📰 Sumber: Pemerintah Provinsi Papua Barat Daya (16 Des 2026)\n📷 Foto: Dok. Pemerintah Provinsi Papua Barat Daya\n💬 Bagaimana dampaknya ke Teluk Bintuni menurut kam? Bagikan ke teman atau keluarga.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #bedahfaktabintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
@@ -1418,7 +1398,7 @@
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "15 Des 2026",
       "published_iso": "2026-12-15T12:51+09:00",
-      "umur_jam": 29.6,
+      "umur_jam": 39.2,
       "link": "https://www.papua.go.id/view-detail-berita-10043/keterbatasan-infrastruktur-dan-cuaca-ekstrem-masih-kendalai-pemerataan-bbm-satu-harga-di-papua.html",
       "rekomendasi_format": {
         "kode": "feed_reels",
@@ -1432,57 +1412,6 @@
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-e49e08e95e",
-      "wilayah": "papua",
-      "wilayah_label": "Papua Umum",
-      "score": 88,
-      "cat_idx": 1,
-      "cat_label": "BREAKING NEWS",
-      "title": "Malam Tadi Papua Tengah Berpotensi Hujan Lebat Disertai Petir, BMKG Terbitkan Peringatan Dini, Mulai Pukul 23.27 WIB",
-      "card_headline": "Malam Tadi Papua Tengah Berpotensi Hujan Lebat Disertai Petir, *BMKG* Terbitkan Peringatan Dini, Mulai Pukul 23.27 WIB",
-      "subline": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis.",
-      "poin_resume": [
-        "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».",
-        "Malam tadi sejumlah wilayah di Papua Tengah berpotensi diguyur hujan lebat disertai petir. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengeluarkan peringatan dini cuaca pada Sabtu, 12 Desember 2026, berlaku pukul 23.27 hingga 01.27 WIB. BMKG menetapkan tingkat keparahan kategori sedang.",
-        "Peringatan dini bersifat sementara (nowcast) dan dapat berubah sewaktu-waktu mengikuti perkembangan atmosfer. Pantau pembaruan peringatan dini cuaca BMKG di Databoks."
-      ],
-      "resume_dari_artikel": true,
-      "lokasi": "Tanah Papua",
-      "sumber_utama": "Databoks",
-      "sumber_display": "Nahdlatul Wathan Online (+1 media)",
-      "sumber_count": 2,
-      "sumber_list": [
-        {
-          "nama": "Nahdlatul Wathan Online",
-          "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xblFkV3Q3T1ZfQXBMMzBfWVFsZnktUGp3bmxZWXpfTWJyWjVpT3FZdGUxM0FCT09EUVh3Uzk0T3BkZjEzRHRiV3NTYWlLSTQwblplQWdmb2xYMnpkTU1WQi1Qa0lrdXZwQUtiV3M4YmVveVVudnFXQTJFTVBqUQ?oc=5",
-          "tanggal_wit": "13 Des 2026"
-        },
-        {
-          "nama": "Databoks",
-          "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQdnBYOXFwaTNLTS11a3RlaXlUMEszb0ZCQmZsRnRuVGtzdngzazFqb0tmS2xIcVhhdmQ5NWs0elhrUDVzTHN5bno2d2JKcEVVRVl5eTlhRGpWelNZUHF6blMyQUVDMXpGOGJjdzRNVjBxdHhIZm1fTzh0UVE4cS1mY2RLcF96ckFBRjZrdGJ2enQ4RmZYZDUxUGV5SEJYLWJuYmcyMkZSai1fZWRyazB6ZUJhcWNjbWg0cXg2RUY1RElsc1VPTUxaOUZBUjRSXzhVUkpGbHliRkVrUklfVlAwWkhkRF84VjZSUVNKVU5DQXplX1pNcHgwb0ZYd1NMYm9WMFFITDdIeUZGQXdxVTJUaQ?oc=5",
-          "tanggal_wit": "12 Des 2026"
-        }
-      ],
-      "tier": 1,
-      "verifikasi_label": "Terverifikasi Multi-Sumber",
-      "tanggal_wit": "13 Des 2026",
-      "published_iso": "2026-12-13T18:54+09:00",
-      "umur_jam": 71.5,
-      "link": "https://databoks.katadata.co.id/lingkungan/statistik/b1f0c88aa7afdae/malam-tadi-papua-tengah-berpotensi-hujan-lebat-disertai-petir-bmkg-terbitkan-peringatan-dini-mulai-pukul-23-27-wib",
-      "rekomendasi_format": {
-        "kode": "feed_reels",
-        "label": "Story + Video Cepat 9:16",
-        "editor_mode": "story",
-        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
-      },
-      "tagar_topik": "#cuacabintuni",
-      "kredit_foto_saran": "Dok. Databoks",
-      "caption_seo": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».\n\nMalam tadi sejumlah wilayah di Papua Tengah berpotensi diguyur hujan lebat disertai petir. Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mengeluarkan peringatan dini cuaca pada Sabtu, 12 Desember 2026, berlaku pukul 23.27 hingga 01.27 WIB. BMKG menetapkan tingkat keparahan kategori sedang.\n\nPeringatan dini bersifat sementara (nowcast) dan dapat berubah sewaktu-waktu mengikuti perkembangan atmosfer. Pantau pembaruan peringatan dini cuaca BMKG di Databoks.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: Nahdlatul Wathan Online (+1 media) (13 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
-      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
-    },
-    {
       "id": "kb-c6696e9e7a",
       "wilayah": "papua",
       "wilayah_label": "Papua Umum",
@@ -1491,21 +1420,22 @@
       "cat_label": "KABAR TERKINI",
       "title": "Wapres Amran Siapkan Tambahan Rp1,9 Triliun untuk Bangun Jalan di Papua",
       "card_headline": "Wapres Amran Siapkan Tambahan Rp1,9 Triliun untuk Bangun Jalan di *Papua*",
-      "subline": "Kabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni.",
+      "subline": "Pemerintah menyiapkan tambahan anggaran Rp1,9 triliun untuk pembangunan jalan di Papua guna mengatasi tingginya…",
       "poin_resume": [
-        "Wapres Amran Siapkan Tambahan Rp1,9 Triliun untuk Bangun Jalan di Papua.",
-        "Kabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni."
+        "Pemerintah menyiapkan tambahan anggaran Rp1,9 triliun untuk pembangunan jalan di Papua guna mengatasi tingginya biaya logistik dan harga kebutuhan pokok. Wakil Presiden Andi Amran Sulaiman mengatakan, pembangunan jalan tembus menjadi salah satu fokus penggunaan anggaran tersebut.",
+        "“Yang kedua ada tambahan anggaran, ini yang membuat inflasi, bahkan kemiskinan, itu Rp1,9 triliun. Jalan. Tembus jalan di mana harga beras di sana Rp50 ribu,” kata Amran, Rabu (16/12/2026).",
+        "“Yang kita akan selesaikan jalan tembus nantinya sehingga harga beras, semen, sembako, kebutuhan itu bisa normal dan inflasinya terkendali,” kata Amran."
       ],
-      "resume_dari_artikel": false,
+      "resume_dari_artikel": true,
       "lokasi": "Tanah Papua",
       "sumber_utama": "republika.co.id",
-      "sumber_display": "MerahPutih (+2 media)",
-      "sumber_count": 3,
+      "sumber_display": "rayatimes.id (+3 media)",
+      "sumber_count": 4,
       "sumber_list": [
         {
-          "nama": "MerahPutih",
+          "nama": "rayatimes.id",
           "tier": 3,
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN3BtbklIaHcyeGtVLWVFMDRkNlViVFFmblB1M0cxbVZtR1JZRmR1UWhpMUU3bDV4MnVPM1J6ZUI2dUZmdWRSUHhSN1VxQ2FaZ1ZzYmlFZ2tJQ1c0aThwSVg3eGdZVXlUUDNBZFJqakU3X0k4RUZMY1Vzam50TkdxRENRQnBqSHBsb0txdGVvTFZrZGpuYXMwajBhc9IBmgFBVV95cUxObV9HN2tjems5R0RzdlpNa3Qzc2otbUVadkt2ZEJ5amhtaEFDWjRQVkNnM2k3ZFc1WEdaR2haZGxmY1IzTkxfUERDX2JrR2l3eTNJVDRaREc3VU9wUDhQWkFPUWV4Q1laN2M2RjNPZXZuZ0xONVUwZjc0OU85dnNxZWNIM3F4QjJJdXllT3AxOEs3aDR1THpDWThR?oc=5",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVFEwVHJma2F1aWJqa2FYYVVTM05SMHUzV1VReWM5RTNzSmJtUGJzZjJRb0pVR1N4SjFpcks3ejBnNW4wREROMy1wTzJ3S0Nza3NYa2tXRzh4YnhBUGg0ckJoN0VjVjhfQ295ZzViZXJhSWV4OFk5NEJXUFBqWWhPaU1lQmVyVGZtOTJqVGN3TkRHUXUxLWoxZkQzMW1yZw?oc=5",
           "tanggal_wit": "16 Des 2026"
         },
         {
@@ -1519,14 +1449,20 @@
           "tier": 2,
           "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVnM2c1h2aWtyeENibDU3R1g2Z3pWdWlTbGUtOHhwcEJGOEFJTV9pem5vUnFEcVRGVjFabTN6UnEtSDJJX0p4eC1RQkxyNU4zTzdVVUJtenYtV211UDZoLUlrMFBfX1Z1Z2xnckhrQWpmeTFPaTRvdXhGejhkMVk1SGwwZEhUWktuQWprdTR0TGFjcXJ1eGFoNXRxeTVvdmdGMllFNXVDQmNfZ291b2tfTWhsbGF0eENSR3RLUVJFcw?oc=5",
           "tanggal_wit": "15 Des 2026"
+        },
+        {
+          "nama": "cwibc.co.id",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE51S05HZnJwZmJTS01PMkxWSmY3cTlGaWR3ZXFEeVo0eTZCdTY4YWpUbDNGM0NmTng0U0drZ01hOW84dkxtb19JQUUzTWUxT0NVbDVvX3NUc2RBNnVp?oc=5",
+          "tanggal_wit": "15 Des 2026"
         }
       ],
       "tier": 2,
       "verifikasi_label": "Terverifikasi Multi-Sumber",
       "tanggal_wit": "16 Des 2026",
-      "published_iso": "2026-12-16T11:41+09:00",
-      "umur_jam": 6.8,
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZnJfQXQwLUtNMEMwbzk3T0pyX1RPX09KblFiU1BidGZMYmd3ZDlLbVZKTUxsc0ktb2RoYm0xN0NQeUotYThYZTdCUkg2WWZQQ195US10eUF1NlJTdmR4VFlnY2R5VG1kWHVpQWk1dVoweGpCWE5IaDV1VlVYd3M1MW0ycGhpSDNoQWZyRkxUeXJmMzRZZWdncmtiRlZZNW1oUUU3YUxRWTBhX1RGNVVtNHJUWkdJd18tRnVJ?oc=5",
+      "published_iso": "2026-12-16T17:45+09:00",
+      "umur_jam": 10.3,
+      "link": "https://ekonomi.republika.co.id/berita/tq47ou416/wapres-amran-siapkan-tambahan-rp19-triliun-untuk-bangun-jalan-di-papua",
       "rekomendasi_format": {
         "kode": "story",
         "label": "IG Story (Cepat)",
@@ -1535,70 +1471,137 @@
       },
       "tagar_topik": "#infobintuni",
       "kredit_foto_saran": "Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)",
-      "caption_seo": "Wapres Amran Siapkan Tambahan Rp1,9 Triliun untuk Bangun Jalan di Papua.\n\nKabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: MerahPutih (+2 media) (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
+      "caption_seo": "Pemerintah menyiapkan tambahan anggaran Rp1,9 triliun untuk pembangunan jalan di Papua guna mengatasi tingginya biaya logistik dan harga kebutuhan pokok. Wakil Presiden Andi Amran Sulaiman mengatakan, pembangunan jalan tembus menjadi salah satu fokus penggunaan anggaran tersebut.\n\n“Yang kedua ada tambahan anggaran, ini yang membuat inflasi, bahkan kemiskinan, itu Rp1,9 triliun. Jalan. Tembus jalan di mana harga beras di sana Rp50 ribu,” kata Amran, Rabu (16/12/2026).\n\n“Yang kita akan selesaikan jalan tembus nantinya sehingga harga beras, semen, sembako, kebutuhan itu bisa normal dan inflasinya terkendali,” kata Amran.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: rayatimes.id (+3 media) (16 Des 2026)\n📷 Foto: Ilustrasi: Kabar Bintuni (atau ganti kredit resmi/izin)\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     },
     {
-      "id": "kb-f8cc509378",
+      "id": "kb-9dff81d4eb",
       "wilayah": "papua",
       "wilayah_label": "Papua Umum",
       "score": 82,
-      "cat_idx": 2,
-      "cat_label": "KULINER & UMKM",
-      "title": "Pemerintah Siapkan Rp1,9 Triliun Bangun Jalan Papua, Kopi Wamena Dibidik Tembus Pasar Dunia",
-      "card_headline": "Pemerintah Siapkan Rp1,9 Triliun Bangun Jalan *Papua*, Kopi Wamena Dibidik Tembus Pasar Dunia",
-      "subline": "Pemerintah menyiapkan strategi pembangunan ekonomi jangka panjang di Papua dengan mengembangkan komoditas kopi…",
+      "cat_idx": 1,
+      "cat_label": "BREAKING NEWS",
+      "title": "BMKG: Waspada Hujan Lebat Disertai Petir di Papua Dini Hari Ini, Mulai Pukul 00.00 WIB",
+      "card_headline": "*BMKG*: Waspada Hujan Lebat Disertai Petir di Papua Dini Hari Ini, Mulai Pukul 00.00 WIB",
+      "subline": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis.",
       "poin_resume": [
-        "Pemerintah menyiapkan strategi pembangunan ekonomi jangka panjang di Papua dengan mengembangkan komoditas kopi dan membangun infrastruktur jalan senilai Rp1,9 triliun.",
-        "“Kopi di sana (Papua), karena ketinggiannya 1.600-1.200 (meter di atas permukaan laut), itu terbaik dunia. Ada permintaan dari seluruh dunia. Laporannya dari Wamena itu 100.000 ton, nilainya Rp20 triliun, kemasannya sudah bagus,” jelasnya. Pemerintah melihat pengembangan kopi sebagai salah satu cara meningkatkan aktivitas ekonomi masyarakat Papua."
+        "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».",
+        "Peringatan ini mencakup 12 kecamatan, yakni APAWER HULU, BENUKI, KIRIHI, MAMBERAMO TENGAH, MASIREI, PANTAI TIMUR, PANTAI TIMUR BAGIAN BARAT, RUFAER, SARMI, SARMI SELATAN, SARMI TIMUR, dan TOR ATAS. Warga di wilayah tersebut diimbau meningkatkan kewaspadaan.",
+        "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua pada Kamis, 17 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir dini hari ini, berlaku pukul 00.00 hingga 03.00 WIB. BMKG menetapkan tingkat keparahan kategori sedang."
       ],
       "resume_dari_artikel": true,
       "lokasi": "Tanah Papua",
-      "sumber_utama": "digo.id",
-      "sumber_display": "digo.id",
+      "sumber_utama": "Databoks",
+      "sumber_display": "Databoks",
       "sumber_count": 1,
       "sumber_list": [
         {
-          "nama": "digo.id",
+          "nama": "Databoks",
           "tier": 1,
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORDVPSW5mLVZjRmNzcVdENVhpTU9sa291WGNrTEFQSlRDTE1ZZ2dqTXlzQ1c3TVZnVkwwbzJsSk1VNVJKTlNDY2xER1dfbWJnaVp2V0dMdGl2TGdQMUM2cGExcG03Tk0xQ0NfZ283RnEwRFNVV0JLY0s1NmlLZ3hCMzFJNExUUHpPNmVOelc4MzRhQmJvZlF4eWpIbU5uclZBbEFibE51aVA2NE1Lek5IU2YtRDd0Y2sx?oc=5",
-          "tanggal_wit": "15 Des 2026"
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZElvSTZnaEFXQnVYOE13REMxTldyWHBmb1BXb3ljVjVTcEc5bjhzQWthUTdvUU1Mel9IN1VvQWhmSEk5dURFUGgxTndyXzBVc2MyQUtoWXVTR2dHTVJ1VEFMN1hfX3N2VWFMOEdVY3Z3S0N4UUExRTFqMFVQU1V1OWp5eHF1MjFvS1lEcEJ5X0NHY3B2bzkwdldlMjlZVFhyYkp4NHdtcVc4VDJaU0tRY2NTbGk1VWZVUkFLbGJIX1lQdDRKdTlob1NtYVE4bl96OVk5MmZ4QXVtV3NGMkpxNV90M3VPN043?oc=5",
+          "tanggal_wit": "17 Des 2026"
         }
       ],
       "tier": 1,
       "verifikasi_label": "Sumber Resmi / Primer",
-      "tanggal_wit": "15 Des 2026",
-      "published_iso": "2026-12-15T19:22+09:00",
-      "umur_jam": 23.1,
-      "link": "https://digo.id/detail-news/pemerintah-siapkan-rp19-triliun-bangun-jalan-papua-kopi-wamena-dibidik-tembus-pasar-dunia",
+      "tanggal_wit": "17 Des 2026",
+      "published_iso": "2026-12-17T02:14+09:00",
+      "umur_jam": 1.8,
+      "link": "https://databoks.katadata.co.id/lingkungan/statistik/001cc87cfc91837/bmkg-waspada-hujan-lebat-disertai-petir-di-papua-dini-hari-ini-mulai-pukul-00-00-wib",
+      "rekomendasi_format": {
+        "kode": "feed_reels",
+        "label": "Story + Video Cepat 9:16",
+        "editor_mode": "story",
+        "catatan": "Info cepat & penting — prioritaskan IG Story segera + Video Cepat 9:16."
+      },
+      "tagar_topik": "#cuacabintuni",
+      "kredit_foto_saran": "Dok. Databoks",
+      "caption_seo": "KATADATA INSIGHT CENTER Hubungi KIC untuk permintaan data, riset, dan analisis. Hubungi sekarang ».\n\nPeringatan ini mencakup 12 kecamatan, yakni APAWER HULU, BENUKI, KIRIHI, MAMBERAMO TENGAH, MASIREI, PANTAI TIMUR, PANTAI TIMUR BAGIAN BARAT, RUFAER, SARMI, SARMI SELATAN, SARMI TIMUR, dan TOR ATAS. Warga di wilayah tersebut diimbau meningkatkan kewaspadaan.\n\nBadan Meteorologi, Klimatologi, dan Geofisika (BMKG) menerbitkan peringatan dini cuaca untuk wilayah Papua pada Kamis, 17 Desember 2026. Sejumlah daerah berpotensi diguyur hujan lebat disertai petir dini hari ini, berlaku pukul 00.00 hingga 03.00 WIB. BMKG menetapkan tingkat keparahan kategori sedang.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: Databoks (17 Des 2026)\n📷 Foto: Dok. Databoks\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #cuacabintuni",
+      "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
+    },
+    {
+      "id": "kb-b40365fb67",
+      "wilayah": "papua",
+      "wilayah_label": "Papua Umum",
+      "score": 80,
+      "cat_idx": 0,
+      "cat_label": "KABAR TERKINI",
+      "title": "Wapres Dorong Penyelesaian Konflik Papua lewat Pendekatan Budaya",
+      "card_headline": "Wapres Dorong Penyelesaian Konflik *Papua* lewat Pendekatan Budaya",
+      "subline": "Kabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni.",
+      "poin_resume": [
+        "Wapres Dorong Penyelesaian Konflik Papua lewat Pendekatan Budaya.",
+        "Kabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni."
+      ],
+      "resume_dari_artikel": false,
+      "lokasi": "Tanah Papua",
+      "sumber_utama": "RRI.co.id",
+      "sumber_display": "RRI.co.id (+1 media)",
+      "sumber_count": 2,
+      "sumber_list": [
+        {
+          "nama": "RRI.co.id",
+          "tier": 1,
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQ2V1ajRhMmotR2VEXzBQdjZ2QTJKZy1oRU1EdlF5V3Uza2k2TGJ2VEdkTDVvQU5obHFlanl0NXc4SUoxaGRHbUZfajM3R3NKem04dUxqTUZLQVNOVndvUVBlNzBxSzVZSXhpRHpOY09ScHZFSEZ3VGRqUDY1Qll6Y0dybzNua3NNRnM0ZnZSRzZueXhOVVNOVG90djJXOWRF?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        },
+        {
+          "nama": "Validnews",
+          "tier": 3,
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmVtbkN2LWdzaHZJTWxmeXlDRkh1MDJvXzV1d0xnVC1KRTBQSzIxeHdreVI2ZV8xcl9hUm1XOVFGdHhsNGY4UG00aHZKSjZzREZfNHJJYnNPeEE1VGNPRGhVUlc5VGRCT2NpUXY1bFFMaUlLYWg1RTFRRWJTZDVzdTZHZ3loTzM0RkwyN01ueEE2aEJQZ2hwSHlzdklVSTlfeFl3UGo4SEVSdFMzQVMyYw?oc=5",
+          "tanggal_wit": "16 Des 2026"
+        }
+      ],
+      "tier": 1,
+      "verifikasi_label": "Terverifikasi Multi-Sumber",
+      "tanggal_wit": "16 Des 2026",
+      "published_iso": "2026-12-16T22:35+09:00",
+      "umur_jam": 5.5,
+      "link": "https://rri.co.id/nasional/2986099/wapres-dorong-penyelesaian-konflik-papua-lewat-pendekatan-budaya",
       "rekomendasi_format": {
         "kode": "story",
         "label": "IG Story (Cepat)",
         "editor_mode": "story",
         "catatan": "Sesuai SOP Bagian 3: berita portal luar cukup diolah ringkas untuk IG Story + kredit sumber."
       },
-      "tagar_topik": "#umkmbintuni",
-      "kredit_foto_saran": "Dok. digo.id",
-      "caption_seo": "Pemerintah menyiapkan strategi pembangunan ekonomi jangka panjang di Papua dengan mengembangkan komoditas kopi dan membangun infrastruktur jalan senilai Rp1,9 triliun.\n\n“Kopi di sana (Papua), karena ketinggiannya 1.600-1.200 (meter di atas permukaan laut), itu terbaik dunia. Ada permintaan dari seluruh dunia. Laporannya dari Wamena itu 100.000 ton, nilainya Rp20 triliun, kemasannya sudah bagus,” jelasnya. Pemerintah melihat pengembangan kopi sebagai salah satu cara meningkatkan aktivitas ekonomi masyarakat Papua.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: digo.id (15 Des 2026)\n📷 Foto: Dok. digo.id\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #umkmbintuni",
+      "tagar_topik": "#infobintuni",
+      "kredit_foto_saran": "Dok. RRI.co.id",
+      "caption_seo": "Wapres Dorong Penyelesaian Konflik Papua lewat Pendekatan Budaya.\n\nKabar pilihan Tanah Papua yang relevan dan inspiratif untuk warga Bintuni.\n\n📍 Lokasi: Tanah Papua\n📰 Sumber: RRI.co.id (+1 media) (16 Des 2026)\n📷 Foto: Dok. RRI.co.id\n💬 Kabar pilihan dari Tanah Papua. Simpan dan bagikan info ini agar makin banyak warga tahu.\n\n#kabarbintuni #telukbintuni #bintuni #papuabarat #infobintuni",
       "peringatan_visual": "Utamakan Mode Grafis Kaka Kabar, foto rilis instansi resmi, atau dokumentasi sendiri. Jangan pakai foto ber-watermark media lain tanpa izin."
     }
   ],
   "blocked_audit": [
     {
-      "title": "Tak Hanya Memulangkan, Jateng Siapkan Pemulihan Ekonomi Korban Kerusuhan Papua",
-      "source": "RRI.co.id",
+      "title": "Legislator PDIP ini Marinus Gea Soroti Penanganan Papua: Jangan Hanya Bangun Infrastruktur, HAM Harus Jadi Prioritas",
+      "source": "Warta Ekonomi",
       "wilayah": "papua",
       "tanggal_wit": "16 Des 2026",
-      "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWV8tRHRsWVZ1dGtQXzNzQWpPSUpYMDRFcERqYTM3MFdtaHVWaTJYRjR2MUQ1Ty1sSFRuS3pfZ2xhWEdJVVZlVUsyaFlaSTI1Vmw2bnF0WjFyUks2cVdQVmJfN1Byb25zenVpSlpzYzJuLTdXRkRSYWNOeGRqd2pCV1p4TTNuZVpWeXNXNjRtTmFsRDVWTnlhZUxZRUh6MHUzcVlDQnNzVmZuazVkY2c3dDlUUlE3UGs5N2c?oc=5"
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNRjJCV0FxS2hiel9lTlB4cWptTkgzMklpa2NZWTJfYUpUbm9zTHRKNlJJUExrNlJQZmxhQll4V0VORGZ6VnhTVUNnbkZaZWJyVlBMelRDMUJCQmkta3lEUXFyeEpOTGN2NC1vWEs1TGtMQjBHWUVyWGliY2x5Njk2enNqUFdZbnlMOXpIT1dhLTI0cmpNNHZIdDlRcWpVcF90NEJObWYyUHAwdlhfRmI3LWJDZ2lqcm1taXpmU0VtbjROZmE4TjZTQW9lcDRDSzkzVm9xbHd0SW4zOThZaHJJeWVhalNJOFXSAewBQVVfeXFMTW5hZkFpLUhGQmdrdWRRdnlVUkJxV2NBYkg5ZmtWMzZDa2hzd0VtOWE3c1ZsM292cldHQ2FWMTRFTTVrT2pBWHYzamUtejA0bm1KYjByZkFtQUNpN012bmdkaTVWNlg5eEgtc2JTaFA4MjNFdkt4RGhWLUl3VWo4SGFLR3kxR1YxaG5PM2F4VGRoNE9TT2ZybDJlZlFmb21MVEpkSFNfVHc5ZzM2TDRPdGduWmFVOG1PcVdBSHVHOG1fRTNwNGcwbE1oZDA5cGFEaHlsXzhpNkk3NjNTM0ZGNGhQck5mS01RUTJqTEI?oc=5"
     },
     {
-      "title": "GPII Desak Polda Papua Tengah Umumkan Tersangka Korupsi Hibah KPU Mimika",
-      "source": "Nahdlatul Wathan Online",
-      "wilayah": "papua",
-      "tanggal_wit": "15 Des 2026",
+      "title": "578 Personel OMB Polda Papua Barat Kawal Pembongkaran Logistik Pemilu 2024",
+      "source": "Tribratanews",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "16 Des 2026",
       "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFByWlR1WEJpSENfMFdxVV9QRVVKeHg1X2ZBb2lCbk5lZlpiVnRCTmNrV0tKUjZGQkVqQkY0TkZnQUViUmc5RUN1b1IyNVJ2MzNpekZLejl5bExTcXpWSnFOYlEtSEhpbUUtdXBRbmpRNk5jdlRoakJMNg?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUlBqeU50VmdHRTNSY21PeHdMbFpfVHNUcmtmbE01dTVPeXNfRHRRM1BNTVhlNV9HTUV5eXlDelV4cDZ6Tm1wMHZSRVZKOHk1bUNjSkFTaXVTak1SNHpzdmFtc2JNa2FCSkVNdDJEZWo1VklWT3ZxVXZfek9GZF9ncnZSYi1iWG45SUZ1YXJ3cV9uaTd0MmQ1bWsyeEcya25Hb2Y5TDgyVkp3ZER0VUg0b1hLZUZNUQ?oc=5"
+    },
+    {
+      "title": "Foto Wabup Teluk Bintuni Resmi Gabung Hanura, Basis Politik di Papua Barat Bakal Diperkuat",
+      "source": "VIVA.co.id",
+      "wilayah": "bintuni",
+      "tanggal_wit": "16 Des 2026",
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWlFzZzI5Sy1veE1oeW5KU2ZDaVZ4bkhsQy1jbll5UFhGTWZFRkx4MkpoTTA5T3NDd1g3R20wVzZNRGl1SUhoTFZTV1FZOFkwNkdWMDdzVUItVjd6bzFrMVl3SUFxTHVJLVJ4cjlFRWJhTEg0TkpoS2txVkVkYnJmQ0VOT1pwLW12VTZkMW9kOU5USjkydExIOXludU05M1JoSUQ5aUJhSWdBTDVaejJPS1BnUW85b3JmNW5SRw?oc=5"
+    },
+    {
+      "title": "Berita dan Informasi partai pan bintuni Terkini dan Terbaru Hari Ini",
+      "source": "RRI.co.id",
+      "wilayah": "bintuni",
+      "tanggal_wit": "16 Des 2026",
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CTFpTcm9VSmlCeTIzNHN6TEtDY19QeVVSQlAyalJUT1ZaQldrS2dsOGlfUDl3cTlyaWREVllhOW85UFNoS19rRVloaFVfS2FENklaSXRoRUlMWUNtREhTeA?oc=5"
     },
     {
       "title": "Polda Papua Tengah Tangani 53 Laporan Usai Kerusuhan Nabire dan Mimika, Dua Pemuda Ditahan",
@@ -1615,6 +1618,14 @@
       "tanggal_wit": "15 Des 2026",
       "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSzZGZjF5TUVENVZOa0ZsV2pZN2VJekpTQ2VTRVB2eWFGeEJseU9Wa21SZU91TWxWU1JqU1lPZWJ5SFBUWlBkdk8zeUZWR05WVVYwa2tITW44NGRiQUhjMkp3Sk5SN0NubHA3VHM0cXB3NU9Iekd5VThSSFp6a1N3Ul9uYVJobUw5VGdCOWt4cl8tcFFGb1dHWjNRN2R2TkRHUEx1OU83dU9iTnVqUnIzQkNpa19pSWJxUEp6TDJqelVQMGs?oc=5"
+    },
+    {
+      "title": "Ketua MRP Papua Barat Daya Dorong Hak Politik OAP Diakomodasi dalam Regulasi Pemilu",
+      "source": "TopbNews",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "14 Des 2026",
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVExCdENjV19OV1B1V2c3YmFTSlJuRFlkakM1eTNmWVVBMkQxb1pPUzNWSDZ5SzFhWkN3a0txMGY2QzFQOFpRZ3c1WUtRbGtyaElVS1pTcl9NQ0NYLWRXTUw3VV9OTmlQS3JoTko2R05UOGpsLWVETF94MEsxaHZMX21XbGRWS3lZMGNNTzEwWUNJZ2F1QVZWQ0x2a0d5SXdVNmtNNkN5TDY?oc=5"
     },
     {
       "title": "MRP PBD Dorong Sinkronisasi UU Otsus dan Pemilu, Perjuangkan Hak Politik OAP",
@@ -1649,6 +1660,14 @@
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWU1ZOC05MFlJVU9sT2lxQ0VzTXdCYzNwYVhNeF9MSXJKRlVTcERZbEhmQ01yUjE2NEwxTG1YTlhWQ2M0b1RISTBDM1hzNGNNelozU01Sa1R1enlFSUljeVJUbHZpUkx3QklkU2psTXVQZmZwSDhvNXBlVkpERmlhelNHcFJ3N3RLVWFUZGxOZmhpR0xBRk8xbDhpUTRBUEFXY1FINUcwZGtmTWMwcm50TTBIX2toTE9reEE?oc=5"
     },
     {
+      "title": "Sambut Natal, Ketua DPD Partai GERINDRA PBD Kunjungan Kasih ke Panti Asuhan Agape",
+      "source": "RRI.co.id",
+      "wilayah": "papua_barat",
+      "tanggal_wit": "13 Des 2026",
+      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeldISW03NVl3OUFUYlliOEJtQ2hLYXpHcUIzZndPT2FSZS1ycVQzRmhueW9GZ2lObTVEUnA0c2R1Q2FYQkI3Z29KYTB4R0p3RGR2ejY0Q0RuWUxDdkxnVlhJdlZXRmM1eG9hY20zU1hJdVd1eW1NYmdJRW9ZWWgyQVhrRmFxSVpvcDVoWkl0MWtGRV9ZbE5wUUloLW52RG9YeGcwb0hSdHJ4cXo0RndDX1hFTHVRcmE0N0hSc08wV1c?oc=5"
+    },
+    {
       "title": "Pemprov Papua Barat Serahkan Bantuan Keuangan Parpol, Tiga Dinyatakan Gagal Salur Akibat Keterlambatan LPj",
       "source": "Tabura Pos",
       "wilayah": "papua_barat",
@@ -1671,14 +1690,6 @@
       "tanggal_wit": "10 Des 2026",
       "alasan_blokir": "SARA / Kerusuhan / Demo Ricuh",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdE5CNzBySUxDaG1aR1lIXzdyUkJMbFZvcXFJTzc5aVNadzB6cWhzYllUb0dRRHV2NWExNzZrMkM5bHNxdGNNc21mU0E2UWt3cVpGeDVEMW10RXFJZzFsbWc3TzdyZGFwZXNKNnZhdWhORG9aWlQwTllIMjhaVko4MWpqWWpoamtvVFJhMGI1OVowOE12cDFNeEozbDIxanZSdF9UampYXzlwVjNQbm9EcnVaWjI?oc=5"
-    },
-    {
-      "title": "Pemprov Papua Barat Kucurkan Rp1,31 Miliar untuk Parpol, 3 Partai Gagal Salur karena LPJ",
-      "source": "Papua Kini",
-      "wilayah": "papua_barat",
-      "tanggal_wit": "10 Des 2026",
-      "alasan_blokir": "Politik Partisan / Partai / Konflik Pejabat",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSXFtd2hNUTJEajh3d1Q1NVBLc1J0LU9weEpzS0FRWjBaLXE5cmoyMFo0NjViYXJJMnktX2ZNOUlEd0RnZGNJVVJMWkcxdlBIWjRNVE1aelJfSkxjSjN2ZExibjJzbkVxM2NUZ1dGeGl4VXBseDlaTllwdVFRMDQ4eERYYmhITHhkTHk0UnJmWWhwZm1uZTFEWXYyYUJ4UHlSbkRkenZCU0xMdm9BazNvMHZ6X0liMWlTc0pucg?oc=5"
     },
     {
       "title": "Joko Lingara Resmi Pimpin Hanura Teluk Bintuni, DPP Terbitkan SK Reposisi Kepengurusan Periode 2025–2030",
